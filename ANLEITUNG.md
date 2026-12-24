@@ -11,10 +11,15 @@ Die **erzeugten** Dateien liegen im Repo und werden von GitHub Pages direkt ausg
 | Pfad | Inhalt |
 |---|---|
 | `_src/data/product.json` | **Einzige Quelle für Produktfakten** (Version, Zahlen, Preise, Sprachen, Store-Link, Analytics-Konfiguration) |
-| `_src/data/faq.json` | FAQ (en/de), erscheint auf `/faq/`, `/de/faq/` und als FAQPage-JSON-LD |
-| `_src/data/releases.json` | Versionshistorie für `/updates/` |
-| `_src/pages/<sprache>/*.html` | Seitentexte mit Kopfblock (Titel, Beschreibung, Pfad …) |
-| `_src/site-base.css`, `_src/site-extra.css` | Gestaltung – wird in jede Seite eingebettet (kein extra Request) |
+| `_src/texte/<sprache>.json` | **Texte je Sprache:** Kopf- und Fußzeile (`ui`), Startseite (`seiten.home`), Spielseite (`seiten.game`), bei den sechs weiteren Sprachen auch die FAQ |
+| `_src/vorlagen/home.html`, `game.html` | Aufbau von Startseite und Spielseite – einmal für alle Sprachen |
+| `_src/pages/<sprache>/*.html` | alle übrigen Seiten (nur en/de) mit Kopfblock (Titel, Beschreibung, Pfad …) |
+| `_src/data/faq.json` | FAQ (en/de), erscheint auf `/faq/`, `/de/faq/`, in Auszügen auf den Startseiten und als FAQPage-JSON-LD |
+| `_src/data/releases.json` | Versionshistorie für `/updates/` und `/de/updates/` |
+| `_src/data/lastmod.json` | Änderungsdatum je Seite für die Sitemap – pflegt `build.py` selbst, nicht von Hand ändern |
+| `_src/site-base.css`, `_src/site-extra.css` | Gestaltung (Grundlagen und Startseite / Bausteine der Unterseiten) – wird in jede Seite eingebettet |
+| `_src/seite.js` | Menü schließen, Sprachangebot; wird eingebettet, misst nichts |
+| `_src/qr.svg` | QR-Code zum App Store (nur am Rechner sichtbar). Passt er nicht mehr zum Store-Link, bricht `build.py` ab |
 | `_src/build.py` | Generator: Seiten, `sitemap.xml`, `robots.txt`, `llms.txt`, IndexNow-Schlüsseldatei |
 | `_src/tests/` | Prüfungen (siehe unten) |
 | `_src/sync_appstore.py` | Fakten mit dem App Store abgleichen |
@@ -34,21 +39,21 @@ schließt `_config.yml` aus.
 
 | URL | Quelle | Zweck |
 |---|---|---|
-| `/` | `en/home.html` | Startseite EN – **Support-URL im App Store** |
-| `/de/` | `de/home.html` | Startseite DE |
-| `/football-agent-game/` · `/de/fussball-berater-spiel/` | `…/football-agent-game.html` · `de/fussball-berater-spiel.html` | Haupt-Intent »Fußball-Berater-Spiel« |
-| `/football-agent-game-ios/` | `en/football-agent-game-ios.html` | iPhone/iPad, Preis, Anforderungen |
-| `/offline-football-game/` | `en/offline-football-game.html` | was offline geht |
-| `/how-it-works/` | `en/how-it-works.html` | Spielablauf |
-| `/features/scouting/` … `/features/agency-management/` | `en/features-*.html` | vier Mechanik-Seiten |
+| `/` · `/de/` | `texte/en.json` · `texte/de.json`, Vorlage `home.html` | Startseiten; `/` ist die **Support-URL im App Store** (`#support` nicht entfernen) |
+| `/football-agent-game/` · `/de/fussball-berater-spiel/` | dieselben Textdateien, Vorlage `game.html` | Was für ein Spiel ist das, Unterschied zum Manager, Preis, Geräte |
+| `/es/`, `/pt-br/`, `/fr/`, `/it/`, `/tr/`, `/pl/` und je eine Spielseite | `texte/<sprache>.json` | die sechs weiteren App-Sprachen: Startseite + Spielseite |
+| `/offline-football-game/` · `/de/fussballmanager-offline/` | `en/offline-football-game.html` · `de/fussballmanager-offline.html` | was offline geht und was nicht |
+| `/how-it-works/` · `/de/so-funktionierts/` | `en/how-it-works.html` · `de/so-funktionierts.html` | die erste Saison Schritt für Schritt |
+| `/features/scouting/` … `/features/agency-management/` | `en/features-*.html` | vier Mechanik-Seiten (deutsch: Abschnitte auf `/de/so-funktionierts/`) |
 | `/faq/` · `/de/faq/` | `en/faq.html` · `de/faq.html` (+ `faq.json`) | FAQ |
-| `/updates/` | `en/updates.html` (+ `releases.json`) | Versionen |
+| `/updates/` · `/de/updates/` | `en/updates.html` · `de/updates.html` (+ `releases.json`) | Versionen |
 | `/press/` | `en/press.html` | Pressemappe |
 | `/about/` | `en/about.html` | Über das Spiel und den Entwickler |
 | `/404.html` | `en/404.html` | Fehlerseite (noindex) |
 | `/datenschutz/` | von Hand | **Datenschutz-URL im App Store** |
+| `/football-agent-game-ios/` | `REDIRECTS` in `build.py` | aufgelöst (Dezember 2026), leitet auf `/football-agent-game/` weiter |
 
-Sprachpaare (hreflang): `/` ↔ `/de/`, `/football-agent-game/` ↔ `/de/fussball-berater-spiel/`, `/faq/` ↔ `/de/faq/`.
+Sprachfassungen (hreflang) entstehen aus gleichem `pair:` im Kopfblock, bei Startseite und Spielseite automatisch.
 Alte Links `/?lang=de` leiten auf `/de/` weiter (UTM bleibt erhalten).
 
 ## Ändern – immer so
@@ -71,15 +76,16 @@ Dann auf einem Branch committen, Pull Request öffnen, die GitHub-Prüfung abwar
 ---
 id: scouting-en            # eindeutig
 lang: en
-pair: home                 # optional: gleicher Wert = Sprachpaar (hreflang)
+pair: how                  # optional: gleicher Wert = dieselbe Seite in anderer Sprache (hreflang)
 path: /features/scouting/
 type: feature              # home | intent | feature | faq | updates | press | about | error
+weiter: game-en, how-en    # optional: ids für {{weiter}}, höchstens drei
+teaser: …                  # ein Satz über diese Seite, erscheint auf den »Weiterlesen«-Karten anderer Seiten
 schema: app                # optional: VideoGame/MobileApplication-JSON-LD (FAQPage/AboutPage folgen aus type)
 parent: game-en            # optional: Brotkrumen-Elternseite
 crumb: Scouting
 title: …                   # ≤ 60 Zeichen
 description: …             # ≤ 160 Zeichen
-updated: 2026-10-05        # lastmod in der Sitemap – bei inhaltlicher Änderung anpassen
 ---
 ```
 
@@ -89,13 +95,24 @@ updated: 2026-10-05        # lastmod in der Sitemap – bei inhaltlicher Änderu
 |---|---|
 | `{{n.nations}}`, `{{n.clubs}}`, `{{app.minimumOs}}`, `{{site.supportEmail}}` | Wert aus `product.json` (unbekannter Pfad = Abbruch, kein stiller Fehler) |
 | `{{version}}`, `{{versionDate}}`, `{{releaseDate}}`, `{{langlist}}`, `{{langcount}}`, `{{releasecount}}` | abgeleitete Werte |
-| `{{cta:hero}}` / `{{ctabtn:hero}}` | Download-Knopf mit/ohne Hinweiszeile; Wort nach `:` = `cta_position` |
-| `{{shot:datei.webp\|Alt-Text\|Bildunterschrift}}` | Screenshot im Handyrahmen |
-| `{{haken:Fett:\|Text}}` | Listenpunkt mit Haken |
-| `{{steckbrief}}`, `{{faq}}`, `{{releases}}`, `{{explore}}` | Faktentabelle, FAQ, Versionsliste, »Mehr erfahren«-Kacheln |
+| `{{cta:hero}}` | Download-Knopf mit Hinweiszeile; Wort nach `:` = `cta_position` |
+| `{{schnitt:datei.webp\|24-636x717-1165\|Alt-Text}}` | Ausschnitt eines Bildschirmfotos: links-rechts x oben-unten in Bildpunkten des 660 × 1434 großen Bildes |
+| `{{geraet:datei.webp\|Alt-Text}}` | ganzes Bildschirmfoto im Handyrahmen (nur im ersten Bildschirm, lädt sofort) |
+| `{{bild:datei.webp\|880\|655\|Alt-Text}}` | freistehendes Bild mit Breite und Höhe |
+| `{{steckbrief}}`, `{{vergleich}}`, `{{releases}}`, `{{qr}}` | Faktentabelle, Tabelle Manager/Berater, Versionsliste, QR-Code |
+| `{{faq}}` / `{{faq:free,offline}}` | alle Fragen / nur diese (ids aus `faq.json`) |
+| `{{weiter}}` | »Weiterlesen«-Karten zu den Seiten aus `weiter:` |
+| `{{s.abschnitt.feld}}` | nur in `vorlagen/`: Text aus `texte/<sprache>.json` |
 | `{{storeurl}}` / `{{storecanonical}}` | Store-Link mit Kampagne (nur für Knöpfe) / neutral (für Texte zum Kopieren) |
 
-Neue Seite: Datei anlegen, bei Bedarf in `EXPLORE` (oben in `build.py`) eintragen, bauen, prüfen.
+**Neue Seite (en/de):** Datei in `pages/` anlegen, von mindestens einer passenden Seite aus verlinken (`weiter:`, Fußzeile
+in `texte/<sprache>.json`), bauen, prüfen.
+
+**Text der Startseite ändern:** `texte/en.json` und `texte/de.json` gemeinsam, danach die sechs anderen Sprachen nachziehen
+(am besten von jemandem gegenlesen lassen, der die Sprache spricht). Eine neue Sprache erscheint, sobald es ihre
+Textdatei gibt und sie in `product.json` unter `languages` steht.
+
+**Seite auflösen:** Datei löschen und die alte Adresse in `REDIRECTS` (`build.py`) auf die Nachfolgeseite zeigen lassen.
 
 ## Fakten ändern
 
@@ -123,10 +140,12 @@ sips -Z 1434 quelle.png --out /tmp/klein.png
 cwebp -q 80 /tmp/klein.png -o assets/footyagent-<inhalt>.webp      # z. B. footyagent-transfer-decision.webp
 ```
 
-Im HTML immer `width="660" height="1434"` und einen Alt-Text, der **das tatsächliche Bild** beschreibt
-(was steht drauf?), nicht Werbung. Unterhalb des ersten Bildschirms `loading="lazy" decoding="async"`.
+Immer 660 × 1434: Die Ausschnitte rechnen damit, und kleinere Bilder sind auf dem iPhone unscharf. Ersetzt man ein Bild
+unter gleichem Namen, die Ausschnitte (`{{schnitt:…}}`) kurz ansehen. Der Alt-Text beschreibt **das tatsächliche Bild**
+(was steht drauf?), nicht Werbung. Auf der Startseite keine Bilder mit Namen zeigen, die an echte Spieler erinnern.
 
-**Link-Vorschaubild** (`assets/footyagent-og.jpg`, 1200×630) – Vorlage `_src/og/og.html` anpassen, dann:
+**Link-Vorschaubilder** (`assets/footyagent-og.jpg`, deutsch `footyagent-og-de.jpg`, 1200×630) – Vorlage `_src/og/og.html`
+anpassen, dann (für Deutsch `og.html?de` und den anderen Dateinamen):
 
 ```bash
 python3 -m http.server 8765 &                                       # im Repo-Ordner
@@ -140,14 +159,14 @@ sips -s format jpeg -s formatOptions 84 --resampleWidth 1200 /tmp/og.png --out a
 xcrun simctl launch <UDID> com.florianschlauf.FootballAgent -wappenWeb
 xcrun simctl io <UDID> screenshot /tmp/w.png
 sips -c 930 1250 --cropOffset 1050 35 /tmp/w.png --out /tmp/wc.png
-cwebp -q 88 /tmp/wc.png -o assets/wappen.webp
+cwebp -q 78 -resize 880 655 /tmp/wc.png -o assets/wappen-880.webp
 ```
 
 ## Prüfungen
 
 | Befehl | prüft |
 |---|---|
-| `python3 _src/build.py --check` | erzeugte Dateien passen zu den Quellen (jemand hat HTML direkt bearbeitet?) |
+| `python3 _src/build.py --check` | erzeugte Dateien passen zu den Quellen (jemand hat HTML direkt bearbeitet?), ändert nichts |
 | `python3 _src/tests/test_site.py` | Titel, Beschreibung, genau eine H1, Canonical, hreflang (gegenseitig + x-default), JSON-LD (gültig, keine Bewertungen, Preis/Version), interne Links + Anker, Bilder + Alt-Texte, App-Store-Knöpfe mit Kampagne, Sitemap ↔ Seiten, robots.txt (OAI-SearchBot), llms.txt, OG-Bild 1200×630 |
 | `python3 _src/tests/test_site.py --live https://footyagent.app` | zusätzlich live: HTTP 200 für alle Seiten (als OAI-SearchBot), echte 404, Canonical, footyagent.de-Weiterleitung |
 | `node _src/tests/test_channel.mjs` | `site.js`: 39 Kanal-Fälle, Kampagnen je Kanal, `app_store_click` genau einmal, Pflichtfelder, Erstkontakt über Folgeseiten (`fa_src`), Altlinks |

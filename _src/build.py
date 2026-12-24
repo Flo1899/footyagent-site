@@ -48,7 +48,6 @@ UI = {code: t["ui"] for code, t in TEXTE.items()}
 APPLE_SVG = ('<svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>')
 GLOBUS_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18"/></svg>')
 MENUE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
-CHECK_SVG = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.2 12.5 2 8.3l1.5-1.5 2.7 2.7L12.5 3 14 4.5z"/></svg>'
 
 esc = lambda s: html.escape(str(s), quote=True)
 MACROS = {"steckbrief", "faq", "releases", "weiter", "storeurl", "storecanonical", "qr", "vergleich"}
@@ -83,8 +82,6 @@ def lookup(path: str, lang: str):
     ctx = {"n": N, "app": APP, "site": SITE, "t": TERMS}
     if path == "langlist":
         return lang_list(lang)
-    if path == "releasecount":
-        return str(len(RELEASES))
     if path == "langcount":
         return str(len(APP["languages"]))
     if path == "version":
@@ -132,20 +129,6 @@ def steckbrief(lang: str) -> str:
     """Faktentabelle – Beschriftungen und Sätze aus _src/texte/<sprache>.json (ui.steckbrief), Werte aus product.json."""
     inner = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(html.unescape(fill(v, lang)))}</dd></div>" for k, v in UI[lang]["steckbrief"])
     return f'<dl class="steckbrief">{inner}</dl>'
-
-
-def shot(arg: str) -> str:
-    """{{shot:datei.webp|Alt-Text|Bildunterschrift}} – Gerät mit Screenshot."""
-    parts = [p.strip() for p in arg.split("|")]
-    src, alt = parts[0], parts[1]
-    cap = parts[2] if len(parts) > 2 else ""
-    if not (ROOT / "assets" / src).exists():
-        raise SystemExit(f"Bild fehlt: assets/{src}")
-    fig = (f'<figure class="bild"><div class="phone"><img loading="lazy" decoding="async" src="/assets/{esc(src)}" '
-           f'width="660" height="1434" alt="{esc(alt)}"></div>')
-    if cap:
-        fig += f"<figcaption>{esc(cap)}</figcaption>"
-    return fig + "</figure>"
 
 
 def geraet(arg: str) -> str:
@@ -232,12 +215,6 @@ def weiter(page: dict) -> str:
     return '<ul class="weiter-grid">' + "".join(items) + "</ul>" if items else ""
 
 
-def checklist(arg: str) -> str:
-    """{{punkte}} … {{/punkte}} wird nicht genutzt; Listenpunkte mit Haken: {{haken:Fett|Text}}."""
-    b, t = (arg.split("|", 1) + [""])[:2]          # Seitentext ist vertrauenswürdiges HTML
-    return f'<li>{CHECK_SVG}<span><b>{b}</b> {t}</span></li>'
-
-
 def macros(text: str, page: dict) -> str:
     lang = page["lang"]
     if page.get("texte"):                            # Vorlage: {{s.abschnitt.feld}} aus _src/texte/<sprache>.json
@@ -251,13 +228,10 @@ def macros(text: str, page: dict) -> str:
         text = re.sub(r"\{\{s\.([a-z0-9_.]+)\}\}", text_rep, text)
     text = fill(text, lang)                          # Daten-Platzhalter (auch in Bausteinen)
     text = re.sub(r"\{\{cta:([a-z_]+)\}\}", lambda m: cta(m.group(1), lang), text)
-    text = re.sub(r"\{\{ctabtn:([a-z_]+)\}\}", lambda m: cta(m.group(1), lang, note=False), text)
-    text = re.sub(r"\{\{shot:([^}]+)\}\}", lambda m: shot(m.group(1)), text)
     text = re.sub(r"\{\{schnitt:([^}]+)\}\}", lambda m: schnitt(m.group(1)), text)
     text = re.sub(r"\{\{geraet:([^}]+)\}\}", lambda m: geraet(m.group(1)), text)
     text = re.sub(r"\{\{bild:([^}]+)\}\}", lambda m: bild(m.group(1)), text)
     text = re.sub(r"\{\{faq:([^}]+)\}\}", lambda m: faq_html(lang, [i.strip() for i in m.group(1).split(",")]), text)
-    text = re.sub(r"\{\{haken:([^}]+)\}\}", lambda m: checklist(m.group(1)), text)
     text = text.replace("{{steckbrief}}", steckbrief(lang))
     text = text.replace("{{faq}}", faq_html(lang))
     text = text.replace("{{releases}}", releases_html(lang))

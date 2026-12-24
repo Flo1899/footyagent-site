@@ -63,7 +63,6 @@
 .zweispalter{display:grid;gap:36px;align-items:start}
 .zweispalter>*,.kopf-raster>*{min-width:0}
 .zweispalter .bilder{display:grid;gap:32px}
-figure.bild{margin:0}
 
 /* Steckbrief */
 .steckbrief{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1px;margin:28px 0;

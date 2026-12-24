@@ -149,7 +149,7 @@
    ],
    [
     "Version",
-    "{{version}} from {{versionDate}}, about {{app.downloadSizeMB}} MB"
+    "{{version}} ({{versionDate}}), about{{app.downloadSizeMB}} MB"
    ],
    [
     "Age rating",
@@ -174,13 +174,13 @@
     "dachzeile": "The football agent game for iPhone &amp; iPad",
     "h1": "<span class=\"zeile\">Be the agent.</span> <span class=\"zeile\">Not the manager.</span>",
     "lead": "FootyAgent is a football agent game: sign players, negotiate their transfers and earn commission on every deal.",
-    "bild": "{{geraet:footyagent-agent-contract-negotiation.webp|Chat in FootyAgent: “So you want to represent me?” The player offers you 9.7 % of every transfer and 11.5 % of his salary for three seasons, and you agree}}",
+    "bild": "{{geraet:footyagent-agent-contract-negotiation.webp|Chat in FootyAgent: “So you want to represent me?” The player offers you 9.7% of every transfer and 11.5% of his salary for three seasons, and you agree}}",
     "hinweis": ""
    },
    "angebot": {
     "h2": "Clubs want your player. Your call.",
     "text": "Offers land in your inbox with the fee and your cut. Accept, decline – or ask for more.",
-    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Transfer offer in the inbox: market value $8.16 M, transfer fee $8.88 M, your commission $1.04 M and the buttons Negotiate terms, Decline and Accept}}"
+    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Transfer offer in the inbox: market value $8.16 million, transfer fee $8.88 million, your commission $1.04 million, and the buttons Negotiate terms, Decline and Accept}}"
    },
    "deal": {
     "h2": "Every deal has a breaking point.",
@@ -199,7 +199,7 @@
     "nationen": "nations",
     "ligen": "leagues",
     "vereine": "clubs",
-    "text": "Every player is made up, so every career is a new story. If you like, the World Ranking shows how your agency compares with those of other players."
+    "text": "Every player is made up, so every career is a new story. The World Ranking is optional: it shows where your agency stands among those of other players."
    },
    "ruhe": {
     "h2": "Play it your way.",
@@ -214,7 +214,7 @@
     "h2": "Your first client is waiting.",
     "text": "Free on the App Store for iPhone and iPad."
    },
-   "kontakt": "Questions, feedback or a bug? One developer makes FootyAgent. Write to me:"
+   "kontakt": "Questions, feedback or a bug? I make FootyAgent on my own. Write to me:"
   },
   "game": {
    "id": "game-en",
@@ -227,7 +227,7 @@
    "kopf": {
     "h1": "A football game where you're the agent",
     "antwort": "<b>FootyAgent</b> is a football agent game for iPhone and iPad. You don't run a club – you represent players: you scout them, negotiate their contracts and transfers, and earn commission on every deal. It's free and works offline.",
-    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Transfer offer in the inbox: market value $8.16 M, transfer fee $8.88 M, your commission $1.04 M and the buttons Negotiate terms, Decline and Accept}}"
+    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Transfer offer in the inbox: market value $8.16 million, transfer fee $8.88 million, your commission $1.04 million, and the buttons Negotiate terms, Decline and Accept}}"
    },
    "vergleich": {
     "id": "difference",
@@ -266,7 +266,7 @@
     "id": "scouting",
     "h2": "Find players and sign them",
     "text": "<p>New talents keep turning up in your scouting. You see how good a player is today, but his potential only as a range. Better scouting narrows it.</p><p>When he signs, you agree on your share of his transfers, your share of his salary and how many seasons you represent him.</p><p class=\"mehr\"><a href=\"/features/scouting/\">Scouting in detail</a></p>",
-    "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Chat about an agent contract: the player offers 9.7 % of every transfer and 11.5 % of his salary for three seasons, you agree}}"
+    "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Chat about an agent contract: the player offers 9.7% of every transfer and 11.5% of his salary for three seasons, and you agree}}"
    },
    "verhandeln": {
     "id": "negotiating",

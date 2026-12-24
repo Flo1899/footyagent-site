@@ -95,7 +95,6 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-
 .schnitt{position:relative;overflow:hidden;width:min(440px,100%);margin-inline:auto;border-radius:20px;border:1px solid var(--linie);background:var(--grund)}
 .schnitt.hoch{width:min(370px,88%)}
 .schnitt img{position:absolute;width:var(--b);max-width:none;height:auto;left:var(--x);top:var(--y)}
-figure figcaption{font-size:.9rem;color:var(--text-2);text-align:center;margin:14px auto 0;max-width:34ch}
 
 /* ---------- Szenen: eine Aussage, ein Bild ---------- */
 .szene .seite{display:grid;gap:28px;align-items:center}
