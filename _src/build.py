@@ -492,8 +492,16 @@ def footer(page: dict) -> str:
             f'<a href="mailto:{esc(SITE["supportEmail"])}">{esc(u["support"])}</a></div></div></footer>')
 
 
+def pl_umbruch(body: str) -> str:
+    """Polnisch: einzelne Buchstaben (w, z, i, o, u, a) stehen nie am Zeilenende – geschütztes Leerzeichen dahinter."""
+    einzeln = lambda m: re.sub(r"(?<![\w’&;])([aiouwzAIOUWZ]) (?=\S)", "\\1\u00a0", m.group(0))
+    return re.sub(r">[^<]+<", einzeln, body)
+
+
 def render(page: dict) -> str:
     body = macros(page["body"], page)
+    if page["lang"] == "pl":
+        body = pl_umbruch(body)
     return (f'<!DOCTYPE html>\n<html lang="{page["lang"]}">\n<head>\n{head(page)}\n</head>\n<body>\n'
             f'{header(page)}\n<main id="inhalt">\n{crumbs_html(page)}\n{body}\n</main>\n{footer(page)}\n'
             f'<script>{SEITE_JS}</script>\n<script src="/assets/site.js" defer></script>\n</body>\n</html>\n')

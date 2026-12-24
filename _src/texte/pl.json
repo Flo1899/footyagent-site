@@ -265,7 +265,7 @@
    "aufbauen": {
     "id": "agencja",
     "h2": "Zbuduj własną agencję",
-    "text": "<p>Zaczynasz w małym biurze z miejscem dla {{n.minClients}} klientów i pniesz się w górę po {{n.agencyTiers}} szczeblach. Pomagają ci pracownicy, licencje i sponsorzy, a konkurencyjni agenci próbują podebrać ci klientów.</p><p>Za zarobioną prowizję kupuj udziały w klubach. Masz w którymś ponad połowę? Zostajesz prezesem i rządzisz klubem.</p>",
+    "text": "<p>Zaczynasz w małym biurze z miejscem dla {{n.minClients}} klientów i pniesz się w górę po {{n.agencyTiers}} szczeblach. Pomagają ci pracownicy, licencje i sponsorzy, a konkurencyjni agenci próbują podebrać ci klientów.</p><p>Za zarobioną prowizję kupuj udziały w klubach. Masz w którymś ponad połowę? Rządzisz nim jako prezes.</p>",
     "bild": "{{bild:wappen-880.webp|880|655|23 herby agencji w grze: stalowe medale, tarcze z brązu, srebra i złota oraz herby Pro z kryształami lodu}}"
    },
    "fakten": {
