@@ -149,7 +149,7 @@
    ],
    [
     "Version",
-    "{{version}} ({{versionDate}}), about{{app.downloadSizeMB}} MB"
+    "{{version}} ({{versionDate}}), about {{app.downloadSizeMB}} MB"
    ],
    [
     "Age rating",
@@ -222,11 +222,11 @@
    "type": "intent",
    "crumb": "Football agent game",
    "teaser": "What you do as an agent, how it differs from a manager game, and what you need to play.",
-   "title": "Football Agent Game for iOS – Agent, Not Manager | FootyAgent",
+   "title": "Football Agent Game for iOS: Agent, Not Manager | FootyAgent",
    "description": "Looking for a game where you're the football agent? In FootyAgent you represent players: scout them, negotiate contracts and transfers, earn commission.",
    "kopf": {
     "h1": "A football game where you're the agent",
-    "antwort": "<b>FootyAgent</b> is a football agent game for iPhone and iPad. You don't run a club – you represent players: you scout them, negotiate their contracts and transfers, and earn commission on every deal. It's free and works offline.",
+    "antwort": "<b>FootyAgent</b> is a football agent game for iPhone and iPad. You don't run a club. You represent players: you scout them, negotiate their contracts and transfers, and earn commission on every deal. It's free and works offline.",
     "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Transfer offer in the inbox: market value $8.16 million, transfer fee $8.88 million, your commission $1.04 million, and the buttons Negotiate terms, Decline and Accept}}"
    },
    "vergleich": {
@@ -265,20 +265,20 @@
    "finden": {
     "id": "scouting",
     "h2": "Find players and sign them",
-    "text": "<p>New talents keep turning up in your scouting. You see how good a player is today, but his potential only as a range. Better scouting narrows it.</p><p>When he signs, you agree on your share of his transfers, your share of his salary and how many seasons you represent him.</p><p class=\"mehr\"><a href=\"/features/scouting/\">Scouting in detail</a></p>",
+    "text": "<p>New talents keep turning up in your scouting pool. You see how good a player is today, but his potential only as a range. Better scouting narrows it.</p><p>When he signs, you agree on your share of his transfers, your share of his salary and how many seasons you represent him.</p><p class=\"mehr\"><a href=\"/features/scouting/\">Scouting in detail</a></p>",
     "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Chat about an agent contract: the player offers 9.7% of every transfer and 11.5% of his salary for three seasons, and you agree}}"
    },
    "verhandeln": {
     "id": "negotiating",
     "h2": "Negotiate contracts and transfers",
-    "text": "<p>In the summer and winter windows, clubs make offers for your clients. You accept, decline or negotiate – or pitch a client to a club yourself.</p><p>Role, contract length and wage are up for debate. Nobody tells you where the club's limit is. Go past it and the deal is off.</p><p class=\"mehr\"><a href=\"/features/negotiations/\">Negotiations in detail</a></p>",
+    "text": "<p>In the summer and winter windows, clubs make offers for your clients. You accept, decline or negotiate – or pitch a client to a club yourself.</p><p>Role, contract length and wage are all negotiable. Nobody tells you where the club's limit is. Go past it and the deal is off.</p><p class=\"mehr\"><a href=\"/features/negotiations/\">Negotiations in detail</a></p>",
     "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Transfer decision: playing-time role from Reserve to Key, contract term of 2 to 5 seasons, your wage demand and your weekly salary commission}}"
    },
    "aufbauen": {
     "id": "agency",
     "h2": "Build your agency",
-    "text": "<p>You start with {{n.minClients}} clients in a small office and work your way up through {{n.agencyTiers}} tiers. Staff, licences and sponsors help you get there, while rival agents try to lure your clients away.</p><p>Put your commission into club shares. Own more than half and you run the club as its president.</p><p class=\"mehr\"><a href=\"/features/agency-management/\">Agency management in detail</a></p>",
-    "bild": "{{schnitt:footyagent-season-summary.webp|39-621x347-1129|End-of-season summary: 7 transfers arranged, $13.4 M commission earned, 8 clients, reputation 78}}"
+    "text": "<p>You start in a small office with room for {{n.minClients}} clients and work your way up through {{n.agencyTiers}} tiers. Staff, licences and sponsors help you get there, while rival agents try to lure your clients away.</p><p>Put your commission into club shares. Own more than half and you run the club as its president.</p><p class=\"mehr\"><a href=\"/features/agency-management/\">Agency management in detail</a></p>",
+    "bild": "{{schnitt:footyagent-season-summary.webp|39-621x347-1129|Summary of season 20: 7 transfers arranged, $13.4 million commission earned, 8 clients, reputation 78}}"
    },
    "fakten": {
     "id": "requirements",

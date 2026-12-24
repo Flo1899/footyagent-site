@@ -24,7 +24,7 @@
     {
       "id": "iap",
       "q": "Does FootyAgent have in-app purchases?",
-      "a": "One: {{app.proPack.what.en}}. With it you have {{n.saveSlotsPro}} save slots instead of {{n.saveSlotsFree}}. There are no subscriptions."
+      "a": "There is {{app.proPack.what.en}}. With it you have {{n.saveSlotsPro}} save slots instead of {{n.saveSlotsFree}}. There are no subscriptions."
     },
     {
       "id": "ads",
@@ -79,7 +79,7 @@
     {
       "id": "real-clubs",
       "q": "Does FootyAgent use real clubs and players?",
-      "a": "No. All players are made up, and the {{n.clubs}} clubs are named after cities and regions."
+      "a": "No. All players are made up, and the {{n.clubs}} clubs are named after cities."
     },
     {
       "id": "multiplayer",
@@ -89,7 +89,7 @@
     {
       "id": "developer",
       "q": "Who makes FootyAgent?",
-      "a": "FootyAgent is made by {{app.developer}}, an independent developer from {{app.developerCountry.en}}. The game is not connected to other games with similar names. <a href=\"/about/\">About FootyAgent</a>"
+      "a": "FootyAgent is made by {{app.developer}}, an independent developer from {{app.developerCountry.en}}. <a href=\"/about/\">About FootyAgent</a>"
     }
   ],
   "de": [
@@ -101,22 +101,22 @@
     {
       "id": "unterschied",
       "q": "Was ist anders als bei einem Fußballmanager?",
-      "a": "Im Fußballmanager führst du einen Verein und gewinnst Spiele. In FootyAgent vertrittst du Spieler bei vielen Vereinen. Du gewinnst, wenn du Talente früh findest, gut verhandelst und Transfers im richtigen Moment machst. Du lebst von Provisionen, nicht von Preisgeld. <a href=\"/de/fussball-berater-spiel/#unterschied\">Berater und Manager im Vergleich</a>"
+      "a": "Im Fußballmanager führst du einen Verein und gewinnst Spiele. In FootyAgent vertrittst du Spieler bei vielen Vereinen. Du gewinnst, wenn du Talente früh findest, gut verhandelst und Transfers im richtigen Moment einfädelst. Du lebst von Provisionen, nicht von Preisgeld. <a href=\"/de/fussball-berater-spiel/#unterschied\">Berater und Manager im Vergleich</a>"
     },
     {
       "id": "manager",
       "q": "Ist FootyAgent ein Fußballmanager?",
-      "a": "Nicht im klassischen Sinn. Aufstellung, Taktik und Training bestimmst du nicht. Du lenkst die Karrieren deiner Klienten: Verträge, Spielzeit, Transfers und Leihen. Später kannst du Vereinsanteile kaufen und als Präsident einen Klub führen, im Mittelpunkt bleibt aber deine Agentur."
+      "a": "Nicht im klassischen Sinn. Aufstellung, Taktik und Training bestimmst du nicht. Du lenkst die Karrieren deiner Klienten: Verträge, Spielzeit, Transfers und Leihen. Später kannst du Vereinsanteile kaufen und als Präsident einen Verein führen, im Mittelpunkt bleibt aber deine Agentur."
     },
     {
       "id": "kostenlos",
       "q": "Ist FootyAgent kostenlos?",
-      "a": "Ja. FootyAgent ist kostenlos, und du kannst das ganze Spiel gratis spielen, ohne Werbung."
+      "a": "Ja. Du kannst das ganze Spiel kostenlos spielen, ohne Werbung und ohne Abo. Der einzige Kauf, das Pro-Paket, ist freiwillig und bringt keinen Vorteil im Spiel."
     },
     {
       "id": "in-app-kaeufe",
       "q": "Gibt es In-App-Käufe?",
-      "a": "Einen: Es gibt {{app.proPack.what.de}}. Damit hast du {{n.saveSlotsPro}} Spielstände statt {{n.saveSlotsFree}}. Abos gibt es nicht."
+      "a": "Ja, es gibt {{app.proPack.what.de}}. Damit hast du {{n.saveSlotsPro}} Spielstände statt {{n.saveSlotsFree}}. Abos gibt es nicht."
     },
     {
       "id": "werbung",
@@ -161,22 +161,22 @@
     {
       "id": "transfers",
       "q": "Kann man Transfers verhandeln?",
-      "a": "Ja. Im Sommer- und im Winterfenster machen Vereine Angebote für deine Klienten. Du nimmst an, lehnst ab oder verhandelst nach, bietest Klienten selbst bei Vereinen an und vermittelst Leihen an kleinere Klubs. An jedem Wechsel verdienst du mit. <a href=\"/de/so-funktionierts/#transfers\">Mehr zu Transfers</a>"
+      "a": "Ja. Im Sommer- und im Winterfenster machen Vereine Angebote für deine Klienten. Du nimmst an, lehnst ab oder verhandelst nach, bietest Klienten selbst an und vermittelst Leihen an kleinere Vereine. An jedem Wechsel verdienst du mit. <a href=\"/de/so-funktionierts/#transfers\">Mehr zu Transfers</a>"
     },
     {
       "id": "echte-vereine",
       "q": "Gibt es echte Vereine und Spieler?",
-      "a": "Nein. Alle Spieler sind erfunden, und die {{n.clubs}} Vereine sind nach Städten und Regionen benannt."
+      "a": "Nein. Alle Spieler sind erfunden, und die {{n.clubs}} Vereine sind nach Städten benannt."
     },
     {
       "id": "mehrspieler",
       "q": "Kann man FootyAgent mit anderen spielen?",
-      "a": "Du spielst allein und in deinem Tempo gegen computergesteuerte Berater. Die freiwillige Weltrangliste (über Game Center) zeigt dir, wo deine Agentur im Vergleich zu denen anderer Spieler steht."
+      "a": "Nein, du spielst allein und in deinem Tempo, gegen computergesteuerte Berater. Die freiwillige Weltrangliste (über Game Center) zeigt dir, wo deine Agentur im Vergleich zu denen anderer Spieler steht."
     },
     {
       "id": "entwickler",
       "q": "Wer entwickelt FootyAgent?",
-      "a": "FootyAgent kommt von {{app.developer}}, einem unabhängigen Entwickler aus {{app.developerCountry.de}}. Mit anderen Spielen, die ähnlich heißen, hat es nichts zu tun."
+      "a": "FootyAgent kommt von {{app.developer}}, einem unabhängigen Entwickler aus {{app.developerCountry.de}}."
     }
   ]
 }

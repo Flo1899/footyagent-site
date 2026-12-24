@@ -1,0 +1,309 @@
+{
+ "ui": {
+  "name": "Polski",
+  "skip": "Przejdź do treści",
+  "home": "Strona główna",
+  "nav": [
+   [
+    "/pl/gra-agent-pilkarski/",
+    "O grze"
+   ],
+   [
+    "/pl/gra-agent-pilkarski/#wymagania",
+    "Wymagania"
+   ],
+   [
+    "/pl/#faq",
+    "Pytania"
+   ]
+  ],
+  "nav_label": "Menu główne",
+  "menue": "Menu i język",
+  "sprache": "Język",
+  "angebot": "Ta strona jest też dostępna po polsku",
+  "schliessen": "Zamknij",
+  "store": [
+   "Pobierz w",
+   "App Store"
+  ],
+  "store_mini": "Pobierz grę",
+  "store_note": "Za darmo · iPhone i iPad · od iOS 17",
+  "qr": "Siedzisz przy komputerze? Zeskanuj kod aparatem iPhone’a lub iPada.",
+  "crumbs": "Ścieżka nawigacji",
+  "tagline": "Gra o agencie piłkarskim na iPhone’a i iPada.",
+  "fuss": [
+   {
+    "titel": "Gra",
+    "links": [
+     [
+      "/pl/gra-agent-pilkarski/",
+      "Gra o agencie piłkarskim"
+     ],
+     [
+      "/pl/gra-agent-pilkarski/#wymagania",
+      "Cena i wymagania"
+     ],
+     [
+      "/pl/#faq",
+      "Pytania"
+     ]
+    ]
+   },
+   {
+    "titel": "Więcej (po angielsku)",
+    "links": [
+     [
+      "/how-it-works/",
+      "Jak to działa"
+     ],
+     [
+      "/offline-football-game/",
+      "Gra offline"
+     ],
+     [
+      "/features/negotiations/",
+      "Negocjacje"
+     ],
+     [
+      "/updates/",
+      "Aktualizacje"
+     ]
+    ]
+   },
+   {
+    "titel": "O projekcie (po angielsku)",
+    "links": [
+     [
+      "/press/",
+      "Dla prasy"
+     ],
+     [
+      "/about/",
+      "Twórca gry"
+     ]
+    ]
+   }
+  ],
+  "folgen": "Obserwuj",
+  "datenschutz": "Prywatność i nota prawna",
+  "support": "Pomoc",
+  "og_locale": "pl_PL",
+  "app_beschreibung": "FootyAgent to gra o agencie piłkarskim na iPhone’a i iPada. Jesteś agentem piłkarzy, a nie menedżerem klubu: wyszukujesz talenty, negocjujesz kontrakty, pensje i transfery, a z lokalnej agencji robisz światową.",
+  "sprachen": {
+   "en": "Angielski",
+   "de": "niemiecki",
+   "es": "hiszpański",
+   "pt-BR": "portugalski (Brazylia)",
+   "fr": "francuski",
+   "it": "włoski",
+   "tr": "turecki",
+   "pl": "polski"
+  },
+  "und": "i",
+  "datum": "{tag} {monat} {jahr}",
+  "monate": [
+   "stycznia",
+   "lutego",
+   "marca",
+   "kwietnia",
+   "maja",
+   "czerwca",
+   "lipca",
+   "sierpnia",
+   "września",
+   "października",
+   "listopada",
+   "grudnia"
+  ],
+  "steckbrief": [
+   [
+    "Urządzenia",
+    "iPhone i iPad z iOS lub iPadOS {{app.minimumOs}} albo nowszym"
+   ],
+   [
+    "Cena",
+    "Za darmo, jeden opcjonalny zakup (Pakiet Pro)"
+   ],
+   [
+    "Tryb",
+    "Dla jednego gracza, światowy ranking opcjonalny"
+   ],
+   [
+    "Internet",
+    "Do gry niepotrzebny"
+   ],
+   [
+    "Języki",
+    "{{langlist}}"
+   ],
+   [
+    "Wersja",
+    "{{version}} ({{versionDate}}), około {{app.downloadSizeMB}} MB"
+   ],
+   [
+    "Kategoria wiekowa",
+    "{{app.ageRating}}"
+   ],
+   [
+    "Twórca",
+    "{{app.developer}}, Niemcy"
+   ]
+  ]
+ },
+ "seiten": {
+  "home": {
+   "id": "home-pl",
+   "path": "/pl/",
+   "type": "home",
+   "crumb": "Strona główna",
+   "title": "FootyAgent – gra o agencie piłkarskim na iPhone’a i iPada",
+   "description": "Bądź agentem, nie trenerem. Bierz talenty pod skrzydła, negocjuj kontrakty i transfery, buduj agencję. Za darmo na iPhone’a i iPada, także offline.",
+   "start": {
+    "dachzeile": "Gra o&nbsp;agencie piłkarskim na iPhone’a i&nbsp;iPada",
+    "h1": "<span class=\"zeile\">Bądź agentem.</span> <span class=\"zeile\">Nie trenerem.</span>",
+    "lead": "W FootyAgent nie prowadzisz klubu, tylko reprezentujesz piłkarzy. Bierz talenty pod skrzydła, negocjuj ich transfery i zgarniaj prowizję od każdej umowy.",
+    "bild": "{{geraet:footyagent-agent-contract-negotiation.webp|Czat w FootyAgent: „Więc chcesz mnie reprezentować?” Zawodnik proponuje ci 9,7% od każdego transferu i 11,5% od swojej pensji przez trzy sezony, a ty się zgadzasz}}",
+    "hinweis": "<p class=\"hinweis\">Aplikacja po polsku, zrzuty ekranu po angielsku.</p>"
+   },
+   "angebot": {
+    "h2": "Jest oferta. Ty decydujesz.",
+    "text": "Klub chce twojego zawodnika. W skrzynce widzisz kwotę transferu i swoją prowizję. Przyjmij, odrzuć – albo zażądaj więcej.",
+    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Oferta transferowa w skrzynce: wartość rynkowa 8,16 mln $, kwota transferu 8,88 mln $, twoja prowizja 1,04 mln $ oraz przyciski „Negocjuj warunki”, „Odrzuć” i „Przyjmij”}}"
+   },
+   "deal": {
+    "h2": "Tylko nie przeciągnij struny.",
+    "text": "Walczysz o czas gry, długość kontraktu i pensję. Zażądasz za dużo, a klub odejdzie od stołu.",
+    "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Decyzja o transferze: rola w drużynie od rezerwowego po kluczowego zawodnika, kontrakt na 2 do 5 sezonów, żądana pensja i twoja tygodniowa prowizja od pensji}}"
+   },
+   "aufstieg": {
+    "h2": "Od jednego biurka na sam szczyt.",
+    "text": "Zrób z lokalnej agencji światową. Zatrudniaj ludzi, kupuj udziały w klubach – i zostań prezesem klubu.",
+    "link": "/pl/gra-agent-pilkarski/#agencja",
+    "linktext": "Jak rośnie twoja agencja",
+    "bild": "{{bild:wappen-880.webp|880|655|23 herby agencji w grze: stalowe medale, tarcze z brązu, srebra i złota oraz herby Pro z kryształami lodu}}"
+   },
+   "welt": {
+    "h2": "Cały piłkarski świat.",
+    "nationen": "krajów",
+    "ligen": "lig",
+    "vereine": "klubów",
+    "text": "Wszyscy piłkarze są wymyśleni, więc każda kariera to nowa historia. Światowy ranking jest opcjonalny: pokazuje, jak twoja agencja wypada na tle agencji innych graczy."
+   },
+   "ruhe": {
+    "h2": "Graj po swojemu.",
+    "liste": "<li><b>Offline</b><span>Cała kariera działa bez internetu.</span></li>\n<li><b>Bez czekania</b><span>Żadnych pasków energii ani odliczania. Zagraj jeden tydzień albo cały sezon.</span></li>\n<li><b>Bez pay-to-win</b><span>Opcjonalny Pakiet Pro daje dodatkowe zapisy gry, herby i złotą nazwę agencji, ale żadnej przewagi w grze.</span></li>\n<li><b>Bez zakładania konta</b><span>Logowanie przez Apple jest opcjonalne i synchronizuje grę na twoich urządzeniach.</span></li>"
+   },
+   "fragen": {
+    "h2": "Warto wiedzieć.",
+    "faq": "{{faq:difference,free,offline,account,real-clubs}}",
+    "mehr": ""
+   },
+   "schluss": {
+    "h2": "Twój pierwszy klient już czeka.",
+    "text": "Za darmo w App Store na iPhone’a i iPada."
+   },
+   "kontakt": "Pytanie, uwaga albo błąd w grze? FootyAgent tworzę w pojedynkę. Napisz do mnie:"
+  },
+  "game": {
+   "id": "game-pl",
+   "path": "/pl/gra-agent-pilkarski/",
+   "type": "intent",
+   "crumb": "Gra o agencie piłkarskim",
+   "teaser": "Co robisz jako agent, czym ta gra różni się od menedżera piłkarskiego i czego potrzebujesz, żeby zagrać.",
+   "title": "Agent piłkarski, nie trener: gra na iPhone’a | FootyAgent",
+   "description": "Szukasz gry, w której jesteś agentem piłkarskim? W FootyAgent wyszukujesz talenty, negocjujesz ich kontrakty i transfery i zarabiasz na prowizjach.",
+   "kopf": {
+    "h1": "Gra, w&nbsp;której jesteś agentem piłkarskim",
+    "antwort": "<b>FootyAgent</b> to gra o agencie piłkarskim na iPhone’a i iPada. Nie prowadzisz klubu, tylko reprezentujesz zawodników: wyszukujesz talenty, negocjujesz ich kontrakty i transfery, a od każdej umowy masz swoją prowizję. Gra jest darmowa i działa offline.",
+    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Oferta transferowa w skrzynce: wartość rynkowa 8,16 mln $, kwota transferu 8,88 mln $, twoja prowizja 1,04 mln $ oraz przyciski „Negocjuj warunki”, „Odrzuć” i „Przyjmij”}}"
+   },
+   "vergleich": {
+    "id": "roznica",
+    "h2": "Agent czy menedżer: czym to się różni?",
+    "text": "W menedżerze piłkarskim odpowiadasz za jeden klub. W FootyAgent pracujesz dla zawodników z wielu klubów i nigdy nie ustalasz składu.",
+    "manager": "Menedżer",
+    "zeilen": [
+     [
+      "Jesteś",
+      "trenerem lub menedżerem klubu",
+      "agentem piłkarzy"
+     ],
+     [
+      "Decydujesz o",
+      "składzie, taktyce, treningach",
+      "kontraktach, pensjach, czasie gry, transferach, wypożyczeniach"
+     ],
+     [
+      "Twoi zawodnicy",
+      "jedna kadra",
+      "do {{n.maxClients}} klientów w różnych klubach"
+     ],
+     [
+      "Twoje pieniądze",
+      "budżet klubu",
+      "twoja prowizja"
+     ],
+     [
+      "Wygrywasz dzięki",
+      "wynikom na boisku",
+      "dobrym umowom i rosnącej reputacji"
+     ]
+    ]
+   },
+   "finden": {
+    "id": "skauting",
+    "h2": "Znajdź zawodników i&nbsp;podpisz umowy",
+    "text": "<p>W twoim skautingu stale pojawiają się nowe talenty. Widzisz, jak dobry jest zawodnik dzisiaj, ale jego potencjał znasz tylko jako przedział. Lepszy skauting go zawęża.</p><p>Gdy zawodnik podpisuje z tobą umowę, ustalacie trzy rzeczy: twój procent od jego transferów, twój procent od jego pensji i liczbę sezonów, przez które go reprezentujesz.</p>",
+    "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Czat o umowie z agentem: zawodnik proponuje 9,7% od każdego transferu i 11,5% od swojej pensji przez trzy sezony, a ty się zgadzasz}}"
+   },
+   "verhandeln": {
+    "id": "negocjacje",
+    "h2": "Negocjuj kontrakty i&nbsp;transfery",
+    "text": "<p>W letnim i zimowym okienku transferowym kluby składają oferty za twoich klientów. Przyjmujesz, odrzucasz albo negocjujesz – możesz też z własnej inicjatywy zaproponować klienta klubowi.</p><p>Targujesz się o rolę w drużynie, długość kontraktu i pensję. Nikt ci nie powie, gdzie klub ma granicę. Przekroczysz ją i po transferze.</p>",
+    "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Decyzja o transferze: rola w drużynie od rezerwowego po kluczowego zawodnika, kontrakt na 2 do 5 sezonów, żądana pensja i twoja tygodniowa prowizja od pensji}}"
+   },
+   "aufbauen": {
+    "id": "agencja",
+    "h2": "Zbuduj własną agencję",
+    "text": "<p>Zaczynasz w małym biurze z miejscem dla {{n.minClients}} klientów i pniesz się w górę po {{n.agencyTiers}} szczeblach. Pomagają ci pracownicy, licencje i sponsorzy, a konkurencyjni agenci próbują podebrać ci klientów.</p><p>Za prowizję kupuj udziały w klubach. Masz ponad połowę? Zostajesz prezesem i rządzisz klubem.</p>",
+    "bild": "{{bild:wappen-880.webp|880|655|23 herby agencji w grze: stalowe medale, tarcze z brązu, srebra i złota oraz herby Pro z kryształami lodu}}"
+   },
+   "fakten": {
+    "id": "wymagania",
+    "h2": "Czego potrzebujesz",
+    "text": "<h3 id=\"cena\">Ile kosztuje gra?</h3><p>Nic. W całą grę zagrasz za darmo. Jest jeden opcjonalny, jednorazowy zakup: Pakiet Pro. Daje dwa dodatkowe zapisy gry na nowe kariery, ekskluzywne herby agencji i złotą nazwę agencji – bez żadnej przewagi w grze.</p><h3 id=\"ipad\">Czy działa na iPadzie?</h3><p>Tak. To jedna aplikacja na iPhone’a i iPada, a na iPadzie wykorzystuje cały ekran.</p><h3 id=\"offline\">Czy potrzebuję internetu?</h3><p>Do gry nie. Połączenia wymagają tylko dodatki, takie jak światowy ranking, synchronizacja urządzeń czy kopia zapasowa w iCloud. Wszystkie są opcjonalne.</p>"
+   },
+   "schluss": {
+    "h2": "Pora na pierwszego klienta?",
+    "text": "FootyAgent pobierzesz za darmo z App Store na iPhone’a i iPada."
+   }
+  }
+ },
+ "faq": [
+  {
+   "id": "difference",
+   "q": "Czym FootyAgent różni się od menedżera piłkarskiego?",
+   "a": "W menedżerze piłkarskim prowadzisz jeden klub i wygrywasz mecze. W FootyAgent reprezentujesz zawodników z wielu klubów. Liczy się to, żeby wcześnie wypatrzyć talent, dobrze negocjować i trafić z momentem transferu. Żyjesz z prowizji, a nie z nagród za wyniki. <a href=\"/pl/gra-agent-pilkarski/#roznica\">Agent i menedżer: porównanie</a>"
+  },
+  {
+   "id": "free",
+   "q": "Czy FootyAgent jest za darmo?",
+   "a": "Tak. Pobierasz ją za darmo i za darmo zagrasz w całą grę. Jedyny zakup w aplikacji to opcjonalny Pakiet Pro, który nie daje żadnej przewagi w grze."
+  },
+  {
+   "id": "offline",
+   "q": "Czy w FootyAgent można grać offline?",
+   "a": "Tak. Cała kariera działa bez internetu. Połączenia wymagają tylko dodatki, takie jak światowy ranking, synchronizacja urządzeń czy kopia zapasowa w iCloud."
+  },
+  {
+   "id": "account",
+   "q": "Czy potrzebuję konta?",
+   "a": "Nie, możesz grać bez konta. Jeśli na urządzeniu jest zalogowane konto iCloud, aplikacja zapisuje tam kopię twoich postępów. Możesz też zalogować się przez Apple. Wtedy wszystkie twoje urządzenia mają te same postępy, zapisane na serwerze w Niemczech."
+  },
+  {
+   "id": "real-clubs",
+   "q": "Czy w FootyAgent są prawdziwe kluby i piłkarze?",
+   "a": "Nie. Wszyscy piłkarze są wymyśleni, a {{n.clubs}} klubów nosi nazwy miast."
+  }
+ ]
+}

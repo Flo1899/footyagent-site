@@ -21,7 +21,7 @@ img,svg{display:block;max-width:100%}
 a{color:var(--neon);text-underline-offset:3px}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
 h1,h2,h3{line-height:1.08;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
-h1{font-size:clamp(2.35rem,10.6vw,4.4rem);line-height:1.02;letter-spacing:-.035em}
+h1{font-size:clamp(2rem,10.6vw,4.4rem);line-height:1.02;letter-spacing:-.035em}
 h2{font-size:clamp(1.8rem,6.6vw,2.9rem)}
 h3{font-size:1.15rem;line-height:1.25;letter-spacing:-.01em}
 .seite{width:var(--seite);margin-inline:auto}
@@ -73,7 +73,8 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-
 .knopf .gross{display:block;font-size:1.22rem;letter-spacing:-.02em;line-height:1.15}
 .knopf.mini{white-space:nowrap;min-height:44px;padding:0 14px;border-radius:12px;gap:7px;font-size:.95rem}
 .knopf.mini svg{width:16px;height:16px;margin-top:-2px}
-.hinweis{margin-top:4px;font-size:.95rem;color:var(--text-2)}
+@media (max-width:380px){.knopf.mini{padding:0 12px}.knopf.mini svg{display:none}}
+.hinweis{margin-top:4px;text-wrap:balance;font-size:.95rem;color:var(--text-2)}
 .cta-notiz{display:block;margin-top:12px;font-size:.95rem;color:var(--text-2)}
 
 /* ---------- Erster Bildschirm ---------- */
@@ -121,6 +122,7 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-
 .schluss .lead{margin:14px auto 24px}
 
 /* ---------- Ab Tablet ---------- */
+@media (min-width:861px) and (max-width:1100px){.hero h1{font-size:5.3vw}}
 @media (min-width:861px){
   .nav{display:flex}
   .menue-seiten{display:none}

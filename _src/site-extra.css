@@ -118,6 +118,11 @@ code{overflow-wrap:anywhere}
 .kontakt{margin:44px auto 0;color:var(--text-2);max-width:44ch}
 .kontakt a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;overflow-wrap:anywhere}
 
+/* Büro-Stufen: Kacheln statt breiter Tabelle, damit am Handy nichts abgeschnitten ist */
+.stufen{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.stufen li{margin:0;padding:10px 4px;text-align:center;font-size:.875rem;color:var(--text-2);background:var(--flaeche);border-radius:12px}
+.stufen b{display:block;font-size:1.25rem;color:var(--text)}
+
 /* Fußzeile */
 footer{border-top:1px solid var(--linie);padding:40px 0 56px;color:var(--text-2);font-size:.98rem}
 .foot-spalten{display:grid;grid-template-columns:1fr 1fr;gap:28px 20px}

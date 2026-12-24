@@ -23,17 +23,25 @@ description: How agency management works in FootyAgent: grow from local agency t
 <section class="hell"><div class="seite zweispalter">
 <div class="prosa">
   <h2 id="office">Office and client capacity</h2>
-  <p>Your office decides how many clients you can represent at the same time. It has {{n.officeLevels}} levels:</p>
-  <div class="tabelle-rahmen" tabindex="0" role="region" aria-label="Clients per office level"><table>
-    <thead><tr><th scope="col">Office level</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th><th scope="col">9</th><th scope="col">10</th></tr></thead>
-    <tbody><tr><th scope="row">Max. clients</th><td>{{n.officeClients.0}}</td><td>{{n.officeClients.1}}</td><td>{{n.officeClients.2}}</td><td>{{n.officeClients.3}}</td><td>{{n.officeClients.4}}</td><td>{{n.officeClients.5}}</td><td>{{n.officeClients.6}}</td><td>{{n.officeClients.7}}</td><td>{{n.officeClients.8}}</td><td>{{n.officeClients.9}}</td></tr></tbody>
-  </table></div>
+  <p>Your office decides how many clients you can represent at the same time. It has {{n.officeLevels}} levels, from {{n.minClients}} to {{n.maxClients}} clients:</p>
+  <ul class="stufen" aria-label="Clients per office level">
+    <li>Level 1 <b>{{n.officeClients.0}}</b></li>
+    <li>Level 2 <b>{{n.officeClients.1}}</b></li>
+    <li>Level 3 <b>{{n.officeClients.2}}</b></li>
+    <li>Level 4 <b>{{n.officeClients.3}}</b></li>
+    <li>Level 5 <b>{{n.officeClients.4}}</b></li>
+    <li>Level 6 <b>{{n.officeClients.5}}</b></li>
+    <li>Level 7 <b>{{n.officeClients.6}}</b></li>
+    <li>Level 8 <b>{{n.officeClients.7}}</b></li>
+    <li>Level 9 <b>{{n.officeClients.8}}</b></li>
+    <li>Level 10 <b>{{n.officeClients.9}}</b></li>
+  </ul>
 
   <h2 id="staff">Staff</h2>
-  <p>{{n.staffRoles}} roles, each with a clear job:</p>
+  <p>There are {{n.staffRoles}} roles to fill:</p>
   <ul>
     <li><b>{{t.staff.en.0}}</b> – brings more and more talented players into your scouting pool.</li>
-    <li><b>{{t.staff.en.1}}</b> – uncovers hidden information in negotiations, such as a club's pain threshold.</li>
+    <li><b>{{t.staff.en.1}}</b> – uncovers hidden information in negotiations, such as how far a club will go.</li>
     <li><b>{{t.staff.en.2}}</b> – raises your commission on transfers and salaries.</li>
     <li><b>{{t.staff.en.3}}</b> – looks after delegated clients on his own, for half the commission.</li>
     <li><b>{{t.staff.en.4}}</b> – gets injured clients back on the pitch sooner.</li>
@@ -46,17 +54,17 @@ description: How agency management works in FootyAgent: grow from local agency t
     <li><b>{{t.licences.en.0}}</b> – where every agency starts.</li>
     <li><b>{{t.licences.en.1}}</b> – unlocks targeted poaching of rival agents' clients and your first specialisation.</li>
     <li><b>{{t.licences.en.2}}</b> – players rated 88 or higher only negotiate with agents at this level or above.</li>
-    <li><b>{{t.licences.en.3}}</b> – a second specialisation; your name speaks for itself.</li>
+    <li><b>{{t.licences.en.3}}</b> – unlocks a second specialisation. The world's superstars only sign with you once you hold it and your agency ranks in the world's top 10.</li>
   </ul>
 
   <h2 id="specialisations">Specialisations</h2>
-  <p>A specialisation gives your agency an identity – each with an advantage and a price:</p>
+  <p>Each specialisation has an upside and a price:</p>
   <ul>
     <li><b>{{t.specialisations.en.0}}</b> – one extra talent in every batch and a sharper potential estimate; sponsors pay
-      your clients 10 % less.</li>
+      your clients 10% less.</li>
     <li><b>{{t.specialisations.en.1}}</b> – better chances in every negotiation; clients are a little less satisfied.</li>
-    <li><b>{{t.specialisations.en.2}}</b> – contacts become useful earlier and your rapport with clubs grows faster; you
-      are worse at poaching.</li>
+    <li><b>{{t.specialisations.en.2}}</b> – contacts become useful earlier and your rapport with clubs grows faster;
+      you're worse at poaching.</li>
   </ul>
 
   <h2 id="reputation">Reputation and agency tiers</h2>
@@ -72,7 +80,7 @@ description: How agency management works in FootyAgent: grow from local agency t
   <p>Commissions can be invested in club shares, which pay dividends. With more than half of a club's shares you
     become its <b>president</b>: you choose one of {{n.clubStrategies}} strategies – {{t.strategies.en.0}},
     {{t.strategies.en.1}}, {{t.strategies.en.2}} or {{t.strategies.en.3}} – and upgrade the stadium and the academy.
-    Promotion or relegation of your club has consequences for you, too.</p>
+    If your club goes up or down, that has consequences for you, too.</p>
 
   <h2 id="money">Running costs and risk</h2>
   <p>Every upgrade and every employee raises your weekly costs. Expand too fast, or lose your best clients in a bad

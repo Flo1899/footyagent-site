@@ -33,7 +33,7 @@
     "offline": {"en": "Fully playable offline, no account needed", "de": "Komplett offline spielbar, kein Konto nötig"},
     "proPack": {
       "name": {"en": "Pro Pack", "de": "Pro-Paket"},
-      "what": {"en": "one optional one-time purchase: two extra save slots for new careers, exclusive agency crests and a golden agency name — no gameplay advantage", "de": "einen optionalen Einmalkauf: zwei zusätzliche Spielstände für neue Karrieren, exklusive Agentur-Wappen und einen goldenen Agenturnamen – kein Vorteil im Spiel"}
+      "what": {"en": "one optional one-time purchase: two extra save slots for new careers, exclusive agency crests and a golden agency name – no gameplay advantage", "de": "einen optionalen Einmalkauf: zwei zusätzliche Spielstände für neue Karrieren, exklusive Agentur-Wappen und einen goldenen Agenturnamen – kein Vorteil im Spiel"}
     },
     "languages": [
       {"code": "en", "en": "English", "de": "Englisch"},

@@ -33,7 +33,7 @@
   "store_mini": "App laden",
   "store_note": "Kostenlos · iPhone & iPad · ab iOS 17",
   "qr": "Am Rechner? Scanne den Code mit deinem iPhone oder iPad.",
-  "crumbs": "Brotkrumen",
+  "crumbs": "Navigationspfad",
   "tagline": "Das Fußball-Berater-Spiel für iPhone und iPad.",
   "fuss": [
    {
@@ -170,22 +170,22 @@
    "type": "home",
    "crumb": "Start",
    "title": "FootyAgent – Fußball-Berater-Spiel für iPhone & iPad",
-   "description": "Sei der Berater, nicht der Trainer: Hol Talente, verhandle ihre Verträge und Transfers, bau deine Agentur auf. Kostenlos für iPhone und iPad, auch offline.",
+   "description": "Sei der Berater, nicht der Trainer: Hol dir Talente, verhandle ihre Verträge und Transfers, bau deine Agentur auf. Kostenlos für iPhone und iPad, auch offline.",
    "start": {
     "dachzeile": "Das Fußball-Berater-Spiel für iPhone &amp; iPad",
     "h1": "<span class=\"zeile\">Sei der Berater.</span> <span class=\"zeile\">Nicht der Trainer.</span>",
-    "lead": "In FootyAgent führst du keinen Verein, du vertrittst Spieler: Hol Talente, verhandle ihre Verträge und verdien an jedem Wechsel mit.",
+    "lead": "In FootyAgent führst du keinen Verein, du vertrittst Spieler: Hol dir Talente, verhandle ihre Verträge und verdien an jedem Wechsel mit.",
     "bild": "{{geraet:footyagent-de-beratervertrag.webp|Chat in FootyAgent: „Du möchtest mich also vertreten?“ Der Spieler bietet dir 8,0 % bei jedem Transfer und 9,8 % von seinem Gehalt für vier Saisons, du sagst zu}}",
     "hinweis": ""
    },
    "angebot": {
-    "h2": "Ein Klub will deinen Spieler. Du entscheidest.",
+    "h2": "Ein Verein will deinen Spieler. Du entscheidest.",
     "text": "Ablöse, Gehalt und dein Anteil auf einen Blick. Nimm an, lehn ab – oder verlang mehr.",
-    "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|0-660x900-1396|Transferangebot: 94.300 € Gehalt pro Woche, 6.301 € Gehaltsprovision für dich, 18,5 Mio. € Ablöse, 1,5 Mio. € Transfer-Provision und die Knöpfe Ablehnen und Annehmen}}"
+    "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|0-660x900-1396|Transferangebot: 94.300 € Gehalt pro Woche, 6.301 € Gehaltsprovision pro Woche für dich, 18,5 Mio. € Ablöse, 1,5 Mio. € Transfer-Provision und die Knöpfe Ablehnen und Annehmen}}"
    },
    "deal": {
     "h2": "Jeder Deal hat eine Schmerzgrenze.",
-    "text": "Du pokerst um Spielzeit, Laufzeit und Gehalt. Verlangst du zu viel, bricht der Klub ab.",
+    "text": "Du pokerst um Spielzeit, Laufzeit und Gehalt. Verlangst du zu viel, bricht der Verein ab.",
     "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|24-636x585-914|Verhandlung: Spielzeit-Rolle von Reserve bis Schlüsselspieler und Vertragslaufzeit von 2 bis 5 Saisons}}"
    },
    "aufstieg": {
@@ -200,7 +200,7 @@
     "nationen": "Nationen",
     "ligen": "Ligen",
     "vereine": "Vereine",
-    "text": "Alle Spieler sind erfunden, darum ist jede Karriere eine neue Geschichte. Wenn du magst, zeigt dir die Weltrangliste, wo deine Agentur im Vergleich zu anderen Spielern steht."
+    "text": "Alle Spieler sind erfunden. Wenn du magst, siehst du in der Weltrangliste, wo deine Agentur im Vergleich zu anderen steht."
    },
    "ruhe": {
     "h2": "Spiel, wie du willst.",
@@ -228,7 +228,7 @@
    "kopf": {
     "h1": "Das Fußballspiel, in dem du Spielerberater bist",
     "antwort": "<b>FootyAgent</b> ist ein Fußball-Berater-Spiel für iPhone und iPad. Du führst keinen Verein, du vertrittst Spieler: Du entdeckst sie, verhandelst ihre Verträge und Transfers und verdienst an jedem Deal mit. Kostenlos und offline spielbar.",
-    "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|0-660x900-1396|Transferangebot: 94.300 € Gehalt pro Woche, 6.301 € Gehaltsprovision für dich, 18,5 Mio. € Ablöse, 1,5 Mio. € Transfer-Provision und die Knöpfe Ablehnen und Annehmen}}"
+    "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|0-660x900-1396|Transferangebot: 94.300 € Gehalt pro Woche, 6.301 € Gehaltsprovision pro Woche für dich, 18,5 Mio. € Ablöse, 1,5 Mio. € Transfer-Provision und die Knöpfe Ablehnen und Annehmen}}"
    },
    "vergleich": {
     "id": "unterschied",
@@ -266,25 +266,25 @@
    "finden": {
     "id": "scouting",
     "h2": "Talente finden und unter Vertrag nehmen",
-    "text": "<p>In deinem Scouting tauchen laufend neue Talente auf. Du siehst, wie gut ein Spieler heute ist. Wie gut er werden kann, siehst du nur als Spanne. Besseres Scouting macht sie enger.</p><p>Unterschreibt er bei dir, legt ihr drei Dinge fest: deinen Anteil an seinen Transfers, deinen Anteil an seinem Gehalt und wie viele Saisons du ihn vertrittst.</p><p class=\"mehr\"><a href=\"/de/so-funktionierts/#scouting\">Mehr zum Scouting</a></p>",
+    "text": "<p>In deinem Scouting tauchen laufend neue Talente auf. Du siehst, wie gut ein Spieler heute ist. Wie gut er werden kann, siehst du nur als Spanne. Besseres Scouting macht sie enger.</p><p>Unterschreibt ein Spieler bei dir, legt ihr drei Dinge fest: deinen Anteil an seinen Transfers, deinen Anteil an seinem Gehalt und wie viele Saisons du ihn vertrittst.</p><p class=\"mehr\"><a href=\"/de/so-funktionierts/#scouting\">Mehr zum Scouting</a></p>",
     "bild": "{{schnitt:footyagent-de-beratervertrag.webp|0-660x184-892|Chat über einen Beratervertrag: Der Spieler bietet 8,0 % bei jedem Transfer und 9,8 % von seinem Gehalt für vier Saisons, du sagst zu}}"
    },
    "verhandeln": {
     "id": "verhandeln",
     "h2": "Verträge und Transfers verhandeln",
-    "text": "<p>Im Sommer- und im Winterfenster machen Vereine Angebote für deine Klienten. Du nimmst an, lehnst ab oder verhandelst nach – oder bietest einen Klienten selbst an.</p><p>Verhandelt wird über Spielzeit, Laufzeit und Gehalt. Wo die Grenze des Vereins liegt, sagt dir keiner. Gehst du drüber, ist der Deal weg.</p><p class=\"mehr\"><a href=\"/de/so-funktionierts/#verhandeln\">Mehr zum Verhandeln</a></p>",
+    "text": "<p>Im Sommer- und im Winterfenster machen Vereine Angebote für deine Klienten. Du nimmst an, lehnst ab oder verhandelst nach – oder bietest einen Klienten selbst an.</p><p>Verhandelt wird über Spielzeit, Laufzeit und Gehalt. Wo die Grenze des Vereins liegt, sagt dir keiner. Gehst du drüber, platzt der Deal.</p><p class=\"mehr\"><a href=\"/de/so-funktionierts/#verhandeln\">Mehr zum Verhandeln</a></p>",
     "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|24-636x585-914|Verhandlung: Spielzeit-Rolle von Reserve bis Schlüsselspieler und Vertragslaufzeit von 2 bis 5 Saisons}}"
    },
    "aufbauen": {
     "id": "agentur",
     "h2": "Deine Agentur aufbauen",
-    "text": "<p>Du fängst mit {{n.minClients}} Klienten in einem kleinen Büro an und arbeitest dich durch {{n.agencyTiers}} Stufen nach oben. Mitarbeiter, Lizenzen und Sponsoren helfen dir dabei, während rivalisierende Berater deine Klienten abwerben wollen.</p><p>Steck deine Provision in Vereinsanteile. Gehört dir mehr als die Hälfte, führst du den Klub als Präsident.</p><p class=\"mehr\"><a href=\"/de/so-funktionierts/#agentur\">Mehr zur Agentur</a></p>",
+    "text": "<p>Du fängst in einem kleinen Büro mit Platz für {{n.minClients}} Klienten an und arbeitest dich über {{n.agencyTiers}} Stufen nach oben. Mitarbeiter, Lizenzen und Sponsoren helfen dir dabei. Rivalen versuchen, dir deine Klienten abzuwerben.</p><p>Steck deine Provision in Vereinsanteile. Gehört dir mehr als die Hälfte, führst du den Verein als Präsident.</p><p class=\"mehr\"><a href=\"/de/so-funktionierts/#agentur\">Mehr zur Agentur</a></p>",
     "bild": "{{bild:wappen-880.webp|880|655|Die 23 Agentur-Wappen im Spiel: Medaillen aus Stahl, Schilde in Bronze, Silber und Gold und Pro-Wappen mit Eiskristallen}}"
    },
    "fakten": {
     "id": "voraussetzungen",
     "h2": "Was du brauchst",
-    "text": "<h3 id=\"preis\">Was kostet das Spiel?</h3><p>Nichts. Du kannst das ganze Spiel kostenlos spielen. Es gibt {{app.proPack.what.de}}.</p><h3 id=\"ipad\">Läuft es auf dem iPad?</h3><p>Ja. Es ist eine App für iPhone und iPad und nutzt auf dem iPad den ganzen Bildschirm.</p><h3 id=\"offline\">Brauche ich Internet?</h3><p>Zum Spielen nicht. <a href=\"/de/fussballmanager-offline/\">Was offline geht und was nicht</a></p>"
+    "text": "<h3 id=\"preis\">Was kostet das Spiel?</h3><p>Nichts. Das ganze Spiel ist kostenlos. Es gibt nur {{app.proPack.what.de}}.</p><h3 id=\"ipad\">Läuft es auf dem iPad?</h3><p>Ja. Es ist eine App für iPhone und iPad und nutzt auf dem iPad den ganzen Bildschirm.</p><h3 id=\"offline\">Brauche ich Internet?</h3><p>Zum Spielen nicht. <a href=\"/de/fussballmanager-offline/\">Was offline geht und was nicht</a></p>"
    },
    "schluss": {
     "h2": "Bereit für deinen ersten Klienten?",

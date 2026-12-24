@@ -16,6 +16,12 @@
 - [Updates](https://footyagent.app/updates/): What's new in FootyAgent, version by version.
 - [Football agent game](https://footyagent.app/football-agent-game/): What you do as an agent, how it differs from a manager game, and what you need to play.
 - [Deutsch](https://footyagent.app/de/): homepage
+- [Español](https://footyagent.app/es/): homepage
+- [Português (Brasil)](https://footyagent.app/pt-br/): homepage
+- [Français](https://footyagent.app/fr/): homepage
+- [Italiano](https://footyagent.app/it/): homepage
+- [Türkçe](https://footyagent.app/tr/): homepage
+- [Polski](https://footyagent.app/pl/): homepage
 - [App Store](https://apps.apple.com/app/id6790972595): Download
 
 ## Facts

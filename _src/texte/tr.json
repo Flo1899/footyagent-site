@@ -1,0 +1,309 @@
+{
+ "ui": {
+  "name": "Türkçe",
+  "skip": "İçeriğe geç",
+  "home": "Ana sayfa",
+  "nav": [
+   [
+    "/tr/futbolcu-menajeri-oyunu/",
+    "Oyun"
+   ],
+   [
+    "/tr/futbolcu-menajeri-oyunu/#gerekenler",
+    "Neler gerekiyor?"
+   ],
+   [
+    "/tr/#faq",
+    "Sorular"
+   ]
+  ],
+  "nav_label": "Ana menü",
+  "menue": "Menü ve dil",
+  "sprache": "Dil",
+  "angebot": "Bu sayfanın Türkçesi de var",
+  "schliessen": "Kapat",
+  "store": [
+   "App Store’dan",
+   "İndirin"
+  ],
+  "store_mini": "Oyunu indir",
+  "store_note": "Ücretsiz · iPhone ve iPad · iOS 17 veya üzeri",
+  "crumbs": "Sayfa yolu",
+  "tagline": "iPhone ve iPad için futbolcu menajeri oyunu.",
+  "fuss": [
+   {
+    "titel": "Oyun",
+    "links": [
+     [
+      "/tr/futbolcu-menajeri-oyunu/",
+      "Futbolcu menajeri oyunu"
+     ],
+     [
+      "/tr/futbolcu-menajeri-oyunu/#gerekenler",
+      "Neler gerekiyor?"
+     ],
+     [
+      "/tr/#faq",
+      "Sık sorulan sorular"
+     ]
+    ]
+   },
+   {
+    "titel": "Daha fazlası (İngilizce)",
+    "links": [
+     [
+      "/how-it-works/",
+      "Oyun nasıl işliyor?"
+     ],
+     [
+      "/offline-football-game/",
+      "İnternetsiz oynamak"
+     ],
+     [
+      "/features/negotiations/",
+      "Pazarlıklar"
+     ],
+     [
+      "/updates/",
+      "Güncellemeler"
+     ]
+    ]
+   },
+   {
+    "titel": "Hakkında (İngilizce)",
+    "links": [
+     [
+      "/press/",
+      "Basın kiti"
+     ],
+     [
+      "/about/",
+      "Geliştirici"
+     ]
+    ]
+   }
+  ],
+  "folgen": "Takip et",
+  "datenschutz": "Gizlilik ve künye",
+  "support": "Destek",
+  "og_locale": "tr_TR",
+  "app_beschreibung": "FootyAgent, iPhone ve iPad için bir futbolcu menajeri oyunu. Kulübün teknik direktörü değil, oyuncuların menajerisin: Yetenekleri keşfet, sözleşme, maaş ve transfer pazarlıklarını yap, yerel ajansını dünya çapına taşı.",
+  "sprachen": {
+   "en": "İngilizce",
+   "de": "Almanca",
+   "es": "İspanyolca",
+   "pt-BR": "Portekizce (Brezilya)",
+   "fr": "Fransızca",
+   "it": "İtalyanca",
+   "tr": "Türkçe",
+   "pl": "Lehçe"
+  },
+  "und": "ve",
+  "datum": "{tag} {monat} {jahr}",
+  "monate": [
+   "Ocak",
+   "Şubat",
+   "Mart",
+   "Nisan",
+   "Mayıs",
+   "Haziran",
+   "Temmuz",
+   "Ağustos",
+   "Eylül",
+   "Ekim",
+   "Kasım",
+   "Aralık"
+  ],
+  "steckbrief": [
+   [
+    "Cihazlar",
+    "iPhone ve iPad, iOS veya iPadOS {{app.minimumOs}} ve üzeri"
+   ],
+   [
+    "Fiyat",
+    "Ücretsiz, isteğe bağlı tek bir satın alma var (Pro Paket)"
+   ],
+   [
+    "Mod",
+    "Tek oyunculu, Dünya Sıralaması isteğe bağlı"
+   ],
+   [
+    "İnternet",
+    "Oynamak için gerekmiyor"
+   ],
+   [
+    "Diller",
+    "{{langlist}}"
+   ],
+   [
+    "Sürüm",
+    "{{version}} ({{versionDate}}), yaklaşık {{app.downloadSizeMB}} MB"
+   ],
+   [
+    "Yaş sınırı",
+    "{{app.ageRating}}"
+   ],
+   [
+    "Geliştirici",
+    "{{app.developer}}, Almanya"
+   ]
+  ],
+  "qr": "Bilgisayarda mısın? Kodu iPhone veya iPad kameranla tara."
+ },
+ "seiten": {
+  "home": {
+   "id": "home-tr",
+   "path": "/tr/",
+   "type": "home",
+   "crumb": "Ana sayfa",
+   "title": "FootyAgent – iPhone ve iPad için Futbolcu Menajeri Oyunu",
+   "description": "Kulüp yönetme, futbolcuların menajeri ol: Yetenekleri keşfet, sözleşme ve transfer pazarlığı yap, ajansını büyüt. Ücretsiz, internetsiz de oynanır.",
+   "start": {
+    "dachzeile": "iPhone ve iPad için futbolcu menajeri oyunu",
+    "h1": "<span class=\"zeile\">Hoca değil,</span> <span class=\"zeile\">menajer ol.</span>",
+    "lead": "FootyAgent bir futbolcu menajeri oyunu. Kulüp yönetmiyorsun, oyuncuları temsil ediyorsun: Transferlerini bağla, her anlaşmadan komisyonunu al.",
+    "bild": "{{geraet:footyagent-agent-contract-negotiation.webp|Oyunda bir sohbet: “Demek beni temsil etmek istiyorsun?” Oyuncu üç sezon için her transferden %9,7, maaşından %11,5 pay teklif ediyor, sen de kabul ediyorsun}}",
+    "hinweis": "<p class=\"hinweis\">Uygulama Türkçe, görseller İngilizce sürümden.</p>"
+   },
+   "angebot": {
+    "h2": "Oyuncuna talip çıktı. Karar senin.",
+    "text": "Teklif gelen kutuna düşüyor; bonservis bedeli de senin payın da belli. Kabul et, reddet ya da daha fazlasını iste.",
+    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Gelen kutusunda bir transfer teklifi: piyasa değeri 8,16 milyon dolar, bonservis bedeli 8,88 milyon dolar, komisyonun 1,04 milyon dolar; altında pazarlık, ret ve kabul düğmeleri}}"
+   },
+   "deal": {
+    "h2": "Her pazarlığın bir sınırı var.",
+    "text": "Oynama süresi, sözleşme yılı ve maaş için bastır. Fazla zorlarsan kulüp masadan kalkar.",
+    "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Transfer kararı: yedekten kilit oyuncuya dört ayrı rol, 2 ile 5 sezon arası sözleşme süresi, istediğin maaş ve haftalık maaş komisyonun}}"
+   },
+   "aufstieg": {
+    "h2": "Tek masadan zirveye.",
+    "text": "Yerel bir ajansı dünya çapına taşı. Ekibini kur, kulüp hissesi topla, sonunda başkanlık koltuğuna otur.",
+    "link": "/tr/futbolcu-menajeri-oyunu/#ajans",
+    "linktext": "Ajansın nasıl büyüyor?",
+    "bild": "{{bild:wappen-880.webp|880|655|Oyundaki 23 ajans arması: çelik madalyonlar, bronz, gümüş ve altın kalkanlar, buz kristalli Pro armalar}}"
+   },
+   "welt": {
+    "h2": "Koca bir futbol dünyası.",
+    "nationen": "ülke",
+    "ligen": "lig",
+    "vereine": "kulüp",
+    "text": "Bütün futbolcular hayal ürünü, o yüzden her kariyer ayrı bir hikâye. İstersen Dünya Sıralaması’nda ajansının başkalarınınkine göre nerede durduğuna bakarsın."
+   },
+   "ruhe": {
+    "h2": "Nasıl istersen öyle oyna.",
+    "liste": "<li><b>İnternetsiz</b><span>Kariyerinin tamamını internet olmadan oynarsın.</span></li>\n<li><b>Bekleme yok</b><span>Enerji çubuğu yok, sayaç yok. İster bir hafta oyna, ister bütün sezonu.</span></li>\n<li><b>Pay-to-win yok</b><span>İsteğe bağlı Pro Paket ek kayıt yuvaları, armalar ve altın renkli ajans adı getiriyor, ama oyunda avantaj sağlamıyor.</span></li>\n<li><b>Hesap gerekmiyor</b><span>Apple ile giriş isteğe bağlı; cihazlarını eşitliyor.</span></li>"
+   },
+   "fragen": {
+    "h2": "Aklında soru kalmasın.",
+    "faq": "{{faq:difference,free,offline,account,real-clubs}}",
+    "mehr": ""
+   },
+   "schluss": {
+    "h2": "İlk oyuncun seni bekliyor.",
+    "text": "iPhone ve iPad için App Store’da ücretsiz."
+   },
+   "kontakt": "Sorun mu var, önerin mi, yoksa hata mı buldun? Bu oyunu tek başıma yapıyorum. Bana yaz:"
+  },
+  "game": {
+   "id": "game-tr",
+   "path": "/tr/futbolcu-menajeri-oyunu/",
+   "type": "intent",
+   "crumb": "Futbolcu menajeri oyunu",
+   "teaser": "Menajer olarak ne yaparsın, kulüp yönettiğin oyunlardan farkı ne, oynamak için ne gerekiyor?",
+   "title": "iPhone için Futbolcu Menajeri Oyunu: Hoca Değil, Menajer",
+   "description": "Futbolcu menajeri olduğun bir oyun mu arıyorsun? FootyAgent tam bu: Oyuncuları temsil et, sözleşme ve transfer pazarlığı yap, komisyonunu al.",
+   "kopf": {
+    "h1": "Futbolcu menajeri olduğun futbol oyunu",
+    "antwort": "<b>FootyAgent</b>, iPhone ve iPad için bir futbolcu menajeri oyunu. Kulüp yönetmiyorsun, oyuncuları temsil ediyorsun: Onları keşfediyor, sözleşme ve transfer pazarlıklarını yapıyor, her anlaşmadan komisyon alıyorsun. Ücretsiz, internetsiz de oynanıyor.",
+    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Gelen kutusunda bir transfer teklifi: piyasa değeri 8,16 milyon dolar, bonservis bedeli 8,88 milyon dolar, komisyonun 1,04 milyon dolar; altında pazarlık, ret ve kabul düğmeleri}}"
+   },
+   "vergleich": {
+    "id": "fark",
+    "h2": "Futbol menajerlik oyunlarından farkı ne?",
+    "text": "Futbol menajerlik oyunlarında tek bir kulüpten sorumlusun. Burada ise birçok kulüpteki oyuncular için çalışıyorsun ve hiç ilk 11 kurmuyorsun.",
+    "manager": "Menajerlik oyunları",
+    "zeilen": [
+     [
+      "Sen kimsin?",
+      "kulübün teknik direktörü ya da yöneticisi",
+      "futbolcuların menajeri"
+     ],
+     [
+      "Neye karar veriyorsun?",
+      "ilk 11, taktik, antrenman",
+      "sözleşme, maaş, oynama süresi, transfer, kiralık"
+     ],
+     [
+      "Oyuncuların",
+      "tek bir kadro",
+      "farklı kulüplerde en fazla {{n.maxClients}} futbolcu"
+     ],
+     [
+      "Paran",
+      "kulübün bütçesi",
+      "kendi komisyonun"
+     ],
+     [
+      "Nasıl kazanıyorsun?",
+      "sahadaki sonuçlarla",
+      "iyi anlaşmalarla ve artan itibarınla"
+     ]
+    ]
+   },
+   "finden": {
+    "id": "kesfet",
+    "h2": "Yeteneği bul, imzayı attır",
+    "text": "<p>Gözlemci ağın karşına sürekli yeni yetenekler çıkarıyor. Bir oyuncunun bugün ne kadar iyi olduğunu görüyorsun, potansiyelini ise sadece bir aralık olarak. Ağın geliştikçe bu aralık daralıyor.</p><p>Bir oyuncu sana imza atarken üç konuda anlaşıyorsunuz: transferlerinden alacağın pay, maaşından alacağın pay ve onu kaç sezon temsil edeceğin.</p>",
+    "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Menajerlik sözleşmesi için sohbet: Oyuncu üç sezon için her transferden %9,7, maaşından %11,5 pay teklif ediyor, sen de kabul ediyorsun}}"
+   },
+   "verhandeln": {
+    "id": "pazarlik",
+    "h2": "Sözleşme ve transfer pazarlığı yap",
+    "text": "<p>Yaz ve kış transfer dönemlerinde kulüpler oyuncuların için teklif yapıyor. Kabul ediyor, reddediyor ya da pazarlığa oturuyorsun. İstersen oyuncunu bir kulübe kendin öneriyorsun.</p><p>Kadrodaki rolü, sözleşme süresi ve maaşı pazarlığa açık. Kulübün sınırı nerede, kimse söylemiyor. O sınırı aşarsan anlaşma yatar.</p>",
+    "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Transfer kararı: yedekten kilit oyuncuya dört ayrı rol, 2 ile 5 sezon arası sözleşme süresi, istediğin maaş ve haftalık maaş komisyonun}}"
+   },
+   "aufbauen": {
+    "id": "ajans",
+    "h2": "Ajansını büyüt",
+    "text": "<p>Sadece {{n.minClients}} oyuncuya yer olan küçük bir ofiste başlıyor, {{n.agencyTiers}} kademeyi tek tek çıkıyorsun. Personel, lisanslar ve sponsorlar işini kolaylaştırıyor; rakip menajerler ise oyuncularını ayartmaya çalışıyor.</p><p>Komisyonunu kulüp hisselerine yatır. Hisselerin yarısından fazlası sende olursa kulübü başkan olarak sen yönetiyorsun.</p>",
+    "bild": "{{bild:wappen-880.webp|880|655|Oyundaki 23 ajans arması: çelik madalyonlar, bronz, gümüş ve altın kalkanlar, buz kristalli Pro armalar}}"
+   },
+   "fakten": {
+    "id": "gerekenler",
+    "h2": "Oynamak için ne gerekiyor?",
+    "text": "<h3 id=\"fiyat\">Oyun paralı mı?</h3><p>Hayır. Oyunun tamamını ücretsiz oynayabilirsin. İsteğe bağlı tek bir satın alma var: Pro Paket. Bir kez ödüyorsun; yeni kariyerler için iki ek kayıt yuvası, özel ajans armaları ve altın renkli ajans adı alıyorsun. Oyunda avantaj sağlamıyor.</p><h3 id=\"ipad\">iPad’de çalışıyor mu?</h3><p>Evet. iPhone ve iPad için tek uygulama var, iPad’de ekranın tamamını kullanıyor.</p><h3 id=\"internet\">İnternet gerekiyor mu?</h3><p>Oynamak için gerekmiyor. Sadece Dünya Sıralaması, cihazlar arası eşitleme ve iCloud yedeklemesi bağlantı istiyor; hepsi isteğe bağlı.</p>"
+   },
+   "schluss": {
+    "h2": "İlk oyuncuna hazır mısın?",
+    "text": "FootyAgent, iPhone ve iPad için App Store’da ücretsiz."
+   }
+  }
+ },
+ "faq": [
+  {
+   "id": "difference",
+   "q": "FootyAgent ile futbol menajerlik oyunları arasındaki fark ne?",
+   "a": "Futbol menajerlik oyunlarında tek bir kulübü yönetir, maç kazanırsın. Burada futbolcu menajerisin: Birçok kulüpteki oyuncuları temsil edersin. Yeteneği erken keşfeden, iyi pazarlık yapan ve transferin zamanını tutturan öne geçer. Paranı ödüllerden değil, komisyondan kazanırsın. <a href=\"/tr/futbolcu-menajeri-oyunu/#fark\">İkisinin karşılaştırması</a>"
+  },
+  {
+   "id": "free",
+   "q": "FootyAgent ücretsiz mi?",
+   "a": "Evet. İndirmesi ücretsiz, oyunun tamamını da para ödemeden oynayabilirsin."
+  },
+  {
+   "id": "offline",
+   "q": "FootyAgent internetsiz oynanır mı?",
+   "a": "Evet. Kariyerinin tamamını internet olmadan oynarsın. Sadece Dünya Sıralaması, cihazlar arası eşitleme ve iCloud yedeklemesi gibi ekstralar bağlantı ister."
+  },
+  {
+   "id": "account",
+   "q": "Hesap açmam gerekiyor mu?",
+   "a": "Hayır, hesapsız oynayabilirsin. iCloud’a giriş yaptıysan uygulama ilerlemeni oraya yedekler. İstersen Apple ile giriş yaparsın; o zaman bütün cihazların aynı kaydı kullanır. Bu kayıt Almanya’daki bir sunucuda saklanır."
+  },
+  {
+   "id": "real-clubs",
+   "q": "Oyunda gerçek kulüpler ve futbolcular var mı?",
+   "a": "Hayır. Bütün futbolcular hayal ürünü, {{n.clubs}} kulüp de adını şehirlerden alıyor."
+  }
+ ]
+}
