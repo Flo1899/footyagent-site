@@ -4,6 +4,7 @@
 
 ## Official pages
 
+- [Football agent game](https://footyagent.app/football-agent-game/): What you do as an agent, how it differs from a manager game, and what you need to play.
 - [About](https://footyagent.app/about/): One developer, one idea: the football business from the agent's side.
 - [FAQ](https://footyagent.app/faq/): Short answers about price, devices, offline play and how the game works.
 - [Agency management](https://footyagent.app/features/agency-management/): Office, staff, licences, sponsors, and one day your own club.
@@ -14,7 +15,6 @@
 - [Playing offline](https://footyagent.app/offline-football-game/): What works without internet, what doesn't, and how to check it before a flight.
 - [Press kit](https://footyagent.app/press/): Facts, descriptions, screenshots and the app icon for articles and videos.
 - [Updates](https://footyagent.app/updates/): What's new in FootyAgent, version by version.
-- [Football agent game](https://footyagent.app/football-agent-game/): What you do as an agent, how it differs from a manager game, and what you need to play.
 - [Deutsch](https://footyagent.app/de/): homepage
 - [Español](https://footyagent.app/es/): homepage
 - [Português (Brasil)](https://footyagent.app/pt-br/): homepage

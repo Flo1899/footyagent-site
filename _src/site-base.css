@@ -20,7 +20,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Ro
 img,svg{display:block;max-width:100%}
 a{color:var(--neon);text-underline-offset:3px}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
-h1,h2,h3{line-height:1.08;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h1,h2,h3{hyphens:manual;overflow-wrap:break-word;line-height:1.08;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
 h1{font-size:clamp(2rem,10.6vw,4.4rem);line-height:1.02;letter-spacing:-.035em}
 h2{font-size:clamp(1.8rem,6.6vw,2.9rem)}
 h3{font-size:1.15rem;line-height:1.25;letter-spacing:-.01em}
@@ -38,7 +38,7 @@ section{padding-block:calc(var(--luft)/2)}
 
 /* ---------- Kopfleiste ---------- */
 header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-bottom:1px solid var(--linie)}
-.top-in{width:var(--seite);margin-inline:auto;display:flex;align-items:center;gap:8px;min-height:60px}
+.top-in{width:var(--seite);margin-inline:auto;display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;min-height:60px}
 .marke{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:800;letter-spacing:-.02em;font-size:1.08rem;color:var(--text);text-decoration:none}
 .marke img{width:32px;height:32px;border-radius:8px}
 .gruen{color:var(--aktion)}
@@ -46,6 +46,7 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-
 .nav a{color:var(--text-2);text-decoration:none;font-weight:600;font-size:.96rem;padding:10px 12px;border-radius:10px}
 .nav a:hover,.nav a[aria-current="page"]{color:var(--text)}
 .top-rechts{margin-left:auto;display:flex;align-items:center;gap:8px}
+@media (max-width:350px){.marke{font-size:1rem;gap:7px}.marke img{width:28px;height:28px}.top-in,.top-rechts{column-gap:4px}}
 /* Ein Menü für alles: am Handy Seiten + Sprachen, am Rechner nur Sprachen */
 .menue{position:relative}
 .menue summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;min-height:44px;min-width:44px;justify-content:center;
@@ -76,6 +77,7 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-
 .knopf.mini{white-space:nowrap;min-height:44px;padding:0 14px;border-radius:12px;gap:7px;font-size:.95rem}
 .knopf.mini svg{width:16px;height:16px;margin-top:-2px}
 @media (max-width:380px){.knopf.mini{padding:0 12px}.knopf.mini svg{display:none}}
+@media (max-width:350px){.knopf.mini{padding:0 10px;font-size:.9rem}.menue summary{padding:0 6px}}
 .hinweis{margin-top:4px;text-wrap:balance;font-size:.95rem;color:var(--text-2)}
 .cta-notiz{display:block;margin-top:12px;font-size:.95rem;color:var(--text-2)}
 
@@ -107,7 +109,7 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-
 .hell{background:var(--grund-2)}
 
 /* ---------- Zahlen ---------- */
-.zahlen{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px;list-style:none}
+.zahlen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(5.2rem,100%),1fr));gap:10px;margin-top:30px;list-style:none}
 .zahlen b{display:block;font-size:clamp(2.1rem,10vw,4.4rem);line-height:1;font-weight:800;letter-spacing:-.04em;color:var(--gold);font-variant-numeric:tabular-nums}
 .zahlen+.lead{margin-top:26px}
 .zahlen span{display:block;margin-top:6px;color:var(--text-2);font-size:1rem}
@@ -121,7 +123,7 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-
 /* ---------- Abschluss ---------- */
 .schluss{text-align:center;background:linear-gradient(180deg,var(--grund) 0%,var(--rasen) 100%)}
 .schluss img.icon{width:104px;height:104px;border-radius:24px;margin:0 auto 22px;box-shadow:0 16px 40px rgba(0,0,0,.5)}
-.schluss .lead{margin:14px auto 24px}
+.schluss .lead{margin:14px auto 24px;text-wrap:balance}
 
 /* ---------- Ab Tablet ---------- */
 @media (min-width:861px) and (max-width:1100px){.hero h1{font-size:5.3vw}}
@@ -130,7 +132,7 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-
   .menue-seiten{display:none}
   .menue summary .strich{display:none}
   .sprachkuerzel{display:inline-flex;align-items:center;gap:7px}
-  .hero .seite{grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;justify-items:start;text-align:left;padding-top:56px;min-height:min(680px,86vh)}
+  .hero .seite{grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;justify-items:start;text-align:left;padding-block:56px 40px;min-height:min(680px,86vh)}
   .hero .lead{margin:20px 0 28px;max-width:38ch}
   .hero .phone{width:330px;margin:0 auto -170px;align-self:start}
   .szene .seite{grid-template-columns:1fr 1fr;gap:clamp(48px,7vw,96px)}

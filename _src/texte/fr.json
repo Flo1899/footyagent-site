@@ -200,9 +200,9 @@
    },
    "schluss": {
     "h2": "Votre premier client vous attend.",
-    "text": "Sans compte, sans attente, sans pay-to-win."
+    "text": "Sans compte, sans attente, sans pay‑to‑win."
    },
-   "kontakt": "Une question, un avis, un bug ? Je suis {{app.developer}}, en Allemagne, et je développe FootyAgent en solo. Écrivez-moi :"
+   "kontakt": "Une question, un avis, un bug ? Je suis {{app.developer}}, en Allemagne, et je développe FootyAgent en solo. Écrivez‑moi :"
   },
   "game": {
    "id": "game-fr",

@@ -112,11 +112,11 @@ def fill(text: str, lang: str) -> str:
 
 
 def cta(pos: str, lang: str, note: bool = True, cls: str = "") -> str:
-    """App-Store-Knopf. »mini« = Kopfleiste: ein kurzes Wort, der volle Name steht für Screenreader dabei."""
+    """App-Store-Knopf. »mini« = Kopfleiste: ein kurzes Wort, dahinter der volle Name für Screenreader."""
     u = UI[lang]
     klein, gross = u["store"]
     if cls == "mini":
-        text = f'<span aria-hidden="true">{esc(u["store_mini"])}</span><span class="nur-sr">{esc(klein)} {esc(gross)}</span>'
+        text = f'{esc(u["store_mini"])}<span class="nur-sr"> – {esc(klein)} {esc(gross)}</span>'
     else:
         text = f'<span><span class="klein">{esc(klein)}</span> <span class="gross">{esc(gross)}</span></span>'
     btn = f'<a class="knopf{(" " + cls) if cls else ""}" data-cta="{esc(pos)}" href="{esc(store_url())}">{APPLE_SVG}{text}</a>'
@@ -175,6 +175,9 @@ def schnitt(arg: str) -> str:
 
 
 def faq_html(lang: str, only: list[str] | None = None) -> str:
+    fehlt = set(only or []) - {f["id"] for f in FAQ[lang]}
+    if fehlt:
+        raise SystemExit(f"Unbekannte FAQ-id ({lang}): {', '.join(sorted(fehlt))}")
     items = []
     for f in FAQ[lang]:
         if only and f["id"] not in only:
@@ -283,6 +286,10 @@ def read_pages() -> list[dict]:
 
 PAGES = read_pages()
 BY_ID = {p["id"]: p for p in PAGES}
+for _feld in ("id", "path"):
+    _werte = [p[_feld] for p in PAGES]
+    if len(set(_werte)) < len(_werte):
+        raise SystemExit(f"{_feld} doppelt vergeben: {sorted({w for w in _werte if _werte.count(w) > 1})}")
 
 
 def alternates(page: dict) -> dict:
@@ -381,7 +388,8 @@ def mini_css(css: str) -> str:
 
 CSS = mini_css(CSS_RAW)
 SEITE_JS = re.sub(r"\s*\n\s*", "", re.sub(r"(?m)^\s*//.*$", "", (SRC / "seite.js").read_text("utf-8"))).strip()
-BUILD_ID = hashlib.sha1((json.dumps(DATA, sort_keys=True) + json.dumps(RELEASES) +
+# Kennung des Stands (steht in jeder Seite): ändert sich mit jeder Quelle, damit die Prüfung nach dem Deploy greift
+BUILD_ID = hashlib.sha1((json.dumps([DATA, RELEASES, FAQ, TEXTE], sort_keys=True) + CSS + SEITE_JS + "".join(p["body"] for p in PAGES) +
                          (ROOT / "assets/site.js").read_text("utf-8")).encode()).hexdigest()[:10]
 
 
@@ -500,6 +508,8 @@ def pl_umbruch(body: str) -> str:
 
 def render(page: dict) -> str:
     body = macros(page["body"], page)
+    if "{{" in body:                                # vertippter Baustein: lieber abbrechen als Rohtext veröffentlichen
+        raise SystemExit(f'{page["src"]}: unbekannter Baustein {re.search(r"{{[^}]*}*", body).group(0)}')
     if page["lang"] == "pl":
         body = pl_umbruch(body)
     return (f'<!DOCTYPE html>\n<html lang="{page["lang"]}">\n<head>\n{head(page)}\n</head>\n<body>\n'
@@ -508,9 +518,11 @@ def render(page: dict) -> str:
 
 
 def redirect_page(ziel: dict) -> str:
-    """Aufgelöste Seite: sofortige Weiterleitung (GitHub Pages kann kein 301; Google wertet refresh=0 als dauerhaft)."""
+    """Aufgelöste Seite: sofortige Weiterleitung (GitHub Pages kann kein 301; Google wertet refresh=0 als dauerhaft).
+    Das Skript nimmt Herkunft (utm_…) und Sprungmarke mit, sonst ginge die Kampagne des App-Store-Knopfs verloren."""
     return (f'<!DOCTYPE html>\n<html lang="{ziel["lang"]}">\n<head>\n<meta charset="utf-8">\n<title>{esc(ziel["title"])}</title>\n'
-            f'<link rel="canonical" href="{ORIGIN}{ziel["path"]}">\n<meta http-equiv="refresh" content="0; url={ziel["path"]}">\n'
+            f'<link rel="canonical" href="{ORIGIN}{ziel["path"]}">\n<script>location.replace("{ziel["path"]}"+location.search+location.hash)</script>\n'
+            f'<noscript><meta http-equiv="refresh" content="0; url={ziel["path"]}"></noscript>\n'
             f'</head>\n<body><p><a href="{ziel["path"]}">{esc(ziel["title"])}</a></p></body>\n</html>\n')
 
 
@@ -598,7 +610,7 @@ def llms_txt() -> str:
              f"Free, no ads, playable offline, no account needed. Developer: {APP['developer']} ({APP['developerCountry']['en']}). "
              f"Current version {APP['currentVersion']}.", "",
              "## Official pages", ""]
-    for p in PAGES:
+    for p in sorted(PAGES, key=lambda p: p.get("pair") != "game"):       # Hauptseite zuerst
         if p["lang"] == "en" and p.get("teaser"):
             lines.append(f'- [{p["crumb"]}]({ORIGIN}{p["path"]}): {html.unescape(p["teaser"])}')
     lines += [f'- [{UI[l]["name"]}]({ORIGIN}{home_path(l)}): homepage' for l in LANGS if l != "en"]

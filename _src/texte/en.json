@@ -212,7 +212,7 @@
    },
    "schluss": {
     "h2": "Your first client is waiting.",
-    "text": "No account, no waiting, no pay-to-win."
+    "text": "No account, no waiting, no pay‑to‑win."
    },
    "kontakt": "Questions, feedback or a bug? I'm {{app.developer}} from Germany, and I make FootyAgent on my own. Write to me:"
   },
@@ -278,7 +278,7 @@
     "id": "agency",
     "h2": "Build your agency",
     "text": "<p>You start in a small office with room for {{n.minClients}} clients and work your way up through {{n.agencyTiers}} tiers. Staff, licences and sponsors help you get there, while rival agents try to lure your clients away.</p><p>Put your commission into club shares. Own more than half and you run the club as its president.</p><p class=\"mehr\"><a href=\"/features/agency-management/\">Agency management in detail</a></p>",
-    "bild": "{{schnitt:footyagent-season-summary.webp|39-621x347-1129|Summary of season 20: 7 transfers arranged, $13.4 million commission earned, 8 clients, reputation 78}}"
+    "bild": "{{schnitt:footyagent-season-summary.webp|46-614x354-1122|Summary of season 20: 7 transfers arranged, $13.4 million commission earned, 8 clients, reputation 78}}"
    },
    "fakten": {
     "id": "requirements",

@@ -149,7 +149,7 @@ von 800 ms nur einmal (Doppelklick, Klick + Mittelklick); Rechtsklick zählt nic
 
 | Ereignis | Eigenschaften | Wann |
 |---|---|---|
-| `language_changed` | `from`, `to`, `page` | Klick auf DE/EN im Kopf |
+| `language_changed` | `from`, `to`, `page` | Klick auf eine Sprache (Menü, Fußzeile oder Sprachangebot) |
 | `faq_opened` | `question_id`, `page` | eine FAQ-Antwort wird aufgeklappt (Zuklappen zählt nicht) |
 | `outbound_link_clicked` | `destination`, `destination_host`, `page`, `link_location` (`header`/`body`/`footer`) | Link auf fremde Domain (außer App-Store-Knöpfe) |
 

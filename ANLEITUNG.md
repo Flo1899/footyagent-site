@@ -27,7 +27,7 @@ Die **erzeugten** Dateien liegen im Repo und werden von GitHub Pages direkt ausg
 | `_src/og/` | Vorlage + Skript für das Link-Vorschaubild |
 | `assets/site.js` | Kanal-Erkennung, App-Store-Kampagnen, Ereignisse, PostHog-Laden, Sprachhinweis |
 | `assets/` | Bilder (WebP), Icon, OG-Bild |
-| `datenschutz/index.html` | **von Hand gepflegt** (nicht generiert) – Datenschutz-URL im App Store |
+| `datenschutz/index.html` | **von Hand gepflegt** (nicht generiert); nach einer Änderung einmal `build.py` laufen lassen, damit das Datum in der Sitemap stimmt – Datenschutz-URL im App Store |
 | `CNAME` | `footyagent.app` – nie ändern |
 | `_config.yml` | sagt Jekyll (GitHub Pages), welche Dateien nicht veröffentlicht werden |
 | `.github/workflows/` | Prüfung bei jedem Push, wöchentlicher App-Store-Abgleich |
@@ -94,7 +94,7 @@ description: …             # ≤ 160 Zeichen
 | Schreibweise | Ergebnis |
 |---|---|
 | `{{n.nations}}`, `{{n.clubs}}`, `{{app.minimumOs}}`, `{{site.supportEmail}}` | Wert aus `product.json` (unbekannter Pfad = Abbruch, kein stiller Fehler) |
-| `{{version}}`, `{{versionDate}}`, `{{releaseDate}}`, `{{langlist}}`, `{{langcount}}`, `{{releasecount}}` | abgeleitete Werte |
+| `{{version}}`, `{{versionDate}}`, `{{releaseDate}}`, `{{langlist}}`, `{{langcount}}` | abgeleitete Werte |
 | `{{cta:hero}}` | Download-Knopf mit Hinweiszeile; Wort nach `:` = `cta_position` |
 | `{{schnitt:datei.webp\|24-636x717-1165\|Alt-Text}}` | Ausschnitt eines Bildschirmfotos: links-rechts x oben-unten in Bildpunkten des 660 × 1434 großen Bildes |
 | `{{geraet:datei.webp\|Alt-Text}}` | ganzes Bildschirmfoto im Handyrahmen (nur im ersten Bildschirm, lädt sofort) |
