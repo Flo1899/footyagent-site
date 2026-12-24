@@ -106,6 +106,7 @@ code{overflow-wrap:anywhere}
 
 /* Freistehendes Bild (Wappen) */
 .frei{width:min(520px,100%);height:auto;margin-inline:auto;border-radius:20px}
+.bildzeile{max-width:46ch;margin:14px auto 0;text-align:center;text-wrap:balance;font-size:.95rem;color:var(--text-2)}
 
 /* QR-Code: nur am Rechner, dort lässt sich die App nicht laden */
 .qr{display:none}

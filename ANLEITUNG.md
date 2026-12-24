@@ -142,7 +142,7 @@ cwebp -q 80 /tmp/klein.png -o assets/footyagent-<inhalt>.webp      # z. B. footy
 
 Immer 660 × 1434: Die Ausschnitte rechnen damit, und kleinere Bilder sind auf dem iPhone unscharf. Ersetzt man ein Bild
 unter gleichem Namen, die Ausschnitte (`{{schnitt:…}}`) kurz ansehen. Der Alt-Text beschreibt **das tatsächliche Bild**
-(was steht drauf?), nicht Werbung. Auf der Startseite keine Bilder mit Namen zeigen, die an echte Spieler erinnern.
+(was steht drauf?), nicht Werbung.
 
 **Link-Vorschaubilder** (`assets/footyagent-og.jpg`, deutsch `footyagent-og-de.jpg`, 1200×630) – Vorlage `_src/og/og.html`
 anpassen, dann (für Deutsch `og.html?de` und den anderen Dateinamen):

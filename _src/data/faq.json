@@ -19,7 +19,7 @@
     {
       "id": "free",
       "q": "Is FootyAgent free?",
-      "a": "Yes. FootyAgent is free to download, and you can play the complete game for free, without ads."
+      "a": "Yes. The complete game is free, without ads and without a subscription. The only purchase, the one-time Pro Pack, is optional and gives no advantage in the game."
     },
     {
       "id": "iap",
@@ -111,7 +111,7 @@
     {
       "id": "kostenlos",
       "q": "Ist FootyAgent kostenlos?",
-      "a": "Ja. Du kannst das ganze Spiel kostenlos spielen, ohne Werbung und ohne Abo. Der einzige Kauf, das Pro-Paket, ist freiwillig und bringt keinen Vorteil im Spiel."
+      "a": "Ja. Du kannst das ganze Spiel kostenlos spielen, ohne Werbung und ohne Abo. Der einzige Kauf, das einmalige Pro-Paket, ist freiwillig und bringt keinen Vorteil im Spiel."
     },
     {
       "id": "in-app-kaeufe",

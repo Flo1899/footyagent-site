@@ -1,8 +1,7 @@
 # Übergabe: footyagent.app
 
 **Stand 24.12.2026** (Dezember-Ausbau: neue Gestaltung, acht Sprachen; davor 05.10.2026 Umbau auf Generator, Intent-Seiten
-und Analytics). Was im Dezember passiert ist: [`docs/bericht-dezember.md`](docs/bericht-dezember.md), offene Entscheidungen:
-[`docs/fragen-dezember.md`](docs/fragen-dezember.md).
+und Analytics).
 Diese Datei richtet sich an alle, die an der Website arbeiten – Menschen wie KI-Assistenten.
 Wie die Seite gebaut ist und gepflegt wird, steht in [`ANLEITUNG.md`](ANLEITUNG.md); hier stehen die Spielregeln.
 
@@ -46,8 +45,8 @@ den Link weiterverwenden (JSON-LD, `llms.txt`, Presse), steht der neutrale Link 
 **Sprachen:** EN (`/`) und DE (`/de/`) sind vollständig. Die sechs weiteren App-Sprachen haben bewusst nur je zwei Seiten
 (Startseite, Spielseite). Fassungen derselben Seite gemeinsam pflegen. Keine ungeprüften Übersetzungen, keine Massen-Seiten.
 
-**»Ohne Werbung«** steht nur dort, wo es vor dem Dezember schon stand (en/de), nicht in den sechs weiteren Sprachen –
-siehe Frage 1 in `docs/fragen-dezember.md`.
+**»Ohne Werbung«** steht nur auf den deutschen und englischen Seiten. In den sechs weiteren Sprachen nicht ohne
+Rücksprache mit dem Betreiber ergänzen.
 
 **Datenschutztext nicht eigenmächtig ändern** – rechtliche Texte formuliert Florian bzw. seine Beratung.
 

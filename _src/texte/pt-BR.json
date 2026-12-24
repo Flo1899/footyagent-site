@@ -27,7 +27,7 @@
    "App Store"
   ],
   "store_mini": "Baixar app",
-  "store_note": "Grátis · iPhone e iPad · iOS 17 ou posterior",
+  "store_note": "Grátis · funciona offline · iOS 17 ou posterior",
   "crumbs": "Trilha de navegação",
   "tagline": "O jogo de empresário de futebol para iPhone e iPad.",
   "fuss": [
@@ -180,14 +180,14 @@
     "text": "Transforme uma agência local em uma agência mundial. Monte sua equipe, compre ações de clubes e vire presidente de um deles.",
     "link": "/pt-br/jogo-empresario-de-futebol/#agencia",
     "linktext": "Como sua agência cresce",
-    "bild": "{{bild:wappen-880.webp|880|655|Os 23 escudos de agência do jogo: medalhas de aço, modelos em bronze, prata e ouro e escudos Pro com cristais de gelo}}"
+    "bild": "<div>{{bild:wappen-880.webp|880|655|Os 23 escudos de agência do jogo: medalhas de aço, modelos em bronze, prata e ouro e escudos Pro com cristais de gelo}}<p class=\"bildzeile\">6 escudos já são seus no começo, 9 você conquista jogando e 8 vêm com o Pacote Pro.</p></div>"
    },
    "welt": {
     "h2": "Um mundo inteiro de futebol.",
     "nationen": "países",
     "ligen": "ligas",
     "vereine": "clubes",
-    "text": "Todos os jogadores são fictícios, então cada carreira é uma história nova. Se quiser, compare sua agência com as de outras pessoas no Ranking Mundial."
+    "text": "Os clubes têm nomes de cidades e todos os jogadores são fictícios. Se quiser, compare sua agência com as de outras pessoas no Ranking Mundial."
    },
    "ruhe": {
     "h2": "Jogue do seu jeito.",
@@ -200,9 +200,9 @@
    },
    "schluss": {
     "h2": "Seu primeiro cliente está esperando.",
-    "text": "Grátis na App Store para iPhone e iPad."
+    "text": "Sem cadastro, sem espera, sem pay-to-win."
    },
-   "kontakt": "Dúvida, sugestão ou algum erro? O FootyAgent é feito por um desenvolvedor só. Fale comigo:"
+   "kontakt": "Dúvida, sugestão ou algum erro? Sou {{app.developer}}, da Alemanha, e desenvolvo o FootyAgent por conta própria. Fale comigo:"
   },
   "game": {
    "id": "game-pt-br",

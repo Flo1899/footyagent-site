@@ -27,7 +27,7 @@
    "l’App Store"
   ],
   "store_mini": "Télécharger",
-  "store_note": "Gratuit · iPhone et iPad · dès iOS 17",
+  "store_note": "Gratuit · jouable hors ligne · dès iOS 17",
   "crumbs": "Fil d’Ariane",
   "tagline": "Le jeu d’agent de joueurs pour iPhone et iPad.",
   "fuss": [
@@ -180,14 +180,14 @@
     "text": "Faites d’une agence locale une agence mondiale. Embauchez, achetez des parts dans un club – et devenez-en le président.",
     "link": "/fr/jeu-agent-de-joueurs/#agence",
     "linktext": "Comment votre agence grandit",
-    "bild": "{{bild:wappen-880.webp|880|655|Les 23 blasons d’agence du jeu : médaillons en acier, écus en bronze, en argent et en or, et blasons Pro sertis de cristaux de glace}}"
+    "bild": "<div>{{bild:wappen-880.webp|880|655|Les 23 blasons d’agence du jeu : médaillons en acier, écus en bronze, en argent et en or, et blasons Pro sertis de cristaux de glace}}<p class=\"bildzeile\">6 blasons sont à vous dès le début, 9 se gagnent en jouant et 8 font partie du Pack Pro.</p></div>"
    },
    "welt": {
     "h2": "Toute une planète foot.",
     "nationen": "pays",
     "ligen": "championnats",
     "vereine": "clubs",
-    "text": "Tous les joueurs sont inventés, alors chaque carrière est une nouvelle histoire. Si vous le souhaitez, le classement mondial vous montre où en est votre agence face à celles des autres participants."
+    "text": "Les clubs portent le nom de leur ville et tous les joueurs sont inventés. Si vous le souhaitez, le classement mondial vous montre où en est votre agence face à celles des autres participants."
    },
    "ruhe": {
     "h2": "Jouez comme vous voulez.",
@@ -200,9 +200,9 @@
    },
    "schluss": {
     "h2": "Votre premier client vous attend.",
-    "text": "Gratuit sur l’App Store, pour iPhone et iPad."
+    "text": "Sans compte, sans attente, sans pay-to-win."
    },
-   "kontakt": "Une question, un avis, un bug ? Une seule personne développe FootyAgent. Écrivez-moi :"
+   "kontakt": "Une question, un avis, un bug ? Je suis {{app.developer}}, en Allemagne, et je développe FootyAgent en solo. Écrivez-moi :"
   },
   "game": {
    "id": "game-fr",

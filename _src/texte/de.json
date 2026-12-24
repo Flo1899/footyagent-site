@@ -31,7 +31,7 @@
    "App Store"
   ],
   "store_mini": "App laden",
-  "store_note": "Kostenlos · iPhone & iPad · ab iOS 17",
+  "store_note": "Kostenlos · offline spielbar · ab iOS 17",
   "qr": "Am Rechner? Scanne den Code mit deinem iPhone oder iPad.",
   "crumbs": "Navigationspfad",
   "tagline": "Das Fußball-Berater-Spiel für iPhone und iPad.",
@@ -193,14 +193,14 @@
     "text": "Mach aus einer lokalen Agentur eine weltweite. Stell Leute ein, kauf Vereinsanteile – und werde Präsident.",
     "link": "/de/so-funktionierts/#agentur",
     "linktext": "So wächst deine Agentur",
-    "bild": "{{bild:wappen-880.webp|880|655|Die 23 Agentur-Wappen im Spiel: Medaillen aus Stahl, Schilde in Bronze, Silber und Gold und Pro-Wappen mit Eiskristallen}}"
+    "bild": "<div>{{bild:wappen-880.webp|880|655|Die 23 Agentur-Wappen im Spiel: Medaillen aus Stahl, Schilde in Bronze, Silber und Gold und Pro-Wappen mit Eiskristallen}}<p class=\"bildzeile\">6 Wappen hast du sofort, 9 verdienst du dir, 8 gehören zum Pro-Paket.</p></div>"
    },
    "welt": {
     "h2": "Eine ganze Fußballwelt.",
     "nationen": "Nationen",
     "ligen": "Ligen",
     "vereine": "Vereine",
-    "text": "Alle Spieler sind erfunden. Wenn du magst, siehst du in der Weltrangliste, wo deine Agentur im Vergleich zu anderen steht."
+    "text": "Die Vereine sind nach ihren Städten benannt, alle Spieler sind erfunden. Wenn du magst, siehst du in der Weltrangliste, wo deine Agentur im Vergleich zu anderen steht."
    },
    "ruhe": {
     "h2": "Spiel, wie du willst.",
@@ -213,9 +213,9 @@
    },
    "schluss": {
     "h2": "Dein erster Klient wartet.",
-    "text": "Kostenlos im App Store für iPhone und iPad."
+    "text": "Kein Konto, keine Wartezeiten, kein Pay-to-win."
    },
-   "kontakt": "Fragen, Feedback oder ein Fehler? Hinter FootyAgent steckt ein einzelner Entwickler. Schreib mir:"
+   "kontakt": "Fragen, Feedback oder ein Fehler? Ich bin {{app.developer}} aus Deutschland und entwickle FootyAgent allein. Schreib mir:"
   },
   "game": {
    "id": "game-de",

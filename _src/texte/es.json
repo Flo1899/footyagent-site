@@ -27,7 +27,7 @@
    "App Store"
   ],
   "store_mini": "Descargar",
-  "store_note": "Gratis · iPhone y iPad · iOS 17 o posterior",
+  "store_note": "Gratis · sin conexión · iOS 17 o posterior",
   "crumbs": "Ruta de navegación",
   "tagline": "El juego de representante de futbolistas para iPhone y iPad.",
   "fuss": [
@@ -180,14 +180,14 @@
     "text": "Convierte una agencia local en una mundial. Contrata personal, compra acciones de clubes y llega a presidir uno.",
     "link": "/es/juego-representante-de-futbolistas/#agencia",
     "linktext": "Así crece tu agencia",
-    "bild": "{{bild:wappen-880.webp|880|655|Los 23 escudos de agencia del juego: medallas de acero, escudos de bronce, plata y oro y escudos Pro con cristales de hielo}}"
+    "bild": "<div>{{bild:wappen-880.webp|880|655|Los 23 escudos de agencia del juego: medallas de acero, escudos de bronce, plata y oro y escudos Pro con cristales de hielo}}<p class=\"bildzeile\">6 escudos son tuyos desde el principio, 9 se ganan jugando y 8 vienen con el Paquete Pro.</p></div>"
    },
    "welt": {
     "h2": "Todo un mundo de fútbol.",
     "nationen": "países",
     "ligen": "ligas",
     "vereine": "clubes",
-    "text": "Todos los futbolistas son inventados, así que cada carrera es una historia nueva. Si quieres, el ranking mundial te muestra cómo va tu agencia frente a las de otros usuarios."
+    "text": "Los clubes llevan el nombre de su ciudad y todos los futbolistas son inventados. Si quieres, el ranking mundial te muestra cómo va tu agencia frente a las de otros usuarios."
    },
    "ruhe": {
     "h2": "Juega a tu manera.",
@@ -200,9 +200,9 @@
    },
    "schluss": {
     "h2": "Tu primer jugador te espera.",
-    "text": "Gratis en el App Store para iPhone y iPad."
+    "text": "Sin registro, sin esperas y sin pay-to-win."
    },
-   "kontakt": "¿Preguntas, sugerencias o algún error? Detrás de FootyAgent hay una sola persona. Escríbeme:"
+   "kontakt": "¿Preguntas, sugerencias o algún error? Soy {{app.developer}}, de Alemania, y desarrollo FootyAgent por mi cuenta. Escríbeme:"
   },
   "game": {
    "id": "game-es",

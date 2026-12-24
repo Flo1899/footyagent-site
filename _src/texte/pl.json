@@ -27,10 +27,10 @@
    "App Store"
   ],
   "store_mini": "Pobierz grę",
-  "store_note": "Za darmo · iPhone i iPad · od iOS 17",
+  "store_note": "Za darmo · także offline · od iOS 17",
   "qr": "Siedzisz przy komputerze? Zeskanuj kod aparatem iPhone’a lub iPada.",
   "crumbs": "Ścieżka nawigacji",
-  "tagline": "Gra o agencie piłkarskim na iPhone’a i\u00a0iPada.",
+  "tagline": "Gra o agencie piłkarskim na iPhone’a i iPada.",
   "fuss": [
    {
     "titel": "Gra",
@@ -50,7 +50,7 @@
     ]
    },
    {
-    "titel": "Więcej (po\u00a0angielsku)",
+    "titel": "Więcej (po angielsku)",
     "links": [
      [
       "/how-it-works/",
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "titel": "O projekcie (po\u00a0angielsku)",
+    "titel": "O projekcie (po angielsku)",
     "links": [
      [
       "/press/",
@@ -180,14 +180,14 @@
     "text": "Zrób z lokalnej agencji światową. Zatrudniaj ludzi, kupuj udziały w&nbsp;klubach – i&nbsp;zostań prezesem jednego z&nbsp;nich.",
     "link": "/pl/gra-agent-pilkarski/#agencja",
     "linktext": "Jak rośnie twoja agencja",
-    "bild": "{{bild:wappen-880.webp|880|655|23 herby agencji w grze: stalowe medale, tarcze z brązu, srebra i złota oraz herby Pro z kryształami lodu}}"
+    "bild": "<div>{{bild:wappen-880.webp|880|655|23 herby agencji w grze: stalowe medale, tarcze z brązu, srebra i złota oraz herby Pro z kryształami lodu}}<p class=\"bildzeile\">6 herbów masz od razu, 9 zdobywasz w grze, a 8 należy do Pakietu Pro.</p></div>"
    },
    "welt": {
     "h2": "Cały piłkarski świat.",
     "nationen": "krajów",
     "ligen": "lig",
     "vereine": "klubów",
-    "text": "Wszyscy piłkarze są wymyśleni, więc każda kariera to nowa historia. Światowy ranking jest opcjonalny: pokazuje, jak twoja agencja wypada na tle agencji innych graczy."
+    "text": "Nazwy klubów pochodzą od miast, a wszyscy piłkarze są wymyśleni. Światowy ranking jest opcjonalny: pokazuje, jak twoja agencja wypada na tle agencji innych graczy."
    },
    "ruhe": {
     "h2": "Graj po swojemu.",
@@ -200,9 +200,9 @@
    },
    "schluss": {
     "h2": "Twój pierwszy klient już czeka.",
-    "text": "Za darmo w&nbsp;App Store na iPhone’a i&nbsp;iPada."
+    "text": "Bez zakładania konta, bez czekania, bez pay-to-win."
    },
-   "kontakt": "Pytanie, uwaga albo błąd w grze? FootyAgent tworzę w pojedynkę. Napisz do mnie:"
+   "kontakt": "Pytanie, uwaga albo błąd w grze? Jestem {{app.developer}} z Niemiec i tworzę FootyAgent w pojedynkę. Napisz do mnie:"
   },
   "game": {
    "id": "game-pl",

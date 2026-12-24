@@ -27,7 +27,7 @@
    "App Store"
   ],
   "store_mini": "Scarica",
-  "store_note": "Gratis · iPhone e iPad · iOS 17 o successivo",
+  "store_note": "Gratis · si gioca anche offline · da iOS 17",
   "crumbs": "Percorso di navigazione",
   "tagline": "Il gioco del procuratore di calcio per iPhone e iPad.",
   "fuss": [
@@ -180,14 +180,14 @@
     "text": "Porta la tua agenzia dal livello locale a quello mondiale. Assumi collaboratori, compra quote dei club e diventa presidente.",
     "link": "/it/gioco-procuratore-calcio/#agenzia",
     "linktext": "Come cresce la tua agenzia",
-    "bild": "{{bild:wappen-880.webp|880|655|I 23 stemmi per l’agenzia nel gioco: medaglie d’acciaio, scudi di bronzo, argento e oro e stemmi Pro con cristalli di ghiaccio}}"
+    "bild": "<div>{{bild:wappen-880.webp|880|655|I 23 stemmi per l’agenzia nel gioco: medaglie d’acciaio, scudi di bronzo, argento e oro e stemmi Pro con cristalli di ghiaccio}}<p class=\"bildzeile\">6 stemmi sono tuoi da subito, 9 li conquisti giocando e 8 fanno parte del Pacchetto Pro.</p></div>"
    },
    "welt": {
     "h2": "Un intero mondo di calcio.",
     "nationen": "nazioni",
     "ligen": "campionati",
     "vereine": "club",
-    "text": "I calciatori sono tutti inventati, quindi ogni carriera è una storia nuova. E se ti va, la classifica mondiale ti mostra come se la cava la tua agenzia rispetto a quelle degli altri giocatori."
+    "text": "I club portano il nome della loro città e i calciatori sono tutti inventati. Se ti va, la classifica mondiale ti mostra come se la cava la tua agenzia rispetto a quelle degli altri giocatori."
    },
    "ruhe": {
     "h2": "Gioca a modo tuo.",
@@ -200,9 +200,9 @@
    },
    "schluss": {
     "h2": "Il tuo primo assistito ti aspetta.",
-    "text": "Gratis sull’App Store per iPhone e iPad."
+    "text": "Niente account, niente attese, niente pay-to-win."
    },
-   "kontakt": "Domande, consigli o un bug da segnalare? Dietro FootyAgent c’è una sola persona. Scrivimi:"
+   "kontakt": "Domande, consigli o un bug da segnalare? Sono {{app.developer}}, dalla Germania, e sviluppo FootyAgent in autonomia. Scrivimi:"
   },
   "game": {
    "id": "game-it",

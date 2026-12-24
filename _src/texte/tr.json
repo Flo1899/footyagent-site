@@ -27,7 +27,7 @@
    "İndirin"
   ],
   "store_mini": "Oyunu indir",
-  "store_note": "Ücretsiz · iPhone ve iPad · iOS 17 veya üzeri",
+  "store_note": "Ücretsiz · internetsiz · iOS 17 veya üzeri",
   "crumbs": "Sayfa yolu",
   "tagline": "iPhone ve iPad için futbolcu menajeri oyunu.",
   "fuss": [
@@ -137,7 +137,7 @@
    ],
    [
     "Sürüm",
-    "{{version}} ({{versionDate}}), yaklaşık {{app.downloadSizeMB}}\u00a0MB"
+    "{{version}} ({{versionDate}}), yaklaşık {{app.downloadSizeMB}} MB"
    ],
    [
     "Yaş sınırı",
@@ -180,14 +180,14 @@
     "text": "Yerel bir ajansı dünya çapına taşı. Ekibini kur, kulüp hissesi topla, sonunda başkanlık koltuğuna otur.",
     "link": "/tr/futbolcu-menajeri-oyunu/#ajans",
     "linktext": "Ajansın nasıl büyüyor?",
-    "bild": "{{bild:wappen-880.webp|880|655|Oyundaki 23 ajans arması: çelik madalyonlar, bronz, gümüş ve altın kalkanlar, buz kristalli Pro armalar}}"
+    "bild": "<div>{{bild:wappen-880.webp|880|655|Oyundaki 23 ajans arması: çelik madalyonlar, bronz, gümüş ve altın kalkanlar, buz kristalli Pro armalar}}<p class=\"bildzeile\">6 arma baştan senin, 9’unu oynayarak kazanırsın, 8’i Pro Paket’te.</p></div>"
    },
    "welt": {
     "h2": "Koca bir futbol dünyası.",
     "nationen": "ülke",
     "ligen": "lig",
     "vereine": "kulüp",
-    "text": "Bütün futbolcular hayal ürünü, o yüzden her kariyer ayrı bir hikâye. İstersen Dünya Sıralaması’nda ajansının diğer kullanıcılar arasında kaçıncı olduğuna bakarsın."
+    "text": "Kulüpler adını şehirlerinden alıyor, bütün futbolcular ise hayal ürünü. İstersen Dünya Sıralaması’nda ajansının diğer kullanıcılar arasında kaçıncı olduğuna bakarsın."
    },
    "ruhe": {
     "h2": "Nasıl istersen öyle oyna.",
@@ -200,9 +200,9 @@
    },
    "schluss": {
     "h2": "İlk oyuncun seni bekliyor.",
-    "text": "iPhone ve iPad için App\u00a0Store’da ücretsiz."
+    "text": "Hesap yok, bekleme yok, pay-to-win yok."
    },
-   "kontakt": "Bir şey mi soracaksın, önerin mi var, hata mı buldun? Bu oyunu tek başıma yapıyorum. Bana yaz:"
+   "kontakt": "Bir şey mi soracaksın, önerin mi var, hata mı buldun? Ben Almanya’dan {{app.developer}}, FootyAgent’ı tek başıma geliştiriyorum. Bana yaz:"
   },
   "game": {
    "id": "game-tr",
@@ -275,7 +275,7 @@
    },
    "schluss": {
     "h2": "İlk oyuncuna hazır mısın?",
-    "text": "FootyAgent, iPhone ve iPad için App\u00a0Store’da ücretsiz."
+    "text": "FootyAgent, iPhone ve iPad için App Store’da ücretsiz."
    }
   }
  },
@@ -292,7 +292,7 @@
   },
   {
    "id": "offline",
-   "q": "FootyAgent internetsiz oynanır\u00a0mı?",
+   "q": "FootyAgent internetsiz oynanır mı?",
    "a": "Evet. Kariyerinin tamamını internet olmadan oynarsın. Sadece Dünya Sıralaması, cihazlar arası eşitleme ve iCloud yedeklemesi gibi ekstralar bağlantı ister."
   },
   {
