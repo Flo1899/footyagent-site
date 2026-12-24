@@ -444,19 +444,19 @@ def header(page: dict) -> str:
                     for l, h in lang_switch_targets(page).items())
     alt = {l: p for l, p in alternates(page).items() if l != lang}
     # Sprachangebot: unsichtbar, bis das Skript unten eine passende Browsersprache findet (_src/seite.js)
-    angebot = "".join(f'<div class="angebot" lang="{l}" data-sprache="{l}" hidden><div class="seite">'
+    angebot = "".join(f'<aside class="angebot" lang="{l}" aria-label="{esc(UI[l]["sprache"])}" data-sprache="{l}" hidden><div class="seite">'
                       f'<a href="{esc(p)}" data-setlang="{l}">{esc(UI[l]["angebot"])} →</a>'
-                      f'<button type="button" aria-label="{esc(UI[l]["schliessen"])}">×</button></div></div>'
+                      f'<button type="button" aria-label="{esc(UI[l]["schliessen"])}">×</button></div></aside>'
                       for l, p in alt.items())
     return (f'<a class="skip" href="#inhalt">{esc(u["skip"])}</a>\n{angebot}'
             f'<header class="top"><div class="top-in"><a class="marke" href="{home_path(lang)}">'
             '<img src="/assets/footyagent-icon-96.webp" alt="" width="32" height="32">'
             '<span>Footy<span class="gruen">Agent</span></span></a>'
             f'<nav class="nav" aria-label="{esc(u["nav_label"])}">{nav}</nav>'
-            f'<div class="top-rechts"><details class="menue"><summary aria-label="{esc(u["menue"])}">'
+            f'<div class="top-rechts"><details class="menue"><summary aria-label="{lang[:2].upper()} – {esc(u["menue"])}">'
             f'<span class="strich">{MENUE_SVG}</span><span class="sprachkuerzel">{GLOBUS_SVG}{lang[:2].upper()}</span></summary>'
             f'<div class="menue-feld"><nav class="menue-seiten" aria-label="{esc(u["nav_label"])}">{nav}</nav>'
-            f'<nav aria-label="{esc(u["sprache"])}"><p>{esc(u["sprache"])}</p><div class="sprachen">{langs}</div></nav></div></details>'
+            f'<div><p>{esc(u["sprache"])}</p><div class="sprachen">{langs}</div></div></div></details>'
             f'{cta("header", lang, note=False, cls="mini")}</div></div></header>')
 
 

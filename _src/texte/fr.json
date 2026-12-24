@@ -157,17 +157,17 @@
    "type": "home",
    "crumb": "Accueil",
    "title": "FootyAgent – Jeu d’agent de joueurs pour iPhone et iPad",
-   "description": "Vivez le foot en agent, pas en entraîneur : dénichez des talents, négociez contrats et transferts, montez votre agence. Gratuit, même hors ligne.",
+   "description": "Devenez agent, pas entraîneur : dénichez des talents, négociez contrats et transferts, montez votre agence. Gratuit et jouable hors ligne.",
    "start": {
     "dachzeile": "Jeu d’agent de joueurs sur iPhone et iPad",
     "h1": "<span class=\"zeile\">Devenez agent.</span> <span class=\"zeile\">Pas entraîneur.</span>",
-    "lead": "Dans FootyAgent, vous ne dirigez pas un club, vous représentez des joueurs. Recrutez des talents, négociez leurs transferts et touchez votre commission sur chaque deal.",
+    "lead": "Dans FootyAgent, vous ne dirigez pas un club, vous représentez des joueurs. Faites signer des talents, négociez leurs transferts et touchez votre commission sur chaque deal.",
     "bild": "{{geraet:footyagent-agent-contract-negotiation.webp|Discussion dans FootyAgent : « Alors, vous voulez me représenter ? » Le joueur vous propose 9,7 % de chaque transfert et 11,5 % de son salaire pendant trois saisons, et vous acceptez}}",
     "hinweis": "<p class=\"hinweis\">App en français, images de la version anglaise.</p>"
    },
    "angebot": {
     "h2": "Un club veut votre joueur. À vous de jouer.",
-    "text": "Les offres tombent dans votre messagerie, avec l’indemnité et votre part. Acceptez, refusez – ou demandez plus.",
+    "text": "Les offres tombent dans votre messagerie, avec l’indemnité de transfert et votre part. Acceptez, refusez – ou demandez plus.",
     "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Offre de transfert dans la messagerie : valeur marchande de 8,16 millions de dollars, indemnité de transfert de 8,88 millions, commission de 1,04 million pour vous et les boutons Négocier les conditions, Refuser et Accepter}}"
    },
    "deal": {
@@ -176,8 +176,8 @@
     "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Décision de transfert : rôle allant de remplaçant à joueur clé, contrat de 2 à 5 saisons, salaire demandé et votre commission hebdomadaire sur ce salaire}}"
    },
    "aufstieg": {
-    "h2": "D’un petit bureau au sommet.",
-    "text": "Faites d’une agence locale une agence mondiale. Embauchez, achetez des parts de club – et devenez président.",
+    "h2": "D’un petit bureau jusqu’au sommet.",
+    "text": "Faites d’une agence locale une agence mondiale. Embauchez, achetez des parts dans un club – et devenez-en le président.",
     "link": "/fr/jeu-agent-de-joueurs/#agence",
     "linktext": "Comment votre agence grandit",
     "bild": "{{bild:wappen-880.webp|880|655|Les 23 blasons d’agence du jeu : médaillons en acier, écus en bronze, en argent et en or, et blasons Pro sertis de cristaux de glace}}"
@@ -187,11 +187,11 @@
     "nationen": "pays",
     "ligen": "championnats",
     "vereine": "clubs",
-    "text": "Tous les joueurs sont inventés, alors chaque carrière est une nouvelle histoire. Si vous le souhaitez, le classement mondial vous montre où en est votre agence face à celles des autres utilisateurs."
+    "text": "Tous les joueurs sont inventés, alors chaque carrière est une nouvelle histoire. Si vous le souhaitez, le classement mondial vous montre où en est votre agence face à celles des autres participants."
    },
    "ruhe": {
     "h2": "Jouez comme vous voulez.",
-    "liste": "<li><b>Hors ligne</b><span>Toute votre carrière se joue sans internet.</span></li>\n<li><b>Sans attente</b><span>Pas de barre d’énergie, pas de minuteur. Jouez une semaine ou toute une saison.</span></li>\n<li><b>Pas de pay-to-win</b><span>Le Pack Pro, facultatif, ajoute des sauvegardes, des blasons et un nom d’agence doré, mais aucun avantage dans le jeu.</span></li>\n<li><b>Aucun compte nécessaire</b><span>La connexion avec Apple est facultative et synchronise vos appareils.</span></li>"
+    "liste": "<li><b>Hors ligne</b><span>Toute votre carrière se joue sans internet.</span></li>\n<li><b>Sans attente</b><span>Pas de barre d’énergie, pas de minuteur. Jouez une semaine ou toute une saison.</span></li>\n<li><b>Pas de pay-to-win</b><span>Le Pack Pro, facultatif, ajoute des sauvegardes, des blasons et un nom d’agence doré, mais ne donne aucun avantage dans le jeu.</span></li>\n<li><b>Sans compte</b><span>La connexion avec Apple est facultative et synchronise vos appareils.</span></li>"
    },
    "fragen": {
     "h2": "Bon à savoir.",
@@ -202,7 +202,7 @@
     "h2": "Votre premier client vous attend.",
     "text": "Gratuit sur l’App Store, pour iPhone et iPad."
    },
-   "kontakt": "Une question, un avis, un bug ? Derrière FootyAgent, il y a un seul développeur. Écrivez-moi :"
+   "kontakt": "Une question, un avis, un bug ? Je développe FootyAgent tout seul. Écrivez-moi :"
   },
   "game": {
    "id": "game-fr",
@@ -244,7 +244,7 @@
       "vos commissions"
      ],
      [
-      "Vous gagnez avec",
+      "Pour gagner, il faut",
       "des résultats sur le terrain",
       "de bons deals et une réputation qui grandit"
      ]
@@ -253,7 +253,7 @@
    "finden": {
     "id": "scouting",
     "h2": "Dénichez des joueurs et faites-les signer",
-    "text": "<p>De nouveaux talents apparaissent sans cesse dans votre scouting. Vous voyez ce qu’un joueur vaut aujourd’hui, mais son potentiel n’est qu’une fourchette. Un meilleur scouting la resserre.</p><p>Quand un joueur signe avec vous, vous fixez ensemble votre part sur ses transferts, votre part sur son salaire et le nombre de saisons où vous le représentez.</p>",
+    "text": "<p>Votre scouting repère sans cesse de nouveaux talents. Vous voyez le niveau actuel d’un joueur, mais pour son potentiel, vous n’avez qu’une fourchette. Un meilleur scouting la resserre.</p><p>Quand un joueur signe avec vous, vous fixez ensemble votre pourcentage sur ses transferts et sur son salaire, ainsi que le nombre de saisons pendant lesquelles vous le représentez.</p>",
     "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Discussion autour d’un contrat d’agent : le joueur propose 9,7 % de chaque transfert et 11,5 % de son salaire pendant trois saisons, vous acceptez}}"
    },
    "verhandeln": {
@@ -265,13 +265,13 @@
    "aufbauen": {
     "id": "agence",
     "h2": "Développez votre agence",
-    "text": "<p>Vous débutez dans un petit bureau, avec de la place pour {{n.minClients}} clients, et gravissez les {{n.agencyTiers}} échelons un à un. Employés, licences et sponsors vous y aident, pendant que des agents rivaux essaient de débaucher vos clients.</p><p>Investissez vos commissions dans des parts de club. Avec plus de la moitié des parts, vous dirigez le club en tant que président.</p>",
+    "text": "<p>Vous débutez dans un petit bureau, avec de la place pour {{n.minClients}} clients, et gravissez les {{n.agencyTiers}} échelons un à un. Employés, licences et sponsors vous y aident, pendant que des agents rivaux essaient de débaucher vos clients.</p><p>Avec vos commissions, achetez des parts dans un club. Dès que vous en avez plus de la moitié, vous dirigez le club en tant que président.</p>",
     "bild": "{{bild:wappen-880.webp|880|655|Les 23 blasons d’agence du jeu : médaillons en acier, écus en bronze, en argent et en or, et blasons Pro sertis de cristaux de glace}}"
    },
    "fakten": {
     "id": "en-pratique",
     "h2": "Ce qu’il vous faut pour jouer",
-    "text": "<h3 id=\"prix\">Combien coûte le jeu ?</h3><p>Rien. Vous pouvez jouer gratuitement au jeu complet. Il existe juste un achat unique et facultatif, le Pack Pro : deux emplacements de sauvegarde supplémentaires pour de nouvelles carrières, des blasons d’agence exclusifs et un nom d’agence doré, sans aucun avantage dans le jeu.</p><h3 id=\"ipad\">Le jeu tourne-t-il sur iPad ?</h3><p>Oui. C’est une seule et même app pour iPhone et iPad, et elle utilise tout l’écran de l’iPad.</p><h3 id=\"hors-ligne\">Faut-il internet pour jouer ?</h3><p>Non, toute votre carrière se joue hors ligne. Seuls le classement mondial, la synchronisation entre vos appareils et la sauvegarde iCloud demandent une connexion, et tout cela est facultatif.</p>"
+    "text": "<h3 id=\"prix\">Combien coûte le jeu ?</h3><p>Rien. Le jeu complet est gratuit. Il y a juste un achat unique et facultatif, le Pack Pro : deux emplacements de sauvegarde supplémentaires pour de nouvelles carrières, des blasons d’agence exclusifs et un nom d’agence doré, sans aucun avantage dans le jeu.</p><h3 id=\"ipad\">Le jeu tourne-t-il sur iPad ?</h3><p>Oui. C’est une seule et même app pour iPhone et iPad, et elle utilise tout l’écran de l’iPad.</p><h3 id=\"hors-ligne\">Faut-il internet pour jouer ?</h3><p>Non, toute votre carrière se joue hors ligne. Seuls le classement mondial, la synchronisation entre vos appareils et la sauvegarde iCloud demandent une connexion, et tout cela est facultatif.</p>"
    },
    "schluss": {
     "h2": "À quand votre premier client ?",
@@ -288,7 +288,7 @@
   {
    "id": "free",
    "q": "FootyAgent est-il gratuit ?",
-   "a": "Oui. Le téléchargement est gratuit, et vous pouvez jouer au jeu complet sans rien payer. Le seul achat possible, le Pack Pro, est facultatif et ne donne aucun avantage dans le jeu."
+   "a": "Oui. Le téléchargement est gratuit, et le jeu complet aussi. Le seul achat possible, le Pack Pro, est facultatif et ne donne aucun avantage dans le jeu."
   },
   {
    "id": "offline",

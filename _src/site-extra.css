@@ -6,7 +6,7 @@
 /* schwebt unten, damit beim Erscheinen nichts springt */
 .angebot{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--rasen);border-top:1px solid #2B6B47;padding-bottom:env(safe-area-inset-bottom)}
 .angebot .seite{display:flex;gap:8px;align-items:center;justify-content:center}
-.angebot a{display:inline-flex;align-items:center;min-height:44px;color:var(--text);font-weight:700;font-size:.95rem}
+.angebot a{display:inline-flex;align-items:center;min-height:44px;padding:6px 0;line-height:1.35;color:var(--text);font-weight:700;font-size:.95rem}
 .angebot button{background:none;border:0;color:var(--text);font:inherit;font-size:1.5rem;line-height:1;cursor:pointer;min-width:44px;min-height:44px;flex:none}
 
 /* Brotkrumen */
@@ -130,6 +130,7 @@ footer{border-top:1px solid var(--linie);padding:40px 0 56px;color:var(--text-2)
 .foot-spalten p{margin-top:8px}
 .foot-spalten nav{display:grid;align-content:start}
 .foot-spalten nav b{color:var(--text);margin-bottom:4px}
+.foot-spalten nav a{padding:6px 0;line-height:1.35}
 footer a{color:var(--text-2);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 footer a:hover{color:var(--text);text-decoration:underline}
 .foot-sprachen{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:26px;padding-top:14px;border-top:1px solid var(--linie)}

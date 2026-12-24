@@ -61,6 +61,8 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-
 .menue-feld p{padding:12px 12px 4px;font-size:.86rem;color:var(--text-2)}
 .menue-feld .sprachen{display:grid;grid-template-columns:1fr 1fr}
 .menue-seiten{border-bottom:1px solid var(--linie);padding-bottom:8px}
+/* Am Handy hängt das Menü am Kopfbalken, sonst ragt es links aus dem Bild */
+@media (max-width:860px){.menue{position:static}.menue-feld{right:20px;top:calc(100% + 8px)}}
 .sprachkuerzel{display:none}
 
 /* ---------- App-Store-Knopf (Link setzt _src/build.py → cta(), Kampagne je Kanal assets/site.js) ---------- */

@@ -161,7 +161,7 @@
    "start": {
     "dachzeile": "O jogo de empresário de futebol para iPhone e iPad",
     "h1": "<span class=\"zeile\">Empresário, sim.</span> <span class=\"zeile\">Técnico, não.</span>",
-    "lead": "No FootyAgent você representa jogadores, não comanda um clube: feche com talentos, negocie transferências e ganhe comissão em cada uma.",
+    "lead": "No FootyAgent, você representa jogadores, não comanda um clube: feche com talentos, negocie transferências e ganhe comissão em cada uma.",
     "bild": "{{geraet:footyagent-agent-contract-negotiation.webp|Chat no FootyAgent: “Então você quer me representar?” O jogador oferece 9,7% de cada transferência e 11,5% do salário dele por três temporadas, e você aceita}}",
     "hinweis": "<p class=\"hinweis\">App em português, imagens em inglês.</p>"
    },
@@ -191,7 +191,7 @@
    },
    "ruhe": {
     "h2": "Jogue do seu jeito.",
-    "liste": "<li><b>Offline</b><span>A carreira inteira roda sem internet.</span></li>\n<li><b>Sem espera</b><span>Nada de barra de energia nem de cronômetro. Jogue uma semana ou a temporada inteira.</span></li>\n<li><b>Sem pay-to-win</b><span>O Pacote Pro é opcional: traz espaços extras para carreiras, escudos e o nome da agência em dourado, mas nenhuma vantagem no jogo.</span></li>\n<li><b>Não precisa de conta</b><span>O login com a Apple é opcional e mantém seus aparelhos sincronizados.</span></li>"
+    "liste": "<li><b>Offline</b><span>A carreira inteira roda sem internet.</span></li>\n<li><b>Sem espera</b><span>Nada de barra de energia nem de contagem regressiva. Jogue uma semana ou a temporada inteira.</span></li>\n<li><b>Sem pay-to-win</b><span>O Pacote Pro é opcional: traz escudos, o nome da agência em dourado e espaços extras para salvar carreiras, mas nenhuma vantagem no jogo.</span></li>\n<li><b>Não precisa de conta</b><span>O login com a Apple é opcional e mantém seus aparelhos sincronizados.</span></li>"
    },
    "fragen": {
     "h2": "Ficou alguma dúvida?",
@@ -211,7 +211,7 @@
    "crumb": "Jogo de empresário de futebol",
    "teaser": "O que você faz como empresário, o que muda em relação a um jogo de manager e o que é preciso para jogar.",
    "title": "Jogo de empresário de futebol no iPhone: agente, não técnico",
-   "description": "Procura um jogo em que você é o empresário dos jogadores? No FootyAgent você descobre talentos, negocia contratos e transferências e ganha comissão.",
+   "description": "Procura um jogo em que você é o empresário dos jogadores? No FootyAgent, você descobre talentos, negocia contratos e transferências e ganha comissão.",
    "kopf": {
     "h1": "O jogo em que você é empresário de futebol",
     "antwort": "O <b>FootyAgent</b> é um jogo de empresário de futebol para iPhone e iPad. Você não comanda um clube, você representa jogadores: descobre talentos, negocia contratos e transferências e ganha comissão em cada negócio. É grátis e funciona offline.",
@@ -221,7 +221,7 @@
     "id": "diferenca",
     "h2": "Empresário ou técnico: qual é a diferença?",
     "text": "Em um jogo de manager, você cuida de um clube só. No FootyAgent, você trabalha para jogadores de vários clubes e nunca escala um time.",
-    "manager": "Manager",
+    "manager": "Jogo de manager",
     "zeilen": [
      [
       "Você é",
@@ -253,25 +253,25 @@
    "finden": {
     "id": "talentos",
     "h2": "Descubra talentos e feche com eles",
-    "text": "<p>Novos talentos aparecem o tempo todo no seu radar. Você vê o nível atual do jogador. Já o potencial aparece só como uma faixa de valores. Quanto melhor a sua observação de talentos, mais estreita ela fica.</p><p>Quando ele assina com você, vocês combinam três coisas: a sua parte nas transferências, a sua parte no salário e por quantas temporadas você será o empresário dele.</p>",
+    "text": "<p>Novos talentos aparecem o tempo todo no seu radar. Você vê o nível atual do jogador. Já o potencial aparece só como uma faixa de valores. Quanto melhor o trabalho dos seus olheiros, mais estreita ela fica.</p><p>Quando o jogador assina com você, vocês combinam três coisas: a sua parte nas transferências, a sua parte no salário e por quantas temporadas você será o empresário dele.</p>",
     "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Chat sobre o contrato de representação: o jogador oferece 9,7% de cada transferência e 11,5% do salário dele por três temporadas, e você aceita}}"
    },
    "verhandeln": {
     "id": "negociar",
     "h2": "Negocie contratos e transferências",
-    "text": "<p>Nas janelas de verão e de inverno, os clubes fazem propostas pelos seus clientes. Você aceita, recusa ou negocia. Ou oferece você mesmo um cliente a um clube.</p><p>Papel no elenco, duração do contrato e salário: tudo se negocia. Ninguém avisa qual é o limite do clube. Passou dele, o negócio mela.</p>",
+    "text": "<p>A janela de transferências abre duas vezes por temporada, e aí os clubes fazem propostas pelos seus clientes. Você aceita, recusa ou negocia. Ou você mesmo oferece um cliente a um clube.</p><p>Papel no elenco, duração do contrato e salário: tudo se negocia. Ninguém avisa qual é o limite do clube. Passou dele, o negócio mela.</p>",
     "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Negociação da transferência: papel no elenco, de reserva a jogador-chave, contrato de 2 a 5 temporadas, o salário que você pede e a sua comissão semanal sobre ele}}"
    },
    "aufbauen": {
     "id": "agencia",
     "h2": "Monte a sua agência",
-    "text": "<p>Você começa em um escritório pequeno, com espaço para {{n.minClients}} clientes, e vai subindo: são {{n.agencyTiers}} níveis ao todo. Equipe, licenças e patrocinadores ajudam no caminho, enquanto empresários rivais tentam roubar seus clientes.</p><p>Invista suas comissões em ações de clubes. Com mais da metade, você comanda o clube como presidente.</p>",
+    "text": "<p>Você começa em um escritório pequeno, com espaço para {{n.minClients}} clientes, e vai subindo: são {{n.agencyTiers}} níveis ao todo. Equipe, licenças e patrocinadores ajudam no caminho, enquanto empresários rivais tentam roubar seus clientes.</p><p>Invista suas comissões em ações de clubes. Com mais da metade das ações, você vira presidente e comanda o clube.</p>",
     "bild": "{{bild:wappen-880.webp|880|655|Os 23 escudos de agência do jogo: medalhas de aço, modelos em bronze, prata e ouro e escudos Pro com cristais de gelo}}"
    },
    "fakten": {
     "id": "requisitos",
     "h2": "O que é preciso para jogar",
-    "text": "<h3 id=\"preco\">Quanto custa?</h3><p>Nada. Dá para jogar o jogo completo de graça. Existe uma única compra, opcional e paga uma vez só: o Pacote Pro. Ele traz dois espaços extras para novas carreiras, escudos exclusivos e o nome da agência em dourado, mas nenhuma vantagem no jogo.</p><h3 id=\"ipad\">Funciona no iPad?</h3><p>Sim. O mesmo app serve para iPhone e iPad e usa a tela inteira do iPad.</p><h3 id=\"offline\">Precisa de internet?</h3><p>Para jogar, não: a carreira inteira roda offline. Só alguns extras precisam de conexão: o Ranking Mundial, a sincronização entre aparelhos e o backup no iCloud. Todos são opcionais.</p>"
+    "text": "<h3 id=\"preco\">Quanto custa?</h3><p>Nada. Dá para jogar o jogo completo de graça. Existe uma única compra, opcional e paga uma vez só: o Pacote Pro. Ele traz escudos exclusivos, o nome da agência em dourado e dois espaços extras para salvar novas carreiras, mas nenhuma vantagem no jogo.</p><h3 id=\"ipad\">Funciona no iPad?</h3><p>Sim. O mesmo app serve para iPhone e iPad e usa a tela inteira do iPad.</p><h3 id=\"offline\">Precisa de internet?</h3><p>Para jogar, não: a carreira inteira roda offline. Só alguns extras precisam de conexão: o Ranking Mundial, a sincronização entre aparelhos e o backup no iCloud. Todos são opcionais.</p>"
    },
    "schluss": {
     "h2": "Quem vai ser seu primeiro cliente?",

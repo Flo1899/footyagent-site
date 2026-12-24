@@ -30,7 +30,7 @@
   "store_note": "Za darmo · iPhone i iPad · od iOS 17",
   "qr": "Siedzisz przy komputerze? Zeskanuj kod aparatem iPhone’a lub iPada.",
   "crumbs": "Ścieżka nawigacji",
-  "tagline": "Gra o agencie piłkarskim na iPhone’a i iPada.",
+  "tagline": "Gra o agencie piłkarskim na iPhone’a i\u00a0iPada.",
   "fuss": [
    {
     "titel": "Gra",
@@ -50,7 +50,7 @@
     ]
    },
    {
-    "titel": "Więcej (po angielsku)",
+    "titel": "Więcej (po\u00a0angielsku)",
     "links": [
      [
       "/how-it-works/",
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "titel": "O projekcie (po angielsku)",
+    "titel": "O projekcie (po\u00a0angielsku)",
     "links": [
      [
       "/press/",
@@ -138,7 +138,7 @@
    ],
    [
     "Wersja",
-    "{{version}} ({{versionDate}}), około {{app.downloadSizeMB}} MB"
+    "{{version}} ({{versionDate}}), około {{app.downloadSizeMB}}&nbsp;MB"
    ],
    [
     "Kategoria wiekowa",
@@ -167,17 +167,17 @@
    },
    "angebot": {
     "h2": "Jest oferta. Ty decydujesz.",
-    "text": "Klub chce twojego zawodnika. W skrzynce widzisz kwotę transferu i swoją prowizję. Przyjmij, odrzuć – albo zażądaj więcej.",
+    "text": "Klub chce twojego zawodnika. W&nbsp;skrzynce widzisz kwotę transferu i&nbsp;swoją prowizję. Przyjmij, odrzuć – albo zażądaj więcej.",
     "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Oferta transferowa w skrzynce: wartość rynkowa 8,16 mln $, kwota transferu 8,88 mln $, twoja prowizja 1,04 mln $ oraz przyciski „Negocjuj warunki”, „Odrzuć” i „Przyjmij”}}"
    },
    "deal": {
     "h2": "Tylko nie przeciągnij struny.",
-    "text": "Walczysz o czas gry, długość kontraktu i pensję. Zażądasz za dużo, a klub odejdzie od stołu.",
+    "text": "Walczysz o&nbsp;czas gry, długość kontraktu i&nbsp;pensję. Zażądasz za dużo, a&nbsp;klub odejdzie od stołu.",
     "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Decyzja o transferze: rola w drużynie od rezerwowego po kluczowego zawodnika, kontrakt na 2 do 5 sezonów, żądana pensja i twoja tygodniowa prowizja od pensji}}"
    },
    "aufstieg": {
     "h2": "Od jednego biurka na sam szczyt.",
-    "text": "Zrób z lokalnej agencji światową. Zatrudniaj ludzi, kupuj udziały w klubach – i zostań prezesem klubu.",
+    "text": "Zrób z lokalnej agencji światową. Zatrudniaj ludzi, kupuj udziały w&nbsp;klubach – i&nbsp;zostań prezesem jednego z&nbsp;nich.",
     "link": "/pl/gra-agent-pilkarski/#agencja",
     "linktext": "Jak rośnie twoja agencja",
     "bild": "{{bild:wappen-880.webp|880|655|23 herby agencji w grze: stalowe medale, tarcze z brązu, srebra i złota oraz herby Pro z kryształami lodu}}"
@@ -191,7 +191,7 @@
    },
    "ruhe": {
     "h2": "Graj po swojemu.",
-    "liste": "<li><b>Offline</b><span>Cała kariera działa bez internetu.</span></li>\n<li><b>Bez czekania</b><span>Żadnych pasków energii ani odliczania. Zagraj jeden tydzień albo cały sezon.</span></li>\n<li><b>Bez pay-to-win</b><span>Opcjonalny Pakiet Pro daje dodatkowe zapisy gry, herby i złotą nazwę agencji, ale żadnej przewagi w grze.</span></li>\n<li><b>Bez zakładania konta</b><span>Logowanie przez Apple jest opcjonalne i synchronizuje grę na twoich urządzeniach.</span></li>"
+    "liste": "<li><b>Offline</b><span>Cała kariera działa bez internetu.</span></li>\n<li><b>Bez czekania</b><span>Żadnych pasków energii ani odliczania. Rozegraj jeden tydzień albo cały sezon.</span></li>\n<li><b>Bez pay-to-win</b><span>Opcjonalny Pakiet Pro daje dodatkowe sloty zapisu, herby i złotą nazwę agencji, ale nie przewagę w grze.</span></li>\n<li><b>Bez zakładania konta</b><span>Logowanie przez Apple jest opcjonalne i synchronizuje grę na twoich urządzeniach.</span></li>"
    },
    "fragen": {
     "h2": "Warto wiedzieć.",
@@ -200,7 +200,7 @@
    },
    "schluss": {
     "h2": "Twój pierwszy klient już czeka.",
-    "text": "Za darmo w App Store na iPhone’a i iPada."
+    "text": "Za darmo w&nbsp;App Store na iPhone’a i&nbsp;iPada."
    },
    "kontakt": "Pytanie, uwaga albo błąd w grze? FootyAgent tworzę w pojedynkę. Napisz do mnie:"
   },
@@ -211,7 +211,7 @@
    "crumb": "Gra o agencie piłkarskim",
    "teaser": "Co robisz jako agent, czym ta gra różni się od menedżera piłkarskiego i czego potrzebujesz, żeby zagrać.",
    "title": "Agent piłkarski, nie trener: gra na iPhone’a | FootyAgent",
-   "description": "Szukasz gry, w której jesteś agentem piłkarskim? W FootyAgent wyszukujesz talenty, negocjujesz ich kontrakty i transfery i zarabiasz na prowizjach.",
+   "description": "Szukasz gry, w której jesteś agentem piłkarskim? W FootyAgent wyszukujesz talenty, negocjujesz ich kontrakty i transfery, a zarabiasz na prowizji.",
    "kopf": {
     "h1": "Gra, w&nbsp;której jesteś agentem piłkarskim",
     "antwort": "<b>FootyAgent</b> to gra o agencie piłkarskim na iPhone’a i iPada. Nie prowadzisz klubu, tylko reprezentujesz zawodników: wyszukujesz talenty, negocjujesz ich kontrakty i transfery, a od każdej umowy masz swoją prowizję. Gra jest darmowa i działa offline.",
@@ -219,9 +219,9 @@
    },
    "vergleich": {
     "id": "roznica",
-    "h2": "Agent czy menedżer: czym to się różni?",
+    "h2": "Agent a&nbsp;menedżer: czym się różnią?",
     "text": "W menedżerze piłkarskim odpowiadasz za jeden klub. W FootyAgent pracujesz dla zawodników z wielu klubów i nigdy nie ustalasz składu.",
-    "manager": "Menedżer",
+    "manager": "Gry menedżerskie",
     "zeilen": [
      [
       "Jesteś",
@@ -253,29 +253,29 @@
    "finden": {
     "id": "skauting",
     "h2": "Znajdź zawodników i&nbsp;podpisz umowy",
-    "text": "<p>W twoim skautingu stale pojawiają się nowe talenty. Widzisz, jak dobry jest zawodnik dzisiaj, ale jego potencjał znasz tylko jako przedział. Lepszy skauting go zawęża.</p><p>Gdy zawodnik podpisuje z tobą umowę, ustalacie trzy rzeczy: twój procent od jego transferów, twój procent od jego pensji i liczbę sezonów, przez które go reprezentujesz.</p>",
+    "text": "<p>Skauting stale podsuwa ci nowe talenty. Widzisz, jak dobry jest zawodnik dzisiaj, ale jego potencjał znasz tylko jako przedział. Im lepszy skauting, tym węższy przedział.</p><p>Gdy zawodnik podpisuje z tobą umowę, ustalacie trzy rzeczy: twój procent od jego transferów, twój procent od jego pensji i liczbę sezonów, przez które go reprezentujesz.</p>",
     "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Czat o umowie z agentem: zawodnik proponuje 9,7% od każdego transferu i 11,5% od swojej pensji przez trzy sezony, a ty się zgadzasz}}"
    },
    "verhandeln": {
     "id": "negocjacje",
     "h2": "Negocjuj kontrakty i&nbsp;transfery",
-    "text": "<p>W letnim i zimowym okienku transferowym kluby składają oferty za twoich klientów. Przyjmujesz, odrzucasz albo negocjujesz – możesz też z własnej inicjatywy zaproponować klienta klubowi.</p><p>Targujesz się o rolę w drużynie, długość kontraktu i pensję. Nikt ci nie powie, gdzie klub ma granicę. Przekroczysz ją i po transferze.</p>",
+    "text": "<p>W letnim i zimowym okienku transferowym kluby składają oferty za twoich klientów. Przyjmujesz, odrzucasz albo negocjujesz – możesz też z własnej inicjatywy zaproponować klienta klubowi.</p><p>Targujesz się o rolę w drużynie, długość kontraktu i pensję. Nikt ci nie powie, gdzie klub stawia granicę. Przekroczysz ją i&nbsp;nici z&nbsp;transferu.</p>",
     "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Decyzja o transferze: rola w drużynie od rezerwowego po kluczowego zawodnika, kontrakt na 2 do 5 sezonów, żądana pensja i twoja tygodniowa prowizja od pensji}}"
    },
    "aufbauen": {
     "id": "agencja",
     "h2": "Zbuduj własną agencję",
-    "text": "<p>Zaczynasz w małym biurze z miejscem dla {{n.minClients}} klientów i pniesz się w górę po {{n.agencyTiers}} szczeblach. Pomagają ci pracownicy, licencje i sponsorzy, a konkurencyjni agenci próbują podebrać ci klientów.</p><p>Za prowizję kupuj udziały w klubach. Masz ponad połowę? Zostajesz prezesem i rządzisz klubem.</p>",
+    "text": "<p>Zaczynasz w małym biurze z miejscem dla {{n.minClients}} klientów i pniesz się w górę po {{n.agencyTiers}} szczeblach. Pomagają ci pracownicy, licencje i sponsorzy, a konkurencyjni agenci próbują podebrać ci klientów.</p><p>Za zarobioną prowizję kupuj udziały w klubach. Masz w którymś ponad połowę? Zostajesz prezesem i rządzisz klubem.</p>",
     "bild": "{{bild:wappen-880.webp|880|655|23 herby agencji w grze: stalowe medale, tarcze z brązu, srebra i złota oraz herby Pro z kryształami lodu}}"
    },
    "fakten": {
     "id": "wymagania",
     "h2": "Czego potrzebujesz",
-    "text": "<h3 id=\"cena\">Ile kosztuje gra?</h3><p>Nic. W całą grę zagrasz za darmo. Jest jeden opcjonalny, jednorazowy zakup: Pakiet Pro. Daje dwa dodatkowe zapisy gry na nowe kariery, ekskluzywne herby agencji i złotą nazwę agencji – bez żadnej przewagi w grze.</p><h3 id=\"ipad\">Czy działa na iPadzie?</h3><p>Tak. To jedna aplikacja na iPhone’a i iPada, a na iPadzie wykorzystuje cały ekran.</p><h3 id=\"offline\">Czy potrzebuję internetu?</h3><p>Do gry nie. Połączenia wymagają tylko dodatki, takie jak światowy ranking, synchronizacja urządzeń czy kopia zapasowa w iCloud. Wszystkie są opcjonalne.</p>"
+    "text": "<h3 id=\"cena\">Ile kosztuje gra?</h3><p>Nic. W całą grę zagrasz za darmo. Jest jeden opcjonalny, jednorazowy zakup: Pakiet Pro. Daje dwa dodatkowe sloty zapisu na nowe kariery, ekskluzywne herby i złotą nazwę agencji – bez żadnej przewagi w grze.</p><h3 id=\"ipad\">Czy działa na iPadzie?</h3><p>Tak. To jedna aplikacja na iPhone’a i iPada, a na iPadzie wykorzystuje cały ekran.</p><h3 id=\"offline\">Czy potrzebuję internetu?</h3><p>Do gry nie. Połączenia wymagają tylko dodatki, takie jak światowy ranking, synchronizacja urządzeń czy kopia zapasowa w iCloud. Wszystkie są opcjonalne.</p>"
    },
    "schluss": {
     "h2": "Pora na pierwszego klienta?",
-    "text": "FootyAgent pobierzesz za darmo z App Store na iPhone’a i iPada."
+    "text": "Pobierz FootyAgent za darmo na iPhone’a lub iPada."
    }
   }
  },
@@ -283,12 +283,12 @@
   {
    "id": "difference",
    "q": "Czym FootyAgent różni się od menedżera piłkarskiego?",
-   "a": "W menedżerze piłkarskim prowadzisz jeden klub i wygrywasz mecze. W FootyAgent reprezentujesz zawodników z wielu klubów. Liczy się to, żeby wcześnie wypatrzyć talent, dobrze negocjować i trafić z momentem transferu. Żyjesz z prowizji, a nie z nagród za wyniki. <a href=\"/pl/gra-agent-pilkarski/#roznica\">Agent i menedżer: porównanie</a>"
+   "a": "W menedżerze piłkarskim prowadzisz jeden klub i wygrywasz mecze. W FootyAgent reprezentujesz zawodników z wielu klubów. Liczy się to, żeby wcześnie wypatrzyć talent, dobrze negocjować i trafić z momentem transferu. Żyjesz z prowizji, a nie z nagród za wyniki. <a href=\"/pl/gra-agent-pilkarski/#roznica\">Agent a menedżer: porównanie</a>"
   },
   {
    "id": "free",
    "q": "Czy FootyAgent jest za darmo?",
-   "a": "Tak. Pobierasz ją za darmo i za darmo zagrasz w całą grę. Jedyny zakup w aplikacji to opcjonalny Pakiet Pro, który nie daje żadnej przewagi w grze."
+   "a": "Tak. Pobranie nic nie kosztuje i w całą grę zagrasz za darmo. Jedyny zakup w aplikacji to opcjonalny Pakiet Pro, który nie daje żadnej przewagi w grze."
   },
   {
    "id": "offline",
@@ -298,12 +298,12 @@
   {
    "id": "account",
    "q": "Czy potrzebuję konta?",
-   "a": "Nie, możesz grać bez konta. Jeśli na urządzeniu jest zalogowane konto iCloud, aplikacja zapisuje tam kopię twoich postępów. Możesz też zalogować się przez Apple. Wtedy wszystkie twoje urządzenia mają te same postępy, zapisane na serwerze w Niemczech."
+   "a": "Nie, możesz grać bez konta. Jeśli na urządzeniu jest zalogowane konto iCloud, aplikacja zapisuje w nim kopię twoich postępów. Możesz też zalogować się przez Apple. Wtedy wszystkie twoje urządzenia mają te same postępy, zapisane na serwerze w Niemczech."
   },
   {
    "id": "real-clubs",
    "q": "Czy w FootyAgent są prawdziwe kluby i piłkarze?",
-   "a": "Nie. Wszyscy piłkarze są wymyśleni, a {{n.clubs}} klubów nosi nazwy miast."
+   "a": "Nie. Wszyscy piłkarze są wymyśleni, a nazwy wszystkich {{n.clubs}} klubów pochodzą od miast."
   }
  ]
 }

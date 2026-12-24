@@ -87,7 +87,7 @@
   "datenschutz": "Privacy e note legali",
   "support": "Assistenza",
   "og_locale": "it_IT",
-  "app_beschreibung": "FootyAgent è un gioco per iPhone e iPad in cui fai il procuratore di calcio. Rappresenti i giocatori, non alleni un club: scopri talenti, tratti contratti, ingaggi e trasferimenti e porti la tua agenzia da locale a mondiale.",
+  "app_beschreibung": "FootyAgent è un gioco per iPhone e iPad in cui fai il procuratore di calcio. Rappresenti i giocatori, non alleni un club: scopri talenti, tratti contratti, ingaggi e trasferimenti e porti la tua agenzia dal livello locale a quello mondiale.",
   "sprachen": {
    "en": "inglese",
    "de": "tedesco",
@@ -137,7 +137,7 @@
    ],
    [
     "Versione",
-    "{{version}} del {{versionDate}}, circa {{app.downloadSizeMB}} MB"
+    "{{version}} ({{versionDate}}), circa {{app.downloadSizeMB}} MB"
    ],
    [
     "Età",
@@ -177,7 +177,7 @@
    },
    "aufstieg": {
     "h2": "Da un piccolo ufficio alla vetta.",
-    "text": "Porta la tua agenzia da locale a mondiale. Assumi collaboratori, compra quote dei club e diventa presidente.",
+    "text": "Porta la tua agenzia dal livello locale a quello mondiale. Assumi collaboratori, compra quote dei club e diventa presidente.",
     "link": "/it/gioco-procuratore-calcio/#agenzia",
     "linktext": "Come cresce la tua agenzia",
     "bild": "{{bild:wappen-880.webp|880|655|I 23 stemmi per l’agenzia nel gioco: medaglie d’acciaio, scudi di bronzo, argento e oro e stemmi Pro con cristalli di ghiaccio}}"
@@ -191,7 +191,7 @@
    },
    "ruhe": {
     "h2": "Gioca a modo tuo.",
-    "liste": "<li><b>Offline</b><span>Tutta la carriera funziona senza internet.</span></li>\n<li><b>Niente attese</b><span>Niente energia da ricaricare, niente timer. Gioca una settimana o una stagione intera.</span></li>\n<li><b>Niente pay-to-win</b><span>Il Pacchetto Pro è facoltativo: aggiunge salvataggi, stemmi e il nome dell’agenzia in oro, ma nessun vantaggio nel gioco.</span></li>\n<li><b>Non serve un account</b><span>Accedere con Apple è facoltativo e tiene allineati i tuoi dispositivi.</span></li>"
+    "liste": "<li><b>Offline</b><span>Tutta la carriera funziona senza internet.</span></li>\n<li><b>Niente attese</b><span>Niente energia da ricaricare, niente timer. Gioca una settimana o una stagione intera.</span></li>\n<li><b>Niente pay-to-win</b><span>Il Pacchetto Pro è facoltativo: aggiunge salvataggi, stemmi e il nome dell’agenzia in oro, ma nessun vantaggio nel gioco.</span></li>\n<li><b>Non serve un account</b><span>L’accesso con Apple è facoltativo e tiene sincronizzati i tuoi dispositivi.</span></li>"
    },
    "fragen": {
     "h2": "Buono a sapersi.",
@@ -202,7 +202,7 @@
     "h2": "Il tuo primo assistito ti aspetta.",
     "text": "Gratis sull’App Store per iPhone e iPad."
    },
-   "kontakt": "Domande, consigli o un bug da segnalare? Dietro FootyAgent c’è un solo sviluppatore. Scrivimi:"
+   "kontakt": "Domande, consigli o un bug da segnalare? Dietro FootyAgent c’è una sola persona. Scrivimi:"
   },
   "game": {
    "id": "game-it",
@@ -211,10 +211,10 @@
    "crumb": "Gioco del procuratore",
    "teaser": "Cosa fai da procuratore, cosa cambia rispetto a un manageriale e cosa ti serve per giocare.",
    "title": "Gioco di calcio per iPhone: procuratore, non allenatore",
-   "description": "Cerchi un gioco in cui fai il procuratore di calcio? In FootyAgent scopri talenti, tratti contratti e trasferimenti e guadagni su ogni affare.",
+   "description": "Cerchi un gioco in cui fai il procuratore sportivo? In FootyAgent scopri calciatori, tratti i loro contratti e trasferimenti e guadagni su ogni affare.",
    "kopf": {
     "h1": "Il gioco di calcio dove il procuratore sei tu",
-    "antwort": "<b>FootyAgent</b> è un gioco per iPhone e iPad in cui fai il procuratore di calcio. Non gestisci un club, rappresenti i giocatori: li scopri, tratti i loro contratti e trasferimenti e prendi la commissione su ogni affare. È gratis e funziona offline.",
+    "antwort": "<b>FootyAgent</b> è un gioco per iPhone e iPad in cui fai il procuratore di calcio. Non gestisci un club, rappresenti i giocatori: li scopri, tratti i loro contratti e trasferimenti e incassi una commissione su ogni affare. È gratis e funziona offline.",
     "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Offerta di trasferimento nella posta: valore di mercato 8,16 milioni di dollari, cartellino 8,88 milioni, la tua commissione 1,04 milioni e i pulsanti per trattare, rifiutare e accettare}}"
    },
    "vergleich": {
@@ -241,7 +241,7 @@
      [
       "I tuoi soldi",
       "il budget del club",
-      "la tua commissione"
+      "le tue commissioni"
      ],
      [
       "Vinci con",
@@ -253,25 +253,25 @@
    "finden": {
     "id": "scouting",
     "h2": "Scopri i giocatori e falli firmare",
-    "text": "<p>Nel tuo scouting spuntano di continuo nuovi talenti. Di un giocatore sai quanto è forte oggi, ma del suo potenziale vedi solo un minimo e un massimo. Migliora lo scouting e la forbice si stringe.</p><p>Quando firma con te, stabilite tre cose: la tua percentuale sui suoi trasferimenti, quella sul suo ingaggio e per quante stagioni lo rappresenti.</p>",
-    "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Chat sul mandato da procuratore: il giocatore offre il 9,7% di ogni trasferimento e l’11,5% del suo ingaggio per tre stagioni, tu accetti}}"
+    "text": "<p>Il tuo scouting ti segnala di continuo nuovi talenti. Di un giocatore sai quanto è forte oggi, ma del suo potenziale vedi solo un minimo e un massimo. Migliora lo scouting e la forbice si stringe.</p><p>Quando un giocatore firma con te, stabilite tre cose: la tua percentuale sui suoi trasferimenti, quella sul suo ingaggio e per quante stagioni lo rappresenti.</p>",
+    "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Chat sul mandato di rappresentanza: il giocatore offre il 9,7% di ogni trasferimento e l’11,5% del suo ingaggio per tre stagioni, tu accetti}}"
    },
    "verhandeln": {
     "id": "trattative",
-    "h2": "Tratta contratti e trasferimenti",
-    "text": "<p>Nel mercato estivo e in quello invernale i club fanno offerte per i tuoi assistiti. Accetti, rifiuti o tratti, oppure proponi tu un giocatore a un club.</p><p>Si discute di minutaggio, durata del contratto e ingaggio. Dov’è il limite del club non te lo dice nessuno. Se lo superi, l’affare salta.</p>",
+    "h2": "Negozia contratti e trasferimenti",
+    "text": "<p>Quando apre il calciomercato, d’estate e d’inverno, i club fanno offerte per i tuoi assistiti. Accetti, rifiuti o tratti, oppure proponi tu un giocatore a un club.</p><p>Si discute di minutaggio, durata del contratto e ingaggio. Dov’è il limite del club non te lo dice nessuno. Se lo superi, l’affare salta.</p>",
     "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Trattativa per un trasferimento: spazio in squadra da riserva a giocatore chiave, contratto da 2 a 5 stagioni, l’ingaggio che chiedi e la tua commissione settimanale}}"
    },
    "aufbauen": {
     "id": "agenzia",
     "h2": "Fai crescere la tua agenzia",
-    "text": "<p>Parti da un piccolo ufficio con posto per {{n.minClients}} assistiti e ti fai strada attraverso {{n.agencyTiers}} livelli. Collaboratori, licenze e sponsor ti danno una mano, mentre i procuratori rivali provano a soffiarti gli assistiti.</p><p>Investi le commissioni in quote dei club. Se ne possiedi più della metà, guidi il club da presidente.</p>",
+    "text": "<p>Parti da un piccolo ufficio con posto per {{n.minClients}} assistiti e ti fai strada attraverso {{n.agencyTiers}} livelli. Collaboratori, licenze e sponsor ti danno una mano, mentre i procuratori rivali provano a soffiarti gli assistiti.</p><p>Investi le commissioni in quote dei club. Se hai più della metà delle quote di un club, lo guidi da presidente.</p>",
     "bild": "{{bild:wappen-880.webp|880|655|I 23 stemmi per l’agenzia nel gioco: medaglie d’acciaio, scudi di bronzo, argento e oro e stemmi Pro con cristalli di ghiaccio}}"
    },
    "fakten": {
     "id": "requisiti",
     "h2": "Cosa ti serve",
-    "text": "<h3 id=\"prezzo\">Quanto costa?</h3><p>Niente. Puoi giocare gratis a tutto il gioco. C’è un solo acquisto facoltativo, che paghi una volta sola: il Pacchetto Pro. Ti dà due salvataggi in più per nuove carriere, stemmi esclusivi e il nome dell’agenzia in oro, ma nessun vantaggio nel gioco.</p><h3 id=\"ipad\">Funziona su iPad?</h3><p>Sì. È un’unica app per iPhone e iPad, e su iPad usa tutto lo schermo.</p><h3 id=\"offline\">Serve internet?</h3><p>Per giocare no. La connessione serve solo per la classifica mondiale, la sincronizzazione tra dispositivi e il backup su iCloud: tutte cose facoltative.</p>"
+    "text": "<h3 id=\"prezzo\">Quanto costa?</h3><p>Niente. Il gioco completo è gratis. C’è un solo acquisto facoltativo, che paghi una volta sola: il Pacchetto Pro. Ti dà due salvataggi in più per nuove carriere, stemmi esclusivi e il nome dell’agenzia in oro, ma nessun vantaggio nel gioco.</p><h3 id=\"ipad\">Funziona su iPad?</h3><p>Sì. È un’unica app per iPhone e iPad, e su iPad usa tutto lo schermo.</p><h3 id=\"offline\">Serve internet?</h3><p>Per giocare no. La connessione serve solo per la classifica mondiale, la sincronizzazione tra dispositivi e il backup su iCloud: tutte cose facoltative.</p>"
    },
    "schluss": {
     "h2": "Chi sarà il tuo primo assistito?",
@@ -283,12 +283,12 @@
   {
    "id": "difference",
    "q": "In cosa FootyAgent è diverso da un manageriale di calcio?",
-   "a": "In un manageriale guidi un club e vinci le partite. In FootyAgent rappresenti giocatori di tanti club e vinci se scopri presto i talenti, tratti bene e scegli il momento giusto per i trasferimenti. Vivi di commissioni, non di montepremi. <a href=\"/it/gioco-procuratore-calcio/#differenza\">Procuratore e allenatore a confronto</a>"
+   "a": "In un manageriale guidi un club e punti a vincere le partite. In FootyAgent rappresenti giocatori di tanti club e vinci se scopri presto i talenti, tratti bene e scegli il momento giusto per i trasferimenti. Vivi di commissioni, non di premi in denaro. <a href=\"/it/gioco-procuratore-calcio/#differenza\">Procuratore e allenatore a confronto</a>"
   },
   {
    "id": "free",
    "q": "FootyAgent è gratis?",
-   "a": "Sì. Scaricarlo non costa niente e puoi giocare gratis a tutto il gioco."
+   "a": "Sì. Lo scarichi gratis e il gioco completo non costa niente."
   },
   {
    "id": "offline",
@@ -303,7 +303,7 @@
   {
    "id": "real-clubs",
    "q": "Ci sono club e giocatori veri?",
-   "a": "No. I giocatori sono tutti inventati e i {{n.clubs}} club prendono il nome da città."
+   "a": "No. I giocatori sono tutti inventati e i {{n.clubs}} club portano il nome di una città."
   }
  ]
 }

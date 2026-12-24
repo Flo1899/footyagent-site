@@ -137,7 +137,7 @@
    ],
    [
     "Sürüm",
-    "{{version}} ({{versionDate}}), yaklaşık {{app.downloadSizeMB}} MB"
+    "{{version}} ({{versionDate}}), yaklaşık {{app.downloadSizeMB}}\u00a0MB"
    ],
    [
     "Yaş sınırı",
@@ -157,7 +157,7 @@
    "type": "home",
    "crumb": "Ana sayfa",
    "title": "FootyAgent – iPhone ve iPad için Futbolcu Menajeri Oyunu",
-   "description": "Kulüp yönetme, futbolcuların menajeri ol: Yetenekleri keşfet, sözleşme ve transfer pazarlığı yap, ajansını büyüt. Ücretsiz, internetsiz de oynanır.",
+   "description": "Kulüp yönetmiyorsun, futbolcuların menajerisin: Yetenekleri keşfet, sözleşme ve transfer pazarlığı yap, ajansını büyüt. Ücretsiz, internetsiz de oynanır.",
    "start": {
     "dachzeile": "iPhone ve iPad için futbolcu menajeri oyunu",
     "h1": "<span class=\"zeile\">Hoca değil,</span> <span class=\"zeile\">menajer ol.</span>",
@@ -187,7 +187,7 @@
     "nationen": "ülke",
     "ligen": "lig",
     "vereine": "kulüp",
-    "text": "Bütün futbolcular hayal ürünü, o yüzden her kariyer ayrı bir hikâye. İstersen Dünya Sıralaması’nda ajansının başkalarınınkine göre nerede durduğuna bakarsın."
+    "text": "Bütün futbolcular hayal ürünü, o yüzden her kariyer ayrı bir hikâye. İstersen Dünya Sıralaması’nda ajansının diğer kullanıcılar arasında kaçıncı olduğuna bakarsın."
    },
    "ruhe": {
     "h2": "Nasıl istersen öyle oyna.",
@@ -200,9 +200,9 @@
    },
    "schluss": {
     "h2": "İlk oyuncun seni bekliyor.",
-    "text": "iPhone ve iPad için App Store’da ücretsiz."
+    "text": "iPhone ve iPad için App\u00a0Store’da ücretsiz."
    },
-   "kontakt": "Sorun mu var, önerin mi, yoksa hata mı buldun? Bu oyunu tek başıma yapıyorum. Bana yaz:"
+   "kontakt": "Bir şey mi soracaksın, önerin mi var, hata mı buldun? Bu oyunu tek başıma yapıyorum. Bana yaz:"
   },
   "game": {
    "id": "game-tr",
@@ -231,7 +231,7 @@
      [
       "Neye karar veriyorsun?",
       "ilk 11, taktik, antrenman",
-      "sözleşme, maaş, oynama süresi, transfer, kiralık"
+      "sözleşme, maaş, oynama süresi, transfer, kiralama"
      ],
      [
       "Oyuncuların",
@@ -259,7 +259,7 @@
    "verhandeln": {
     "id": "pazarlik",
     "h2": "Sözleşme ve transfer pazarlığı yap",
-    "text": "<p>Yaz ve kış transfer dönemlerinde kulüpler oyuncuların için teklif yapıyor. Kabul ediyor, reddediyor ya da pazarlığa oturuyorsun. İstersen oyuncunu bir kulübe kendin öneriyorsun.</p><p>Kadrodaki rolü, sözleşme süresi ve maaşı pazarlığa açık. Kulübün sınırı nerede, kimse söylemiyor. O sınırı aşarsan anlaşma yatar.</p>",
+    "text": "<p>Yaz ve kış transfer dönemlerinde kulüpler oyuncuların için teklif yapıyor. Kabul ediyor, reddediyor ya da pazarlığa oturuyorsun. İstersen oyuncunu bir kulübe kendin öneriyorsun.</p><p>Kadrodaki rolü, sözleşme süresi ve maaşı pazarlığa açık. Kulübün sınırı nerede, kimse söylemiyor. O sınırı aşarsan transfer yatar.</p>",
     "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Transfer kararı: yedekten kilit oyuncuya dört ayrı rol, 2 ile 5 sezon arası sözleşme süresi, istediğin maaş ve haftalık maaş komisyonun}}"
    },
    "aufbauen": {
@@ -275,7 +275,7 @@
    },
    "schluss": {
     "h2": "İlk oyuncuna hazır mısın?",
-    "text": "FootyAgent, iPhone ve iPad için App Store’da ücretsiz."
+    "text": "FootyAgent, iPhone ve iPad için App\u00a0Store’da ücretsiz."
    }
   }
  },
@@ -292,7 +292,7 @@
   },
   {
    "id": "offline",
-   "q": "FootyAgent internetsiz oynanır mı?",
+   "q": "FootyAgent internetsiz oynanır\u00a0mı?",
    "a": "Evet. Kariyerinin tamamını internet olmadan oynarsın. Sadece Dünya Sıralaması, cihazlar arası eşitleme ve iCloud yedeklemesi gibi ekstralar bağlantı ister."
   },
   {
