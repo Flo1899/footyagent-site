@@ -7,7 +7,9 @@ nur an EINER Stelle stehen, erzeugt dieses Skript alle Seiten aus
     _src/data/product.json   Produktfakten, App-Store-Kampagnen, Analytics-Konfiguration
     _src/data/faq.json       FAQ (sichtbar + FAQPage-JSON-LD)
     _src/data/releases.json  Versionshistorie (/updates/)
-    _src/pages/<lang>/*.html Seitentexte mit Kopfblock (Titel, Beschreibung, Pfad …)
+    _src/texte/<sprache>.json Oberfläche + Texte der Startseite und der iPhone-Seite je Sprache
+    _src/vorlagen/*.html     Aufbau dieser beiden Seiten – einmal für alle Sprachen
+    _src/pages/<lang>/*.html Seitentexte der übrigen Seiten mit Kopfblock (Titel, Beschreibung, Pfad …)
     _src/site-base.css + _src/site-extra.css  Design (wird in jede Seite eingebettet)
 
 Aufruf:
@@ -24,84 +26,32 @@ import html
 import json
 import pathlib
 import re
-import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "_src"
 DATA = json.loads((SRC / "data/product.json").read_text("utf-8"))
-FAQ = json.loads((SRC / "data/faq.json").read_text("utf-8"))
+FAQ = json.loads((SRC / "data/faq.json").read_text("utf-8"))   # en/de; weitere Sprachen: »faq« in _src/texte/<code>.json
 RELEASES = json.loads((SRC / "data/releases.json").read_text("utf-8"))["releases"]
 SITE, APP, N, TERMS = DATA["site"], DATA["app"], DATA["app"]["numbers"], DATA["terms"]
 ORIGIN = SITE["origin"]
 
 # ------------------------------------------------------------------ Texte je Sprache
-UI = {
-    "en": {
-        "skip": "Skip to content", "home": "Home", "nav": [("/football-agent-game/", "The game"),
-            ("/how-it-works/", "How it works"), ("/faq/", "FAQ")],
-        "nav_label": "Main", "lang_label": "Language", "store_small": "Download on the",
-        "store_note": "Free · iPhone & iPad · iOS {os}+", "crumbs": "Breadcrumb",
-        "hint": "This page is also available in English.", "hint_link": "Read in English",
-        "close": "Close", "tagline": "The football agent game for iPhone and iPad.",
-        "foot_game": "Game", "foot_features": "Features", "foot_info": "Info",
-        "privacy": "Privacy & imprint", "support": "Support", "follow": "Follow",
-        "og_locale": "en_US", "og_alt": "FootyAgent – the football agent game for iPhone and iPad",
-    },
-    "de": {
-        "skip": "Zum Inhalt springen", "home": "Start", "nav": [("/de/fussball-berater-spiel/", "Das Spiel"),
-            ("/de/faq/", "FAQ"), ("/how-it-works/", "So funktioniert's (EN)")],
-        "nav_label": "Hauptnavigation", "lang_label": "Sprache", "store_small": "Laden im",
-        "store_note": "Kostenlos · iPhone & iPad · ab iOS {os}", "crumbs": "Brotkrumen",
-        "hint": "Diese Seite gibt es auch auf Deutsch.", "hint_link": "Auf Deutsch lesen",
-        "close": "Schließen", "tagline": "Das Fußball-Berater-Spiel für iPhone und iPad.",
-        "foot_game": "Spiel", "foot_features": "Funktionen (englisch)", "foot_info": "Info",
-        "privacy": "Datenschutz & Impressum", "support": "Support", "follow": "Folgen",
-        "og_locale": "de_DE", "og_alt": "FootyAgent – das Fußball-Berater-Spiel für iPhone und iPad",
-    },
-}
-
-EXPLORE = {
-    "en": [
-        ("/football-agent-game/", "The football agent game", "What FootyAgent is and how it differs from a manager game."),
-        ("/football-agent-game-ios/", "On iPhone & iPad", "Requirements, price, offline play and iCloud."),
-        ("/how-it-works/", "How it works", "Weeks, seasons, transfer windows and your inbox."),
-        ("/features/scouting/", "Scouting", "Find talent – and see through the uncertainty."),
-        ("/features/negotiations/", "Negotiations", "Commission, playing time, contract length and wages."),
-        ("/features/transfers/", "Transfers & loans", "Offers, pitching clients to clubs and loan deals."),
-        ("/features/agency-management/", "Agency management", "Office, staff, licences, specialisations, club shares."),
-        ("/offline-football-game/", "Offline play", "What works without internet (everything that matters)."),
-        ("/faq/", "FAQ", "Short answers to common questions."),
-        ("/updates/", "Updates", "Every version since the launch."),
-        ("/press/", "Press kit", "Facts, descriptions, screenshots and contact."),
-    ],
-    "de": [
-        ("/de/fussball-berater-spiel/", "Das Fußball-Berater-Spiel", "Was FootyAgent ist und was es vom Fußball-Manager unterscheidet."),
-        ("/de/faq/", "Häufige Fragen", "Kurze Antworten auf die wichtigsten Fragen."),
-        ("/how-it-works/", "How it works (englisch)", "Wochen, Saisons, Transferfenster und dein Postfach."),
-        ("/features/negotiations/", "Negotiations (englisch)", "Provision, Spielzeit, Laufzeit und Gehalt im Detail."),
-        ("/updates/", "Updates (englisch)", "Alle Versionen seit dem Start."),
-        ("/press/", "Press kit (englisch)", "Fakten, Texte, Screenshots und Kontakt."),
-    ],
-}
-
-FOOTER = {
-    "en": {"game": [("/football-agent-game/", "Football agent game"), ("/football-agent-game-ios/", "iPhone & iPad"),
-                    ("/how-it-works/", "How it works"), ("/offline-football-game/", "Offline play")],
-           "features": [("/features/scouting/", "Scouting"), ("/features/negotiations/", "Negotiations"),
-                        ("/features/transfers/", "Transfers"), ("/features/agency-management/", "Agency management")],
-           "info": [("/faq/", "FAQ"), ("/updates/", "Updates"), ("/press/", "Press"), ("/about/", "About")]},
-    "de": {"game": [("/de/", "Start"), ("/de/fussball-berater-spiel/", "Fußball-Berater-Spiel"), ("/de/faq/", "Häufige Fragen")],
-           "features": [("/features/scouting/", "Scouting"), ("/features/negotiations/", "Verhandlungen"),
-                        ("/features/transfers/", "Transfers"), ("/features/agency-management/", "Agentur-Management")],
-           "info": [("/updates/", "Updates"), ("/press/", "Presse"), ("/about/", "Über FootyAgent")]},
-}
+# Reihenfolge wie in der App (product.json). Eine Sprache erscheint auf der Website, sobald es _src/texte/<code>.json gibt.
+TEXTE = {l["code"]: json.loads((SRC / f'texte/{l["code"]}.json').read_text("utf-8"))
+         for l in APP["languages"] if (SRC / f'texte/{l["code"]}.json').exists()}
+LANGS = list(TEXTE)
+for _code, _t in TEXTE.items():
+    FAQ.setdefault(_code, _t.get("faq", []))
+UI = {code: t["ui"] for code, t in TEXTE.items()}
 
 APPLE_SVG = ('<svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>')
+GLOBUS_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18"/></svg>')
+MENUE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
 CHECK_SVG = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.2 12.5 2 8.3l1.5-1.5 2.7 2.7L12.5 3 14 4.5z"/></svg>'
 
 esc = lambda s: html.escape(str(s), quote=True)
-MACROS = {"steckbrief", "faq", "releases", "explore", "storeurl", "storecanonical"}
+MACROS = {"steckbrief", "faq", "releases", "weiter", "storeurl", "storecanonical", "qr", "vergleich"}
 
 
 # ------------------------------------------------------------------ Hilfen
@@ -119,18 +69,13 @@ def store_canonical() -> str:
 
 
 def lang_list(lang: str) -> str:
-    names = [l[lang] for l in APP["languages"]]
-    joiner = " and " if lang == "en" else " und "
-    return ", ".join(names[:-1]) + joiner + names[-1]
+    names = [UI[lang]["sprachen"][l["code"]] for l in APP["languages"]]
+    return ", ".join(names[:-1]) + f' {UI[lang]["und"]} ' + names[-1]
 
 
 def fmt_date(iso: str, lang: str) -> str:
-    d = datetime.date.fromisoformat(iso)
-    if lang == "de":
-        monate = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September",
-                  "Oktober", "November", "Dezember"]
-        return f"{d.day}. {monate[d.month - 1]} {d.year}"
-    return d.strftime("%B %-d, %Y")
+    d, u = datetime.date.fromisoformat(iso), UI[lang]
+    return u["datum"].format(tag=d.day, monat=u["monate"][d.month - 1], jahr=d.year)
 
 
 def lookup(path: str, lang: str):
@@ -142,8 +87,6 @@ def lookup(path: str, lang: str):
         return str(len(RELEASES))
     if path == "langcount":
         return str(len(APP["languages"]))
-    if path == "year":
-        return str(datetime.date.today().year)
     if path == "version":
         return APP["currentVersion"]
     if path == "versionDate":
@@ -172,35 +115,22 @@ def fill(text: str, lang: str) -> str:
 
 
 def cta(pos: str, lang: str, note: bool = True, cls: str = "") -> str:
+    """App-Store-Knopf. »mini« = Kopfleiste: ein kurzes Wort, der volle Name steht für Screenreader dabei."""
     u = UI[lang]
-    btn = (f'<a class="knopf{(" " + cls) if cls else ""}" data-cta="{esc(pos)}" href="{esc(store_url())}">{APPLE_SVG}'
-           f'<span><span class="klein">{u["store_small"]}</span><span class="gross">App&nbsp;Store</span></span></a>')
+    klein, gross = u["store"]
+    if cls == "mini":
+        text = f'<span aria-hidden="true">{esc(u["store_mini"])}</span><span class="nur-sr">{esc(klein)} {esc(gross)}</span>'
+    else:
+        text = f'<span><span class="klein">{esc(klein)}</span> <span class="gross">{esc(gross)}</span></span>'
+    btn = f'<a class="knopf{(" " + cls) if cls else ""}" data-cta="{esc(pos)}" href="{esc(store_url())}">{APPLE_SVG}{text}</a>'
     if not note:
         return btn
-    return (f'<div class="cta-reihe">{btn}<span class="cta-notiz">'
-            f'{esc(u["store_note"].format(os=APP["minimumOs"].split(".")[0]))}</span></div>')
+    return f'<div class="cta-reihe">{btn}<span class="cta-notiz">{esc(fill(u["store_note"], lang))}</span></div>'
 
 
 def steckbrief(lang: str) -> str:
-    rows = {
-        "en": [("Platform", "iPhone and iPad (iOS/iPadOS " + APP["minimumOs"].split(".")[0] + " or later)"),
-               ("Genre", APP["category"]["en"] + " · " + " / ".join(APP["genres"]["en"])),
-               ("Price", "Free · no ads · optional one-time Pro Pack"),
-               ("Mode", APP["mode"]["en"]),
-               ("Internet", APP["offline"]["en"]),
-               ("Languages", lang_list("en")),
-               ("Current version", f'{APP["currentVersion"]} ({fmt_date(APP["currentVersionDate"], "en")})'),
-               ("Developer", f'{APP["developer"]} ({APP["developerCountry"]["en"]})')],
-        "de": [("Plattform", "iPhone und iPad (ab iOS/iPadOS " + APP["minimumOs"].split(".")[0] + ")"),
-               ("Genre", APP["category"]["de"] + " · " + " / ".join(APP["genres"]["de"])),
-               ("Preis", "Kostenlos · keine Werbung · optionales Pro-Paket (Einmalkauf)"),
-               ("Modus", APP["mode"]["de"]),
-               ("Internet", APP["offline"]["de"]),
-               ("Sprachen", lang_list("de")),
-               ("Aktuelle Version", f'{APP["currentVersion"]} ({fmt_date(APP["currentVersionDate"], "de")})'),
-               ("Entwickler", f'{APP["developer"]} ({APP["developerCountry"]["de"]})')],
-    }[lang]
-    inner = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in rows)
+    """Faktentabelle – Beschriftungen und Sätze aus _src/texte/<sprache>.json (ui.steckbrief), Werte aus product.json."""
+    inner = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(html.unescape(fill(v, lang)))}</dd></div>" for k, v in UI[lang]["steckbrief"])
     return f'<dl class="steckbrief">{inner}</dl>'
 
 
@@ -218,13 +148,67 @@ def shot(arg: str) -> str:
     return fig + "</figure>"
 
 
-def faq_html(lang: str) -> str:
+def geraet(arg: str) -> str:
+    """{{geraet:datei.webp|Alt-Text}} – großes Gerät im ersten Bildschirm (lädt sofort, nicht verzögert)."""
+    src, alt = [p.strip() for p in arg.split("|", 1)]
+    if not (ROOT / "assets" / src).exists():
+        raise SystemExit(f"Bild fehlt: assets/{src}")
+    return (f'<div class="phone"><img src="/assets/{esc(src)}" width="660" height="1434" fetchpriority="high" '
+            f'alt="{esc(alt)}"></div>')
+
+
+def bild(arg: str) -> str:
+    """{{bild:datei.webp|Breite|Höhe|Alt-Text}} – freistehendes Bild ohne Gerät."""
+    src, b, h, alt = [p.strip() for p in arg.split("|", 3)]
+    if not (ROOT / "assets" / src).exists():
+        raise SystemExit(f"Bild fehlt: assets/{src}")
+    return (f'<img class="frei" loading="lazy" decoding="async" src="/assets/{esc(src)}" width="{int(b)}" '
+            f'height="{int(h)}" alt="{esc(alt)}">')
+
+
+def qr(lang: str) -> str:
+    """QR-Code neben dem Knopf, nur am Rechner sichtbar: dort kann man die App nicht laden, am Handy schon.
+    _src/qr.svg trägt in Zeile 1 die Adresse, für die er erzeugt wurde – weicht sie ab, bricht der Bau ab."""
+    kopf, svg = (SRC / "qr.svg").read_text("utf-8").split("\n", 1)
+    if html.unescape(kopf[5:-4]) != store_url():
+        raise SystemExit("_src/qr.svg passt nicht mehr zum App-Store-Link (product.json → appStore) – neu erzeugen")
+    return f'<div class="qr">{svg.strip()}<span>{esc(UI[lang]["qr"])}</span></div>'
+
+
+def schnitt(arg: str) -> str:
+    """{{schnitt:datei.webp|links-rechts x oben-unten|Alt-Text}} – Ausschnitt eines Screenshots, in Bildpunkten des
+    660 × 1434 großen Bildes, z. B. 24-636x717-1165. Zeigt nur einen Teil des echten Bildes, verändert daran nichts."""
+    src, feld, alt = [p.strip() for p in arg.split("|", 2)]
+    if not (ROOT / "assets" / src).exists():
+        raise SystemExit(f"Bild fehlt: assets/{src}")
+    m = re.fullmatch(r"(\d+)-(\d+)x(\d+)-(\d+)", feld)
+    if not m:
+        raise SystemExit(f"Ausschnitt »{feld}« bei {src}: erwartet z. B. 24-636x717-1165")
+    l, r, o, u = map(int, m.groups())
+    b, h = r - l, u - o
+    stil = f"aspect-ratio:{b}/{h};--b:{66000 / b:.2f}%;--x:{-100 * l / b:.2f}%;--y:{-100 * o / h:.2f}%"
+    return (f'<div class="schnitt{" hoch" if h > b else ""}" style="{stil}"><img loading="lazy" decoding="async" '
+            f'src="/assets/{esc(src)}" width="660" height="1434" alt="{esc(alt)}"></div>')
+
+
+def faq_html(lang: str, only: list[str] | None = None) -> str:
     items = []
     for f in FAQ[lang]:
+        if only and f["id"] not in only:
+            continue
         a = fill(f["a"], lang)
-        items.append(f'<details data-faq="{esc(f["id"])}" id="{esc(f["id"])}"><summary><h2>{esc(f["q"])}</h2></summary>'
+        items.append(f'<details data-faq="{esc(f["id"])}" id="{esc(f["id"])}"><summary>{esc(f["q"])}</summary>'
                      f"<p>{a}</p></details>")
     return '<div class="faq">' + "\n".join(items) + "</div>"
+
+
+def vergleich(page: dict) -> str:
+    """Manager/Berater-Tabelle aus den Texten; am Handy wird jede Zeile ein kleiner Block (data-k = Spaltenname)."""
+    v = page["texte"]["vergleich"]
+    zeilen = "\n".join(f'<tr><th scope="row">{fill(a, page["lang"])}</th><td data-k="{esc(v["manager"])}">{fill(b, page["lang"])}</td>'
+                       f'<td data-k="{esc(APP["name"])}">{fill(c, page["lang"])}</td></tr>' for a, b, c in v["zeilen"])
+    return (f'<div class="tabelle-rahmen vergleich"><table><thead><tr><td></td><th scope="col">{esc(v["manager"])}</th>'
+            f'<th scope="col">{esc(APP["name"])}</th></tr></thead><tbody>\n{zeilen}\n</tbody></table></div>')
 
 
 def releases_html(lang: str) -> str:
@@ -239,10 +223,13 @@ def releases_html(lang: str) -> str:
     return '<ol class="versionen">' + "\n".join(out) + "</ol>"
 
 
-def explore(lang: str, exclude: str) -> str:
-    items = [f'<li><a href="{esc(h)}"><b>{esc(t)}</b><span>{esc(d)}</span></a></li>'
-             for h, t, d in EXPLORE[lang] if h != exclude]
-    return '<ul class="weiter-grid">' + "".join(items) + "</ul>"
+def weiter(page: dict) -> str:
+    """»Weiterlesen«: höchstens drei passende Seiten (Kopfblock »weiter: id, id, id«) statt immer aller Seiten."""
+    items = []
+    for pid in [i.strip() for i in page.get("weiter", "").split(",") if i.strip()]:
+        z = BY_ID[pid]
+        items.append(f'<li><a href="{esc(z["path"])}"><b>{esc(z["crumb"])}</b><span>{esc(z["teaser"])}</span></a></li>')
+    return '<ul class="weiter-grid">' + "".join(items) + "</ul>" if items else ""
 
 
 def checklist(arg: str) -> str:
@@ -253,18 +240,37 @@ def checklist(arg: str) -> str:
 
 def macros(text: str, page: dict) -> str:
     lang = page["lang"]
-    text = fill(text, lang)                          # erst Daten-Platzhalter (auch in Bausteinen)
+    if page.get("texte"):                            # Vorlage: {{s.abschnitt.feld}} aus _src/texte/<sprache>.json
+        def text_rep(m):
+            cur = page["texte"]
+            for part in m.group(1).split("."):
+                if part not in cur:
+                    raise SystemExit(f'{page["src"]}: Text »{m.group(1)}« fehlt')
+                cur = cur[part]
+            return cur                               # Seitentext ist vertrauenswürdiges HTML
+        text = re.sub(r"\{\{s\.([a-z0-9_.]+)\}\}", text_rep, text)
+    text = fill(text, lang)                          # Daten-Platzhalter (auch in Bausteinen)
     text = re.sub(r"\{\{cta:([a-z_]+)\}\}", lambda m: cta(m.group(1), lang), text)
     text = re.sub(r"\{\{ctabtn:([a-z_]+)\}\}", lambda m: cta(m.group(1), lang, note=False), text)
     text = re.sub(r"\{\{shot:([^}]+)\}\}", lambda m: shot(m.group(1)), text)
+    text = re.sub(r"\{\{schnitt:([^}]+)\}\}", lambda m: schnitt(m.group(1)), text)
+    text = re.sub(r"\{\{geraet:([^}]+)\}\}", lambda m: geraet(m.group(1)), text)
+    text = re.sub(r"\{\{bild:([^}]+)\}\}", lambda m: bild(m.group(1)), text)
+    text = re.sub(r"\{\{faq:([^}]+)\}\}", lambda m: faq_html(lang, [i.strip() for i in m.group(1).split(",")]), text)
     text = re.sub(r"\{\{haken:([^}]+)\}\}", lambda m: checklist(m.group(1)), text)
     text = text.replace("{{steckbrief}}", steckbrief(lang))
     text = text.replace("{{faq}}", faq_html(lang))
     text = text.replace("{{releases}}", releases_html(lang))
-    text = text.replace("{{explore}}", explore(lang, page["path"]))
+    text = text.replace("{{weiter}}", weiter(page))
+    text = text.replace("{{qr}}", qr(lang) if "{{qr}}" in text else "")
+    text = text.replace("{{vergleich}}", vergleich(page) if "{{vergleich}}" in text else "")
     text = text.replace("{{storeurl}}", esc(store_url()))
     text = text.replace("{{storecanonical}}", esc(store_canonical()))
     return text
+
+
+# Aufgelöste Adressen → id der Seite, die den Inhalt übernommen hat
+REDIRECTS = {"/football-agent-game-ios/": "game-en"}
 
 
 # ------------------------------------------------------------------ Seiten einlesen
@@ -289,6 +295,15 @@ def read_pages() -> list[dict]:
             meta[k] = html.unescape(fill(meta[k], meta["lang"]))
         meta["schema"] = [s.strip() for s in meta.get("schema", "").split(",") if s.strip()]
         pages.append(meta)
+    for lang, t in TEXTE.items():                   # Startseite + iPhone-Seite: eine Vorlage, Texte je Sprache
+        for name, seite in t["seiten"].items():
+            meta = {k: v for k, v in seite.items() if isinstance(v, str)}
+            meta |= {"lang": lang, "pair": name, "texte": seite, "src": f"texte/{lang}.json",
+                     "body": (SRC / f"vorlagen/{name}.html").read_text("utf-8")}
+            for k in ("title", "description"):
+                meta[k] = html.unescape(fill(meta[k], lang))
+            meta["schema"] = ["app"]
+            pages.append(meta)
     return pages
 
 
@@ -297,14 +312,21 @@ BY_ID = {p["id"]: p for p in PAGES}
 
 
 def alternates(page: dict) -> dict:
+    """Sprachfassungen derselben Seite (gleicher Wert bei »pair«), in der Reihenfolge der App-Sprachen."""
     if not page.get("pair"):
         return {}
-    return {p["lang"]: p["path"] for p in PAGES if p.get("pair") == page["pair"]}
+    found = {p["lang"]: p["path"] for p in PAGES if p.get("pair") == page["pair"]}
+    return {l: found[l] for l in LANGS if l in found}
+
+
+def home_path(lang: str) -> str:
+    return "/" if lang == "en" else f"/{lang.lower()}/"
 
 
 def lang_switch_targets(page: dict) -> dict:
+    """Ziel je Sprache: dieselbe Seite, sonst die Startseite dieser Sprache."""
     alt = alternates(page)
-    return {"en": alt.get("en", "/"), "de": alt.get("de", "/de/")}
+    return {l: alt.get(l) or home_path(l) for l in LANGS}
 
 
 # ------------------------------------------------------------------ JSON-LD
@@ -313,17 +335,13 @@ def jsonld(page: dict) -> str:
     graph = []
     dev = {"@type": "Person", "@id": f"{ORIGIN}/#developer", "name": APP["developer"],
            "url": f"{ORIGIN}/about/"}
-    shots = ["footyagent-transfer-decision.webp", "footyagent-inbox-transfer-offers.webp",
-             "footyagent-agent-contract-negotiation.webp", "footyagent-agency-promotion.webp"]
+    shots = (["footyagent-de-transferentscheidung.webp", "footyagent-de-beratervertrag.webp"] if lang == "de" else
+             ["footyagent-inbox-transfer-offers.webp", "footyagent-transfer-decision.webp",
+              "footyagent-agent-contract-negotiation.webp", "footyagent-agency-promotion.webp"])
     app = {
         "@type": ["VideoGame", "MobileApplication"], "@id": f"{ORIGIN}/#app",
         "name": APP["name"], "url": f"{ORIGIN}/",
-        "description": {"en": ("FootyAgent is a single-player football agent simulation for iPhone and iPad. "
-                               "Scout talents, negotiate contracts, wages and transfers, and grow your agency "
-                               "from a local office into a worldwide agency."),
-                        "de": ("FootyAgent ist eine Spielerberater-Simulation für iPhone und iPad im Einzelspieler. "
-                               "Scoute Talente, verhandle Verträge, Gehälter und Transfers und baue deine Agentur "
-                               "vom lokalen Büro zur Weltagentur aus.")}[lang],
+        "description": UI[lang]["app_beschreibung"],
         "applicationCategory": "GameApplication",
         "genre": APP["genres"]["en"], "gamePlatform": APP["devices"],
         "operatingSystem": f'iOS {APP["minimumOs"]} or later, iPadOS {APP["minimumOs"]} or later',
@@ -332,7 +350,7 @@ def jsonld(page: dict) -> str:
         "contentRating": APP["ageRating"], "datePublished": APP["releaseDate"],
         "softwareVersion": APP["currentVersion"], "dateModified": APP["currentVersionDate"],
         "fileSize": f'{APP["downloadSizeMB"]} MB', "isAccessibleForFree": True,
-        "image": f"{ORIGIN}/assets/apple-touch-icon.png",
+        "image": f"{ORIGIN}/assets/footyagent-app-icon-1024.png",
         "screenshot": [f"{ORIGIN}/assets/{s}" for s in shots],
         "author": {"@id": dev["@id"]}, "publisher": {"@id": dev["@id"]},
         "installUrl": store_canonical(), "downloadUrl": store_canonical(),
@@ -341,14 +359,16 @@ def jsonld(page: dict) -> str:
         "sameAs": [store_canonical()] + [s["url"] for s in DATA["social"]],
     }
     website = {"@type": "WebSite", "@id": f"{ORIGIN}/#website", "url": f"{ORIGIN}/", "name": SITE["name"],
-               "inLanguage": ["en", "de"], "publisher": {"@id": dev["@id"]}}
+               "inLanguage": LANGS, "publisher": {"@id": dev["@id"]}}
     webpage = {"@type": {"faq": "FAQPage", "about": "AboutPage"}.get(page["type"], "WebPage"),
                "@id": f'{ORIGIN}{page["path"]}#webpage', "url": f'{ORIGIN}{page["path"]}',
                "name": page["title"], "description": page["description"], "inLanguage": lang,
                "isPartOf": {"@id": website["@id"]}, "about": {"@id": app["@id"]}}
+    if page["path"] in LASTMOD:
+        webpage["dateModified"] = LASTMOD[page["path"]]["datum"]
     if page["type"] == "faq":
         webpage["mainEntity"] = [{"@type": "Question", "name": f["q"],
-                                  "acceptedAnswer": {"@type": "Answer", "text": fill(f["a"], lang)}}
+                                  "acceptedAnswer": {"@type": "Answer", "text": fill(f["a"], lang).replace('href="/', f'href="{ORIGIN}/')}}
                                  for f in FAQ[lang]]
     graph += [webpage, website, dev]
     if "app" in page["schema"]:
@@ -365,8 +385,7 @@ def jsonld(page: dict) -> str:
 def breadcrumb_items(page: dict) -> list[tuple[str, str]]:
     if page["type"] in ("home", "error"):
         return []
-    home = "/" if page["lang"] == "en" else "/de/"
-    items = [(home, UI[page["lang"]]["home"])]
+    items = [(home_path(page["lang"]), UI[page["lang"]]["home"])]
     parent = page.get("parent")
     if parent:
         par = BY_ID[parent]
@@ -387,6 +406,7 @@ def mini_css(css: str) -> str:
 
 
 CSS = mini_css(CSS_RAW)
+SEITE_JS = re.sub(r"\s*\n\s*", "", re.sub(r"(?m)^\s*//.*$", "", (SRC / "seite.js").read_text("utf-8"))).strip()
 BUILD_ID = hashlib.sha1((json.dumps(DATA, sort_keys=True) + json.dumps(RELEASES) +
                          (ROOT / "assets/site.js").read_text("utf-8")).encode()).hexdigest()[:10]
 
@@ -404,7 +424,7 @@ def head(page: dict) -> str:
         out.append(f'<link rel="canonical" href="{esc(canon)}">')
         alt = alternates(page)
         if len(alt) > 1:
-            for l, p in sorted(alt.items()):
+            for l, p in alt.items():
                 out.append(f'<link rel="alternate" hreflang="{l}" href="{ORIGIN}{p}">')
             out.append(f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{alt.get("en", page["path"])}">')
     out += [f'<meta name="theme-color" content="{SITE["themeColor"]}">',
@@ -415,9 +435,9 @@ def head(page: dict) -> str:
             f'<meta property="og:title" content="{esc(page.get("og_title") or page["title"])}">',
             f'<meta property="og:description" content="{esc(page["description"])}">',
             f'<meta property="og:url" content="{esc(canon)}">',
-            f'<meta property="og:image" content="{ORIGIN}{SITE["ogImage"]}">',
+            f'<meta property="og:image" content="{ORIGIN}{u.get("og_bild") or SITE["ogImage"]}">',
             '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">',
-            f'<meta property="og:image:alt" content="{esc(u["og_alt"])}">',
+            f'<meta property="og:image:alt" content="{esc("FootyAgent – " + u["tagline"])}">',
             f'<meta property="og:locale" content="{u["og_locale"]}">',
             '<meta name="twitter:card" content="summary_large_image">',
             f'<meta name="twitter:site" content="{esc(SITE["xHandle"])}">']
@@ -443,32 +463,26 @@ def head(page: dict) -> str:
 
 def header(page: dict) -> str:
     lang, u = page["lang"], UI[page["lang"]]
-    home = "/" if lang == "en" else "/de/"
-    cur_attr, mobil_attr = ' aria-current="page"', ' class="weg-mobil"'
-    nav = "".join(
-        f'<a href="{esc(h)}"{cur_attr if h == page["path"] else ""}'
-        f'{mobil_attr if i == 2 else ""}>{esc(t)}</a>' for i, (h, t) in enumerate(u["nav"]))
-    tgt = lang_switch_targets(page)
-    on_attr = ' aria-current="true"'
-    switch = "".join(
-        f'<a href="{esc(tgt[l])}" hreflang="{l}" lang="{l}" data-setlang="{l}"'
-        f'{on_attr if l == lang else ""}>{l.upper()}</a>' for l in ("en", "de"))
-    hint = ""
-    if len(alternates(page)) > 1:
-        other = "de" if lang == "en" else "en"
-        hint = (f'<div id="sprachhinweis" class="sprachhinweis" lang="{other}" hidden><div class="seite">'
-                f'<span>{esc(UI[other]["hint"])}</span>'
-                f'<a href="{esc(alternates(page)[other])}" data-setlang="{other}">{esc(UI[other]["hint_link"])} →</a>'
-                f'<button type="button" aria-label="{esc(u["close"])}">×</button></div></div>')
-    return (f'<a class="skip" href="#inhalt">{esc(u["skip"])}</a>\n'
-            '<div class="buehne" aria-hidden="true"><div class="rasen"></div><div class="mittellinie"></div>'
-            '<div class="mittelkreis"></div></div>\n'
-            f'{hint}<header class="top"><div class="top-in">'
-            f'<a class="marke" href="{home}" style="text-decoration:none;color:inherit">'
-            '<img src="/assets/footyagent-icon-96.webp" alt="" width="30" height="30">'
+    cur = lambda h: ' aria-current="page"' if h == page["path"] else ""
+    nav = "".join(f'<a href="{esc(h)}"{cur(h)}>{esc(t)}</a>' for h, t in u["nav"])
+    langs = "".join(f'<a href="{esc(h)}" hreflang="{l}" lang="{l}" data-setlang="{l}"'
+                    f'{" aria-current=" + chr(34) + "true" + chr(34) if l == lang else ""}>{esc(UI[l]["name"])}</a>'
+                    for l, h in lang_switch_targets(page).items())
+    alt = {l: p for l, p in alternates(page).items() if l != lang}
+    # Sprachangebot: unsichtbar, bis das Skript unten eine passende Browsersprache findet (_src/seite.js)
+    angebot = "".join(f'<div class="angebot" lang="{l}" data-sprache="{l}" hidden><div class="seite">'
+                      f'<a href="{esc(p)}" data-setlang="{l}">{esc(UI[l]["angebot"])} →</a>'
+                      f'<button type="button" aria-label="{esc(UI[l]["schliessen"])}">×</button></div></div>'
+                      for l, p in alt.items())
+    return (f'<a class="skip" href="#inhalt">{esc(u["skip"])}</a>\n{angebot}'
+            f'<header class="top"><div class="top-in"><a class="marke" href="{home_path(lang)}">'
+            '<img src="/assets/footyagent-icon-96.webp" alt="" width="32" height="32">'
             '<span>Footy<span class="gruen">Agent</span></span></a>'
             f'<nav class="nav" aria-label="{esc(u["nav_label"])}">{nav}</nav>'
-            f'<div class="top-rechts"><nav class="sprache" aria-label="{esc(u["lang_label"])}">{switch}</nav>'
+            f'<div class="top-rechts"><details class="menue"><summary aria-label="{esc(u["menue"])}">'
+            f'<span class="strich">{MENUE_SVG}</span><span class="sprachkuerzel">{GLOBUS_SVG}{lang[:2].upper()}</span></summary>'
+            f'<div class="menue-feld"><nav class="menue-seiten" aria-label="{esc(u["nav_label"])}">{nav}</nav>'
+            f'<nav aria-label="{esc(u["sprache"])}"><p>{esc(u["sprache"])}</p><div class="sprachen">{langs}</div></nav></div></details>'
             f'{cta("header", lang, note=False, cls="mini")}</div></div></header>')
 
 
@@ -487,25 +501,35 @@ def crumbs_html(page: dict) -> str:
 
 
 def footer(page: dict) -> str:
-    lang, u, f = page["lang"], UI[page["lang"]], FOOTER[page["lang"]]
+    lang, u = page["lang"], UI[page["lang"]]
     col = lambda title, links: (f'<nav aria-label="{esc(title)}"><b>{esc(title)}</b>' +
                                 "".join(f'<a href="{esc(h)}">{esc(t)}</a>' for h, t in links) + "</nav>")
+    spalten = "".join(col(sp["titel"], sp["links"]) for sp in u["fuss"])
     social = "".join(f'<a href="{esc(s["url"])}" rel="me noopener">{esc(s["name"])}</a>' for s in DATA["social"])
-    return (f'<footer><div class="foot-in foot-spalten">'
-            f'<div><span class="marke"><img src="/assets/footyagent-icon-96.webp" alt="" width="30" height="30" loading="lazy">'
-            f'<span>Footy<span class="gruen">Agent</span></span></span><p>{esc(u["tagline"])}</p>'
-            f'<div class="foot-sozial" aria-label="{esc(u["follow"])}">{social}</div></div>'
-            f'{col(u["foot_game"], f["game"])}{col(u["foot_features"], f["features"])}{col(u["foot_info"], f["info"])}'
-            f'</div><div class="foot-in"><span>© {datetime.date.today().year} {esc(APP["developer"])} · FootyAgent</span>'
-            f'<span class="foot-links"><a href="/datenschutz/">{esc(u["privacy"])}</a>'
-            f'<a href="mailto:{esc(SITE["supportEmail"])}">{esc(u["support"])}</a></span></div></footer>')
+    langs = "".join(f'<a href="{esc(h)}" hreflang="{l}" lang="{l}" data-setlang="{l}">{esc(UI[l]["name"])}</a>'
+                    for l, h in lang_switch_targets(page).items() if l != lang)
+    return (f'<footer><div class="seite"><div class="foot-spalten"><div><span class="marke">'
+            f'<img src="/assets/footyagent-icon-96.webp" alt="" width="32" height="32" loading="lazy">'
+            f'<span>Footy<span class="gruen">Agent</span></span></span><p>{esc(u["tagline"])}</p></div>{spalten}'
+            f'<nav aria-label="{esc(u["folgen"])}"><b>{esc(u["folgen"])}</b>{social}</nav></div>'
+            f'<nav class="foot-sprachen" aria-label="{esc(u["sprache"])}">{langs}</nav>'
+            f'<div class="foot-ende"><span>© {SITE["copyrightYear"]} {esc(APP["developer"])}</span>'
+            f'<a href="/datenschutz/">{esc(u["datenschutz"])}</a>'
+            f'<a href="mailto:{esc(SITE["supportEmail"])}">{esc(u["support"])}</a></div></div></footer>')
 
 
 def render(page: dict) -> str:
     body = macros(page["body"], page)
     return (f'<!DOCTYPE html>\n<html lang="{page["lang"]}">\n<head>\n{head(page)}\n</head>\n<body>\n'
             f'{header(page)}\n<main id="inhalt">\n{crumbs_html(page)}\n{body}\n</main>\n{footer(page)}\n'
-            '<script src="/assets/site.js" defer></script>\n</body>\n</html>\n')
+            f'<script>{SEITE_JS}</script>\n<script src="/assets/site.js" defer></script>\n</body>\n</html>\n')
+
+
+def redirect_page(ziel: dict) -> str:
+    """Aufgelöste Seite: sofortige Weiterleitung (GitHub Pages kann kein 301; Google wertet refresh=0 als dauerhaft)."""
+    return (f'<!DOCTYPE html>\n<html lang="{ziel["lang"]}">\n<head>\n<meta charset="utf-8">\n<title>{esc(ziel["title"])}</title>\n'
+            f'<link rel="canonical" href="{ORIGIN}{ziel["path"]}">\n<meta http-equiv="refresh" content="0; url={ziel["path"]}">\n'
+            f'</head>\n<body><p><a href="{ziel["path"]}">{esc(ziel["title"])}</a></p></body>\n</html>\n')
 
 
 def out_path(page: dict) -> pathlib.Path:
@@ -516,23 +540,33 @@ def out_path(page: dict) -> pathlib.Path:
 
 
 # ------------------------------------------------------------------ Begleitdateien
-def git_date(rel: str) -> str | None:
-    try:
-        r = subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel], cwd=ROOT, capture_output=True, text=True)
-        return r.stdout.strip() or None
-    except OSError:
-        return None
+LASTMOD_FILE = SRC / "data/lastmod.json"
+LASTMOD = json.loads(LASTMOD_FILE.read_text("utf-8")) if LASTMOD_FILE.exists() else {}
+
+
+def lastmod_aktualisieren(schreiben: bool) -> bool:
+    """Änderungsdatum je Seite: springt nur, wenn sich der sichtbare Inhalt (Titel, Beschreibung, Text) ändert.
+    Google beachtet lastmod nur, wenn es verlässlich ist. Gibt True zurück, wenn etwas veraltet ist."""
+    inhalte = {p["path"]: p["title"] + p["description"] + macros(p["body"], p) for p in PAGES if p["type"] != "error"}
+    inhalte["/datenschutz/"] = (ROOT / "datenschutz/index.html").read_text("utf-8")
+    heute, veraltet = datetime.date.today().isoformat(), False
+    for path, text in inhalte.items():
+        kennung = hashlib.sha1(text.encode()).hexdigest()[:12]
+        if LASTMOD.get(path, {}).get("kennung") != kennung:
+            veraltet = True
+            if schreiben:
+                LASTMOD[path] = {"datum": heute, "kennung": kennung}
+    for path in [k for k in LASTMOD if k not in inhalte]:
+        veraltet = True
+        if schreiben:
+            del LASTMOD[path]
+    if schreiben and veraltet:
+        LASTMOD_FILE.write_text(json.dumps(LASTMOD, indent=1, sort_keys=True) + "\n", "utf-8")
+    return veraltet
 
 
 def sitemap() -> str:
-    urls = []
-    for p in PAGES:
-        if p["type"] == "error":
-            continue
-        last = p.get("updated", "")
-        urls.append(f'  <url><loc>{ORIGIN}{p["path"]}</loc>' + (f"<lastmod>{last}</lastmod>" if last else "") + "</url>")
-    priv = git_date("datenschutz/index.html")
-    urls.append(f"  <url><loc>{ORIGIN}/datenschutz/</loc>" + (f"<lastmod>{priv}</lastmod>" if priv else "") + "</url>")
+    urls = [f"  <url><loc>{ORIGIN}{path}</loc><lastmod>{e['datum']}</lastmod></url>" for path, e in sorted(LASTMOD.items())]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
             "\n".join(urls) + "\n</urlset>\n")
 
@@ -582,9 +616,11 @@ def llms_txt() -> str:
              f"Free, no ads, playable offline, no account needed. Developer: {APP['developer']} ({APP['developerCountry']['en']}). "
              f"Current version {APP['currentVersion']}.", "",
              "## Official pages", ""]
-    for h, t, d in EXPLORE["en"]:
-        lines.append(f"- [{t}]({ORIGIN}{h}): {d}")
-    lines += [f"- [Deutsch]({ORIGIN}/de/): German homepage", f"- [App Store]({store_canonical()}): Download", "",
+    for p in PAGES:
+        if p["lang"] == "en" and p.get("teaser"):
+            lines.append(f'- [{p["crumb"]}]({ORIGIN}{p["path"]}): {html.unescape(p["teaser"])}')
+    lines += [f'- [{UI[l]["name"]}]({ORIGIN}{home_path(l)}): homepage' for l in LANGS if l != "en"]
+    lines += [f"- [App Store]({store_canonical()}): Download", "",
               "## Facts", "",
               f"- Platforms: {', '.join(APP['devices'])}", f"- Price: free (optional one-time Pro Pack, no gameplay advantage)",
               f"- Languages: {lang_list('en')}",
@@ -596,6 +632,8 @@ def llms_txt() -> str:
 # ------------------------------------------------------------------ Ausgabe
 def outputs() -> dict[pathlib.Path, str]:
     files = {out_path(p): render(p) for p in PAGES}
+    for alt_pfad, pid in REDIRECTS.items():
+        files[ROOT / alt_pfad.strip("/") / "index.html"] = redirect_page(BY_ID[pid])
     files[ROOT / "sitemap.xml"] = sitemap()
     files[ROOT / "robots.txt"] = robots()
     files[ROOT / "llms.txt"] = llms_txt()
@@ -606,8 +644,8 @@ def outputs() -> dict[pathlib.Path, str]:
 
 def main() -> int:
     check = "--check" in sys.argv
+    stale = [LASTMOD_FILE.relative_to(ROOT)] if lastmod_aktualisieren(schreiben=not check) else []
     files = outputs()
-    stale = []
     for path, content in files.items():
         old = path.read_text("utf-8") if path.exists() else None
         if old != content:

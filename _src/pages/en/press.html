@@ -5,36 +5,36 @@ path: /press/
 type: press
 schema: app
 crumb: Press kit
+weiter: game-en, updates-en, about-en
+teaser: Facts, descriptions, screenshots and the app icon for articles and videos.
 title: FootyAgent Press Kit – Facts, Descriptions, Screenshots
 description: Press kit for FootyAgent, the football agent game for iPhone and iPad: fact sheet, short and long description, key features, screenshots, app icon and contact.
-updated: 2026-10-05
 ---
-<div class="seite">
-<header class="kopf">
-  <p class="eyebrow">Press</p>
+<header class="kopf"><div class="seite">
   <h1>FootyAgent press kit</h1>
-  <p class="lead">Everything you need to write or make a video about FootyAgent. All facts are current as of version
+  <p class="lead">Facts, descriptions and images for articles and videos about <b>FootyAgent</b>. Current as of version
     {{version}} ({{versionDate}}).</p>
-</header>
+</div></header>
 
-<div class="prosa" style="max-width:none">
-  <h2 id="facts">Fact sheet</h2>
-</div>
-{{steckbrief}}
+<section class="hell"><div class="seite">
 <div class="prosa">
-  <div class="tabelle-rahmen"><table>
+  <h2 id="facts">Fact sheet</h2>
+  <div class="tabelle-rahmen" tabindex="0" role="region" aria-label="Fact sheet"><table>
     <tbody>
-      <tr><th>Name</th><td>{{app.name}}</td></tr>
-      <tr><th>Developer</th><td>{{app.developer}}, independent developer ({{app.developerCountry.en}})</td></tr>
-      <tr><th>Release date</th><td>{{releaseDate}} (App Store)</td></tr>
-      <tr><th>Platforms</th><td>iPhone and iPad (iOS/iPadOS {{app.minimumOs}} or later)</td></tr>
-      <tr><th>Price</th><td>Free; optional one-time {{app.proPack.name.en}} (no gameplay advantage); no ads</td></tr>
-      <tr><th>Age rating</th><td>{{app.ageRating}}</td></tr>
-      <tr><th>Game world</th><td>{{n.nations}} nations, {{n.leagues}} leagues, {{n.clubs}} clubs; fictional players</td></tr>
-      <tr><th>Website</th><td><a href="{{site.origin}}/">footyagent.app</a></td></tr>
-      <tr><th>App Store</th><td><a data-cta="press_page" href="{{storeurl}}">FootyAgent on the App Store</a></td></tr>
-      <tr><th>Link for articles</th><td><code>{{storecanonical}}</code></td></tr>
-      <tr><th>Contact</th><td><a href="mailto:{{site.supportEmail}}">{{site.supportEmail}}</a></td></tr>
+      <tr><th scope="row">Name</th><td>{{app.name}}</td></tr>
+      <tr><th scope="row">Developer</th><td>{{app.developer}}, independent developer ({{app.developerCountry.en}})</td></tr>
+      <tr><th scope="row">Release date</th><td>{{releaseDate}} (App Store)</td></tr>
+      <tr><th scope="row">Platforms</th><td>iPhone and iPad (iOS/iPadOS {{app.minimumOs}} or later)</td></tr>
+      <tr><th scope="row">Price</th><td>Free, no ads; optional one-time {{app.proPack.name.en}} (no gameplay advantage)</td></tr>
+      <tr><th scope="row">Age rating</th><td>{{app.ageRating}}</td></tr>
+      <tr><th scope="row">Languages</th><td>{{langlist}}</td></tr>
+      <tr><th scope="row">Current version</th><td>{{version}} ({{versionDate}}), about {{app.downloadSizeMB}} MB</td></tr>
+      <tr><th scope="row">Internet</th><td>Not needed to play; World Ranking and device sync are optional</td></tr>
+      <tr><th scope="row">Game world</th><td>{{n.nations}} nations, {{n.leagues}} leagues, {{n.clubs}} clubs; fictional players</td></tr>
+      <tr><th scope="row">Website</th><td><a href="{{site.origin}}/">footyagent.app</a></td></tr>
+      <tr><th scope="row">App Store</th><td><a data-cta="press_page" href="{{storeurl}}">FootyAgent on the App Store</a></td></tr>
+      <tr><th scope="row">Link for articles</th><td><code>{{storecanonical}}</code></td></tr>
+      <tr><th scope="row">Contact</th><td><a href="mailto:{{site.supportEmail}}">{{site.supportEmail}}</a></td></tr>
     </tbody>
   </table></div>
 
@@ -44,8 +44,8 @@ updated: 2026-10-05
     worldwide one. Free, playable offline, no ads.</p>
 
   <h2 id="long-description">Long description</h2>
-  <p>FootyAgent puts players in the chair that really pulls the strings in football – not the manager, not the
-    player, but the agent. You discover raw talent across {{n.nations}} nations, sign players before rival agents do
+  <p>FootyAgent puts you in the seat of the football agent, not of the manager or the player. You discover raw talent
+    across {{n.nations}} nations, sign players before rival agents do
     and steer their careers: agent contracts, wages, playing time, transfers and loans. Every deal has a hidden pain
     threshold; push too hard and the club walks away.</p>
   <p>Along the way the agency grows from a one-desk office into a Legendary Agency: office upgrades, staff such as a
@@ -61,9 +61,13 @@ updated: 2026-10-05
     <li>Summer and winter transfer windows, loans and poaching between agencies</li>
     <li>{{n.agencyTiers}} agency tiers, {{n.licences}} licences, {{n.staffRoles}} staff roles, {{n.specialisations}} specialisations</li>
     <li>Club shares and presidency with {{n.clubStrategies}} club strategies</li>
-    <li>{{n.achievements}} achievements, {{n.crests}} crests and a ranking of {{n.agencies}} agencies</li>
-    <li>Free, offline, no account, no ads, no timers</li>
+    <li>{{n.achievements}} achievements, {{n.crests}} crests and an optional World Ranking</li>
+    <li>Free, offline, no account needed, no ads, no timers</li>
   </ul>
+
+  <h2 id="name">The name</h2>
+  <p>FootyAgent is written as one word. It is an independent game and not connected to other games, websites or agencies
+    with similar names.</p>
 
   <h2 id="screenshots">Screenshots</h2>
   <p>Tap an image for the full-size file. You're welcome to use the screenshots and the app icon in articles and
@@ -86,7 +90,10 @@ updated: 2026-10-05
     FootyAgent is also on <a href="https://www.tiktok.com/@footyagent.app">TikTok</a>,
     <a href="https://www.instagram.com/footyagent_app/">Instagram</a> and <a href="https://x.com/footyagent_app">X</a>.</p>
 </div>
-<section style="padding-top:40px">
+</div></section>
+
+<section class="schluss"><div class="seite">
+  <h2>Have a look yourself.</h2>
+  <p class="lead">Free for iPhone and iPad.</p>
   {{cta:press_page}}
-</section>
-</div>
+</div></section>

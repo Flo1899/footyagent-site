@@ -1,0 +1,50 @@
+<header class="kopf"><div class="seite kopf-raster">
+  <div>
+    <h1>{{s.kopf.h1}}</h1>
+    <p class="lead">{{s.kopf.antwort}}</p>
+    {{cta:feature_page}}
+  </div>
+  {{s.kopf.bild}}
+</div></header>
+
+<section><div class="seite prosa">
+  <h2 id="{{s.vergleich.id}}">{{s.vergleich.h2}}</h2>
+  <p>{{s.vergleich.text}}</p>
+  {{vergleich}}
+</div></section>
+
+<section class="szene hell"><div class="seite">
+  <div class="text prosa">
+    <h2 id="{{s.finden.id}}">{{s.finden.h2}}</h2>
+    {{s.finden.text}}
+  </div>
+  {{s.finden.bild}}
+</div></section>
+
+<section class="szene gedreht"><div class="seite">
+  <div class="text prosa">
+    <h2 id="{{s.verhandeln.id}}">{{s.verhandeln.h2}}</h2>
+    {{s.verhandeln.text}}
+  </div>
+  {{s.verhandeln.bild}}
+</div></section>
+
+<section class="szene hell"><div class="seite">
+  <div class="text prosa">
+    <h2 id="{{s.aufbauen.id}}">{{s.aufbauen.h2}}</h2>
+    {{s.aufbauen.text}}
+  </div>
+  {{s.aufbauen.bild}}
+</div></section>
+
+<section><div class="seite">
+  <h2 id="{{s.fakten.id}}">{{s.fakten.h2}}</h2>
+  {{steckbrief}}
+  <div class="prosa">{{s.fakten.text}}</div>
+</div></section>
+
+<section class="schluss"><div class="seite">
+  <h2>{{s.schluss.h2}}</h2>
+  <p class="lead">{{s.schluss.text}}</p>
+  {{cta:bottom_cta}}
+</div></section>

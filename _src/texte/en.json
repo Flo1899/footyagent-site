@@ -1,0 +1,294 @@
+{
+ "ui": {
+  "name": "English",
+  "skip": "Skip to content",
+  "home": "Home",
+  "nav": [
+   [
+    "/football-agent-game/",
+    "The game"
+   ],
+   [
+    "/how-it-works/",
+    "How it works"
+   ],
+   [
+    "/offline-football-game/",
+    "Offline"
+   ],
+   [
+    "/faq/",
+    "FAQ"
+   ]
+  ],
+  "nav_label": "Main",
+  "menue": "Menu and language",
+  "sprache": "Language",
+  "angebot": "This page is also available in English",
+  "schliessen": "Close",
+  "store": [
+   "Download on the",
+   "App Store"
+  ],
+  "store_mini": "Get the app",
+  "store_note": "Free · iPhone & iPad · iOS 17 or later",
+  "crumbs": "Breadcrumb",
+  "tagline": "The football agent game for iPhone and iPad.",
+  "fuss": [
+   {
+    "titel": "The game",
+    "links": [
+     [
+      "/football-agent-game/",
+      "Football agent game"
+     ],
+     [
+      "/how-it-works/",
+      "How it works"
+     ],
+     [
+      "/offline-football-game/",
+      "Playing offline"
+     ],
+     [
+      "/faq/",
+      "FAQ"
+     ]
+    ]
+   },
+   {
+    "titel": "In detail",
+    "links": [
+     [
+      "/features/scouting/",
+      "Scouting"
+     ],
+     [
+      "/features/negotiations/",
+      "Negotiations"
+     ],
+     [
+      "/features/transfers/",
+      "Transfers"
+     ],
+     [
+      "/features/agency-management/",
+      "Your agency"
+     ]
+    ]
+   },
+   {
+    "titel": "About",
+    "links": [
+     [
+      "/updates/",
+      "Updates"
+     ],
+     [
+      "/press/",
+      "Press kit"
+     ],
+     [
+      "/about/",
+      "Developer"
+     ]
+    ]
+   }
+  ],
+  "folgen": "Follow",
+  "datenschutz": "Privacy & imprint",
+  "support": "Support",
+  "og_locale": "en_US",
+  "app_beschreibung": "FootyAgent is a football agent game for iPhone and iPad. You are the players' agent, not the club manager: scout talents, negotiate contracts, wages and transfers, and grow a local agency into a worldwide one.",
+  "sprachen": {
+   "en": "English",
+   "de": "German",
+   "es": "Spanish",
+   "pt-BR": "Portuguese (Brazil)",
+   "fr": "French",
+   "it": "Italian",
+   "tr": "Turkish",
+   "pl": "Polish"
+  },
+  "und": "and",
+  "datum": "{monat} {tag}, {jahr}",
+  "monate": [
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "steckbrief": [
+   [
+    "Devices",
+    "iPhone and iPad, iOS or iPadOS {{app.minimumOs}} or later"
+   ],
+   [
+    "Price",
+    "Free, with one optional purchase (Pro Pack)"
+   ],
+   [
+    "Mode",
+    "Single-player, World Ranking optional"
+   ],
+   [
+    "Internet",
+    "Not needed to play"
+   ],
+   [
+    "Languages",
+    "{{langlist}}"
+   ],
+   [
+    "Version",
+    "{{version}} from {{versionDate}}, about {{app.downloadSizeMB}} MB"
+   ],
+   [
+    "Age rating",
+    "{{app.ageRating}}"
+   ],
+   [
+    "Developer",
+    "{{app.developer}}, Germany"
+   ]
+  ],
+  "qr": "On a computer? Scan this with your iPhone or iPad camera."
+ },
+ "seiten": {
+  "home": {
+   "id": "home-en",
+   "path": "/",
+   "type": "home",
+   "crumb": "Home",
+   "title": "FootyAgent – Football Agent Game for iPhone & iPad",
+   "description": "Be the agent, not the manager. Sign players, negotiate their contracts and transfers and build your agency. Free on iPhone and iPad, playable offline.",
+   "start": {
+    "dachzeile": "The football agent game for iPhone &amp; iPad",
+    "h1": "<span class=\"zeile\">Be the agent.</span> <span class=\"zeile\">Not the manager.</span>",
+    "lead": "FootyAgent is a football agent game: sign players, negotiate their transfers and earn commission on every deal.",
+    "bild": "{{geraet:footyagent-agent-contract-negotiation.webp|Chat in FootyAgent: “So you want to represent me?” The player offers you 9.7 % of every transfer and 11.5 % of his salary for three seasons, and you agree}}",
+    "hinweis": ""
+   },
+   "angebot": {
+    "h2": "Clubs want your player. Your call.",
+    "text": "Offers land in your inbox with the fee and your cut. Accept, decline – or ask for more.",
+    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Transfer offer in the inbox: market value $8.16 M, transfer fee $8.88 M, your commission $1.04 M and the buttons Negotiate terms, Decline and Accept}}"
+   },
+   "deal": {
+    "h2": "Every deal has a breaking point.",
+    "text": "You push for playing time, contract length and wage. Ask for too much and the club walks away.",
+    "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Transfer decision: playing-time role from Reserve to Key, contract term of 2 to 5 seasons, your wage demand and your weekly salary commission}}"
+   },
+   "aufstieg": {
+    "h2": "From one desk to the top.",
+    "text": "Grow a local agency into a worldwide one. Hire staff, buy club shares – and become a club's president.",
+    "link": "/features/agency-management/",
+    "linktext": "How your agency grows",
+    "bild": "{{schnitt:footyagent-agency-promotion.webp|76-584x433-1043|Promotion: your agency moves up from Continental Agency to Worldwide Agency}}"
+   },
+   "welt": {
+    "h2": "A whole football world.",
+    "nationen": "nations",
+    "ligen": "leagues",
+    "vereine": "clubs",
+    "text": "Every player is made up, so every career is a new story. If you like, the World Ranking shows how your agency compares with those of other players."
+   },
+   "ruhe": {
+    "h2": "Play it your way.",
+    "liste": "<li><b>Offline</b><span>Your whole career runs without internet.</span></li>\n<li><b>No waiting</b><span>No energy bars, no timers. Play one week or a whole season.</span></li>\n<li><b>No ads</b><span>No ad videos to sit through.</span></li>\n<li><b>No pay-to-win</b><span>The optional Pro Pack adds save slots, crests and a golden agency name, but no advantage in the game.</span></li>\n<li><b>No account needed</b><span>Signing in with Apple is optional and keeps your devices in sync.</span></li>"
+   },
+   "fragen": {
+    "h2": "Good to know.",
+    "faq": "{{faq:difference,free,offline,real-clubs,android}}",
+    "mehr": "<p class=\"mehr\"><a href=\"/faq/\">All questions and answers</a></p>"
+   },
+   "schluss": {
+    "h2": "Your first client is waiting.",
+    "text": "Free on the App Store for iPhone and iPad."
+   },
+   "kontakt": "Questions, feedback or a bug? One developer makes FootyAgent. Write to me:"
+  },
+  "game": {
+   "id": "game-en",
+   "path": "/football-agent-game/",
+   "type": "intent",
+   "crumb": "Football agent game",
+   "teaser": "What you do as an agent, how it differs from a manager game, and what you need to play.",
+   "title": "Football Agent Game for iOS – Agent, Not Manager | FootyAgent",
+   "description": "Looking for a game where you're the football agent? In FootyAgent you represent players: scout them, negotiate contracts and transfers, earn commission.",
+   "kopf": {
+    "h1": "A football game where you're the agent",
+    "antwort": "<b>FootyAgent</b> is a football agent game for iPhone and iPad. You don't run a club – you represent players: you scout them, negotiate their contracts and transfers, and earn commission on every deal. It's free and works offline.",
+    "bild": "{{schnitt:footyagent-inbox-transfer-offers.webp|24-636x717-1165|Transfer offer in the inbox: market value $8.16 M, transfer fee $8.88 M, your commission $1.04 M and the buttons Negotiate terms, Decline and Accept}}"
+   },
+   "vergleich": {
+    "id": "difference",
+    "h2": "Agent or manager: what's the difference?",
+    "text": "In a football manager game you're responsible for one club. In FootyAgent you work for players at many clubs, and you never pick a line-up.",
+    "manager": "Manager games",
+    "zeilen": [
+     [
+      "You are",
+      "the club's coach or manager",
+      "the players' agent"
+     ],
+     [
+      "You decide",
+      "line-ups, tactics, training",
+      "contracts, wages, playing time, transfers, loans"
+     ],
+     [
+      "Your players",
+      "one squad",
+      "up to {{n.maxClients}} clients at different clubs"
+     ],
+     [
+      "Your money",
+      "the club's budget",
+      "your commission"
+     ],
+     [
+      "You win by",
+      "results on the pitch",
+      "good deals and a growing reputation"
+     ]
+    ]
+   },
+   "finden": {
+    "id": "scouting",
+    "h2": "Find players and sign them",
+    "text": "<p>New talents keep turning up in your scouting. You see how good a player is today, but his potential only as a range. Better scouting narrows it.</p><p>When he signs, you agree on your share of his transfers, your share of his salary and how many seasons you represent him.</p><p class=\"mehr\"><a href=\"/features/scouting/\">Scouting in detail</a></p>",
+    "bild": "{{schnitt:footyagent-agent-contract-negotiation.webp|0-660x184-832|Chat about an agent contract: the player offers 9.7 % of every transfer and 11.5 % of his salary for three seasons, you agree}}"
+   },
+   "verhandeln": {
+    "id": "negotiating",
+    "h2": "Negotiate contracts and transfers",
+    "text": "<p>In the summer and winter windows, clubs make offers for your clients. You accept, decline or negotiate – or pitch a client to a club yourself.</p><p>Role, contract length and wage are up for debate. Nobody tells you where the club's limit is. Go past it and the deal is off.</p><p class=\"mehr\"><a href=\"/features/negotiations/\">Negotiations in detail</a></p>",
+    "bild": "{{schnitt:footyagent-transfer-decision.webp|24-636x585-1117|Transfer decision: playing-time role from Reserve to Key, contract term of 2 to 5 seasons, your wage demand and your weekly salary commission}}"
+   },
+   "aufbauen": {
+    "id": "agency",
+    "h2": "Build your agency",
+    "text": "<p>You start with {{n.minClients}} clients in a small office and work your way up through {{n.agencyTiers}} tiers. Staff, licences and sponsors help you get there, while rival agents try to lure your clients away.</p><p>Put your commission into club shares. Own more than half and you run the club as its president.</p><p class=\"mehr\"><a href=\"/features/agency-management/\">Agency management in detail</a></p>",
+    "bild": "{{schnitt:footyagent-season-summary.webp|39-621x347-1129|End-of-season summary: 7 transfers arranged, $13.4 M commission earned, 8 clients, reputation 78}}"
+   },
+   "fakten": {
+    "id": "requirements",
+    "h2": "What you need",
+    "text": "<h3 id=\"price\">What does it cost?</h3><p>Nothing. You can play the complete game for free. There is {{app.proPack.what.en}}.</p><h3 id=\"ipad\">Does it run on iPad?</h3><p>Yes. It's one app for iPhone and iPad and uses the full iPad screen.</p><h3 id=\"offline\">Do I need internet?</h3><p>Not to play. <a href=\"/offline-football-game/\">What works offline and what doesn't</a></p>"
+   },
+   "schluss": {
+    "h2": "Ready for your first client?",
+    "text": "FootyAgent is free on the App Store for iPhone and iPad."
+   }
+  }
+ }
+}

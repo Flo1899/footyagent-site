@@ -1,0 +1,295 @@
+{
+ "ui": {
+  "name": "Deutsch",
+  "skip": "Zum Inhalt springen",
+  "home": "Start",
+  "nav": [
+   [
+    "/de/fussball-berater-spiel/",
+    "Das Spiel"
+   ],
+   [
+    "/de/so-funktionierts/",
+    "So funktioniert’s"
+   ],
+   [
+    "/de/fussballmanager-offline/",
+    "Offline"
+   ],
+   [
+    "/de/faq/",
+    "Fragen"
+   ]
+  ],
+  "nav_label": "Hauptmenü",
+  "menue": "Menü und Sprache",
+  "sprache": "Sprache",
+  "angebot": "Diese Seite gibt es auch auf Deutsch",
+  "schliessen": "Schließen",
+  "store": [
+   "Laden im",
+   "App Store"
+  ],
+  "store_mini": "App laden",
+  "store_note": "Kostenlos · iPhone & iPad · ab iOS 17",
+  "qr": "Am Rechner? Scanne den Code mit deinem iPhone oder iPad.",
+  "crumbs": "Brotkrumen",
+  "tagline": "Das Fußball-Berater-Spiel für iPhone und iPad.",
+  "fuss": [
+   {
+    "titel": "Das Spiel",
+    "links": [
+     [
+      "/de/fussball-berater-spiel/",
+      "Fußball-Berater-Spiel"
+     ],
+     [
+      "/de/so-funktionierts/",
+      "So funktioniert’s"
+     ],
+     [
+      "/de/fussballmanager-offline/",
+      "Offline spielen"
+     ],
+     [
+      "/de/faq/",
+      "Häufige Fragen"
+     ]
+    ]
+   },
+   {
+    "titel": "Im Detail",
+    "links": [
+     [
+      "/de/so-funktionierts/#scouting",
+      "Talente finden"
+     ],
+     [
+      "/de/so-funktionierts/#verhandeln",
+      "Verhandeln"
+     ],
+     [
+      "/de/so-funktionierts/#transfers",
+      "Transfers und Leihen"
+     ],
+     [
+      "/de/so-funktionierts/#agentur",
+      "Deine Agentur"
+     ]
+    ]
+   },
+   {
+    "titel": "Über",
+    "links": [
+     [
+      "/de/updates/",
+      "Updates"
+     ],
+     [
+      "/press/",
+      "Presse (Englisch)"
+     ],
+     [
+      "/about/",
+      "Entwickler (Englisch)"
+     ]
+    ]
+   }
+  ],
+  "folgen": "Folgen",
+  "datenschutz": "Datenschutz & Impressum",
+  "support": "Support",
+  "og_locale": "de_DE",
+  "app_beschreibung": "FootyAgent ist ein Fußball-Berater-Spiel für iPhone und iPad. Du bist Berater der Spieler, nicht Trainer eines Vereins: Du entdeckst Talente, verhandelst Verträge, Gehälter und Transfers und machst aus einer lokalen Agentur eine weltweite.",
+  "sprachen": {
+   "en": "Englisch",
+   "de": "Deutsch",
+   "es": "Spanisch",
+   "pt-BR": "Portugiesisch (Brasilien)",
+   "fr": "Französisch",
+   "it": "Italienisch",
+   "tr": "Türkisch",
+   "pl": "Polnisch"
+  },
+  "und": "und",
+  "datum": "{tag}. {monat} {jahr}",
+  "monate": [
+   "Januar",
+   "Februar",
+   "März",
+   "April",
+   "Mai",
+   "Juni",
+   "Juli",
+   "August",
+   "September",
+   "Oktober",
+   "November",
+   "Dezember"
+  ],
+  "steckbrief": [
+   [
+    "Geräte",
+    "iPhone und iPad, ab iOS bzw. iPadOS {{app.minimumOs}}"
+   ],
+   [
+    "Preis",
+    "Kostenlos, ein optionaler Kauf (Pro-Paket)"
+   ],
+   [
+    "Modus",
+    "Einzelspieler, Weltrangliste freiwillig"
+   ],
+   [
+    "Internet",
+    "Zum Spielen nicht nötig"
+   ],
+   [
+    "Sprachen",
+    "{{langlist}}"
+   ],
+   [
+    "Version",
+    "{{version}} vom {{versionDate}}, etwa {{app.downloadSizeMB}} MB"
+   ],
+   [
+    "Altersfreigabe",
+    "{{app.ageRating}}"
+   ],
+   [
+    "Entwickler",
+    "{{app.developer}}, Deutschland"
+   ]
+  ],
+  "og_bild": "/assets/footyagent-og-de.jpg"
+ },
+ "seiten": {
+  "home": {
+   "id": "home-de",
+   "path": "/de/",
+   "type": "home",
+   "crumb": "Start",
+   "title": "FootyAgent – Fußball-Berater-Spiel für iPhone & iPad",
+   "description": "Sei der Berater, nicht der Trainer: Hol Talente, verhandle ihre Verträge und Transfers, bau deine Agentur auf. Kostenlos für iPhone und iPad, auch offline.",
+   "start": {
+    "dachzeile": "Das Fußball-Berater-Spiel für iPhone &amp; iPad",
+    "h1": "<span class=\"zeile\">Sei der Berater.</span> <span class=\"zeile\">Nicht der Trainer.</span>",
+    "lead": "In FootyAgent führst du keinen Verein, du vertrittst Spieler: Hol Talente, verhandle ihre Verträge und verdien an jedem Wechsel mit.",
+    "bild": "{{geraet:footyagent-de-beratervertrag.webp|Chat in FootyAgent: „Du möchtest mich also vertreten?“ Der Spieler bietet dir 8,0 % bei jedem Transfer und 9,8 % von seinem Gehalt für vier Saisons, du sagst zu}}",
+    "hinweis": ""
+   },
+   "angebot": {
+    "h2": "Ein Klub will deinen Spieler. Du entscheidest.",
+    "text": "Ablöse, Gehalt und dein Anteil auf einen Blick. Nimm an, lehn ab – oder verlang mehr.",
+    "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|0-660x900-1396|Transferangebot: 94.300 € Gehalt pro Woche, 6.301 € Gehaltsprovision für dich, 18,5 Mio. € Ablöse, 1,5 Mio. € Transfer-Provision und die Knöpfe Ablehnen und Annehmen}}"
+   },
+   "deal": {
+    "h2": "Jeder Deal hat eine Schmerzgrenze.",
+    "text": "Du pokerst um Spielzeit, Laufzeit und Gehalt. Verlangst du zu viel, bricht der Klub ab.",
+    "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|24-636x585-914|Verhandlung: Spielzeit-Rolle von Reserve bis Schlüsselspieler und Vertragslaufzeit von 2 bis 5 Saisons}}"
+   },
+   "aufstieg": {
+    "h2": "Vom Ein-Mann-Büro nach ganz oben.",
+    "text": "Mach aus einer lokalen Agentur eine weltweite. Stell Leute ein, kauf Vereinsanteile – und werde Präsident.",
+    "link": "/de/so-funktionierts/#agentur",
+    "linktext": "So wächst deine Agentur",
+    "bild": "{{bild:wappen-880.webp|880|655|Die 23 Agentur-Wappen im Spiel: Medaillen aus Stahl, Schilde in Bronze, Silber und Gold und Pro-Wappen mit Eiskristallen}}"
+   },
+   "welt": {
+    "h2": "Eine ganze Fußballwelt.",
+    "nationen": "Nationen",
+    "ligen": "Ligen",
+    "vereine": "Vereine",
+    "text": "Alle Spieler sind erfunden, darum ist jede Karriere eine neue Geschichte. Wenn du magst, zeigt dir die Weltrangliste, wo deine Agentur im Vergleich zu anderen Spielern steht."
+   },
+   "ruhe": {
+    "h2": "Spiel, wie du willst.",
+    "liste": "<li><b>Offline</b><span>Die ganze Karriere läuft ohne Internet.</span></li>\n<li><b>Keine Wartezeiten</b><span>Keine Energie, keine Timer. Spiel eine Woche oder eine ganze Saison.</span></li>\n<li><b>Keine Werbung</b><span>Keine Werbevideos, die du absitzen musst.</span></li>\n<li><b>Kein Pay-to-win</b><span>Das optionale Pro-Paket bringt Spielstände, Wappen und einen goldenen Agenturnamen, aber keinen Vorteil im Spiel.</span></li>\n<li><b>Kein Konto nötig</b><span>Die Anmeldung mit Apple ist freiwillig und hält deine Geräte auf demselben Stand.</span></li>"
+   },
+   "fragen": {
+    "h2": "Kurz gefragt.",
+    "faq": "{{faq:unterschied,kostenlos,offline,echte-vereine,android}}",
+    "mehr": "<p class=\"mehr\"><a href=\"/de/faq/\">Alle Fragen und Antworten</a></p>"
+   },
+   "schluss": {
+    "h2": "Dein erster Klient wartet.",
+    "text": "Kostenlos im App Store für iPhone und iPad."
+   },
+   "kontakt": "Fragen, Feedback oder ein Fehler? Hinter FootyAgent steckt ein einzelner Entwickler. Schreib mir:"
+  },
+  "game": {
+   "id": "game-de",
+   "path": "/de/fussball-berater-spiel/",
+   "type": "intent",
+   "crumb": "Fußball-Berater-Spiel",
+   "teaser": "Was du als Berater machst, was anders ist als im Manager und was du zum Spielen brauchst.",
+   "title": "Spielerberater-Spiel fürs iPhone: Berater statt Trainer",
+   "description": "Du suchst ein Spiel, in dem du Spielerberater bist? In FootyAgent findest du Talente, verhandelst Verträge und Transfers und verdienst an jedem Wechsel mit.",
+   "kopf": {
+    "h1": "Das Fußballspiel, in dem du Spielerberater bist",
+    "antwort": "<b>FootyAgent</b> ist ein Fußball-Berater-Spiel für iPhone und iPad. Du führst keinen Verein, du vertrittst Spieler: Du entdeckst sie, verhandelst ihre Verträge und Transfers und verdienst an jedem Deal mit. Kostenlos und offline spielbar.",
+    "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|0-660x900-1396|Transferangebot: 94.300 € Gehalt pro Woche, 6.301 € Gehaltsprovision für dich, 18,5 Mio. € Ablöse, 1,5 Mio. € Transfer-Provision und die Knöpfe Ablehnen und Annehmen}}"
+   },
+   "vergleich": {
+    "id": "unterschied",
+    "h2": "Berater oder Manager: Was ist der Unterschied?",
+    "text": "Im Fußballmanager bist du für einen Verein verantwortlich. In FootyAgent arbeitest du für Spieler bei vielen Vereinen – und stellst nie eine Mannschaft auf.",
+    "manager": "Fußballmanager",
+    "zeilen": [
+     [
+      "Du bist",
+      "Trainer oder Manager eines Vereins",
+      "Berater der Spieler"
+     ],
+     [
+      "Du entscheidest über",
+      "Aufstellung, Taktik, Training",
+      "Verträge, Gehalt, Spielzeit, Transfers, Leihen"
+     ],
+     [
+      "Deine Spieler",
+      "ein Kader",
+      "bis zu {{n.maxClients}} Klienten bei verschiedenen Vereinen"
+     ],
+     [
+      "Dein Geld",
+      "das Vereinsbudget",
+      "deine Provision"
+     ],
+     [
+      "Du gewinnst mit",
+      "Ergebnissen auf dem Platz",
+      "guten Deals und wachsendem Ansehen"
+     ]
+    ]
+   },
+   "finden": {
+    "id": "scouting",
+    "h2": "Talente finden und unter Vertrag nehmen",
+    "text": "<p>In deinem Scouting tauchen laufend neue Talente auf. Du siehst, wie gut ein Spieler heute ist. Wie gut er werden kann, siehst du nur als Spanne. Besseres Scouting macht sie enger.</p><p>Unterschreibt er bei dir, legt ihr drei Dinge fest: deinen Anteil an seinen Transfers, deinen Anteil an seinem Gehalt und wie viele Saisons du ihn vertrittst.</p><p class=\"mehr\"><a href=\"/de/so-funktionierts/#scouting\">Mehr zum Scouting</a></p>",
+    "bild": "{{schnitt:footyagent-de-beratervertrag.webp|0-660x184-892|Chat über einen Beratervertrag: Der Spieler bietet 8,0 % bei jedem Transfer und 9,8 % von seinem Gehalt für vier Saisons, du sagst zu}}"
+   },
+   "verhandeln": {
+    "id": "verhandeln",
+    "h2": "Verträge und Transfers verhandeln",
+    "text": "<p>Im Sommer- und im Winterfenster machen Vereine Angebote für deine Klienten. Du nimmst an, lehnst ab oder verhandelst nach – oder bietest einen Klienten selbst an.</p><p>Verhandelt wird über Spielzeit, Laufzeit und Gehalt. Wo die Grenze des Vereins liegt, sagt dir keiner. Gehst du drüber, ist der Deal weg.</p><p class=\"mehr\"><a href=\"/de/so-funktionierts/#verhandeln\">Mehr zum Verhandeln</a></p>",
+    "bild": "{{schnitt:footyagent-de-transferentscheidung.webp|24-636x585-914|Verhandlung: Spielzeit-Rolle von Reserve bis Schlüsselspieler und Vertragslaufzeit von 2 bis 5 Saisons}}"
+   },
+   "aufbauen": {
+    "id": "agentur",
+    "h2": "Deine Agentur aufbauen",
+    "text": "<p>Du fängst mit {{n.minClients}} Klienten in einem kleinen Büro an und arbeitest dich durch {{n.agencyTiers}} Stufen nach oben. Mitarbeiter, Lizenzen und Sponsoren helfen dir dabei, während rivalisierende Berater deine Klienten abwerben wollen.</p><p>Steck deine Provision in Vereinsanteile. Gehört dir mehr als die Hälfte, führst du den Klub als Präsident.</p><p class=\"mehr\"><a href=\"/de/so-funktionierts/#agentur\">Mehr zur Agentur</a></p>",
+    "bild": "{{bild:wappen-880.webp|880|655|Die 23 Agentur-Wappen im Spiel: Medaillen aus Stahl, Schilde in Bronze, Silber und Gold und Pro-Wappen mit Eiskristallen}}"
+   },
+   "fakten": {
+    "id": "voraussetzungen",
+    "h2": "Was du brauchst",
+    "text": "<h3 id=\"preis\">Was kostet das Spiel?</h3><p>Nichts. Du kannst das ganze Spiel kostenlos spielen. Es gibt {{app.proPack.what.de}}.</p><h3 id=\"ipad\">Läuft es auf dem iPad?</h3><p>Ja. Es ist eine App für iPhone und iPad und nutzt auf dem iPad den ganzen Bildschirm.</p><h3 id=\"offline\">Brauche ich Internet?</h3><p>Zum Spielen nicht. <a href=\"/de/fussballmanager-offline/\">Was offline geht und was nicht</a></p>"
+   },
+   "schluss": {
+    "h2": "Bereit für deinen ersten Klienten?",
+    "text": "FootyAgent gibt es kostenlos im App Store für iPhone und iPad."
+   }
+  }
+ }
+}

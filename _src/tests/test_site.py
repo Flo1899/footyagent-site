@@ -99,9 +99,17 @@ def jpeg_size(file: pathlib.Path):
 
 # ------------------------------------------------------------------ Seiten einlesen
 pages: dict[str, tuple[pathlib.Path, Page]] = {}
+umzuege: dict[str, str] = {}             # aufgelöste Adresse → Ziel (Weiterleitungsseiten aus build.py → REDIRECTS)
 for f in sorted(ROOT.rglob("*.html")):
     if set(f.relative_to(ROOT).parts) & SKIP_DIRS: continue
-    p = Page(); p.feed(f.read_text(encoding="utf-8")); pages[url_path(f)] = (f, p)
+    p = Page(); p.feed(f.read_text(encoding="utf-8"))
+    refresh = next((m.get("content", "") for m in p.metas if m.get("http-equiv", "").lower() == "refresh"), None)
+    if refresh: umzuege[url_path(f)] = refresh.split("url=")[-1]
+    else: pages[url_path(f)] = (f, p)
+    if refresh and next((l.get("href") for l in p.links if l.get("rel") == "canonical"), None) != ORIGIN + umzuege[url_path(f)]:
+        err(url_path(f), "Weiterleitung und Canonical zeigen auf verschiedene Seiten")
+for alt, ziel in umzuege.items():
+    if ziel not in pages: err(alt, f"Weiterleitung ins Leere: {ziel}")
 
 titles, descs = {}, {}
 for path, (f, p) in pages.items():
@@ -187,6 +195,7 @@ for path, (f, p) in pages.items():
             if href[1:] and href[1:] not in p.ids: err(path, f"Anker fehlt: {href}")
         elif href.startswith("/"):
             target = resolve(href)
+            if href.split("#")[0] in umzuege: err(path, f"Link auf umgezogene Seite: {href} → {umzuege[href.split('#')[0]]}")
             if not target: err(path, f"toter interner Link: {href}")
             elif "#" in href:
                 frag = href.split("#", 1)[1]

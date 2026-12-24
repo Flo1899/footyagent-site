@@ -1,0 +1,78 @@
+{
+ "/": {
+  "datum": "2026-12-24",
+  "kennung": "6c48a2c3810e"
+ },
+ "/about/": {
+  "datum": "2026-12-24",
+  "kennung": "a04fd6a515a1"
+ },
+ "/datenschutz/": {
+  "datum": "2026-11-09",
+  "kennung": "50bc47fedccf"
+ },
+ "/de/": {
+  "datum": "2026-12-24",
+  "kennung": "7e2b6743d3bc"
+ },
+ "/de/faq/": {
+  "datum": "2026-12-24",
+  "kennung": "d97066ecd6d8"
+ },
+ "/de/fussball-berater-spiel/": {
+  "datum": "2026-12-24",
+  "kennung": "d4b8aeadea7c"
+ },
+ "/de/fussballmanager-offline/": {
+  "datum": "2026-12-24",
+  "kennung": "9a06249c00d7"
+ },
+ "/de/so-funktionierts/": {
+  "datum": "2026-12-24",
+  "kennung": "1e7c0b64e2eb"
+ },
+ "/de/updates/": {
+  "datum": "2026-12-24",
+  "kennung": "1feec233f54f"
+ },
+ "/faq/": {
+  "datum": "2026-12-24",
+  "kennung": "49a265a000d9"
+ },
+ "/features/agency-management/": {
+  "datum": "2026-12-24",
+  "kennung": "470d4f85062f"
+ },
+ "/features/negotiations/": {
+  "datum": "2026-12-24",
+  "kennung": "ca53795d1e49"
+ },
+ "/features/scouting/": {
+  "datum": "2026-12-24",
+  "kennung": "7ed2aaf27cc9"
+ },
+ "/features/transfers/": {
+  "datum": "2026-12-24",
+  "kennung": "5c899f78bfbd"
+ },
+ "/football-agent-game/": {
+  "datum": "2026-12-24",
+  "kennung": "858dd93c89b3"
+ },
+ "/how-it-works/": {
+  "datum": "2026-12-24",
+  "kennung": "dedb67eb6a76"
+ },
+ "/offline-football-game/": {
+  "datum": "2026-12-24",
+  "kennung": "64f22a0b2288"
+ },
+ "/press/": {
+  "datum": "2026-12-24",
+  "kennung": "b38ceac05cca"
+ },
+ "/updates/": {
+  "datum": "2026-12-24",
+  "kennung": "40f7b1599aaf"
+ }
+}

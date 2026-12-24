@@ -1,0 +1,70 @@
+<section class="hero"><div class="seite">
+  <div>
+    <h1><span class="dachzeile zeile">{{s.start.dachzeile}}</span> {{s.start.h1}}</h1>
+    <p class="lead">{{s.start.lead}}</p>
+    {{cta:hero}}
+    {{s.start.hinweis}}
+    {{qr}}
+  </div>
+  {{s.start.bild}}
+</div></section>
+
+<section class="szene"><div class="seite">
+  <div class="text">
+    <h2>{{s.angebot.h2}}</h2>
+    <p class="lead">{{s.angebot.text}}</p>
+  </div>
+  {{s.angebot.bild}}
+</div></section>
+
+<section class="szene gedreht hell"><div class="seite">
+  <div class="text">
+    <h2>{{s.deal.h2}}</h2>
+    <p class="lead">{{s.deal.text}}</p>
+  </div>
+  {{s.deal.bild}}
+</div></section>
+
+<section class="szene"><div class="seite">
+  <div class="text">
+    <h2>{{s.aufstieg.h2}}</h2>
+    <p class="lead">{{s.aufstieg.text}}</p>
+    <p class="mehr"><a href="{{s.aufstieg.link}}">{{s.aufstieg.linktext}}</a></p>
+  </div>
+  {{s.aufstieg.bild}}
+</div></section>
+
+<section class="hell"><div class="seite nebeneinander">
+  <h2>{{s.welt.h2}}</h2>
+  <div>
+    <ul class="zahlen">
+      <li><b>{{n.nations}}</b><span>{{s.welt.nationen}}</span></li>
+      <li><b>{{n.leagues}}</b><span>{{s.welt.ligen}}</span></li>
+      <li><b>{{n.clubs}}</b><span>{{s.welt.vereine}}</span></li>
+    </ul>
+    <p class="lead">{{s.welt.text}}</p>
+  </div>
+</div></section>
+
+<section><div class="seite">
+  <h2>{{s.ruhe.h2}}</h2>
+  <ul class="ohne">
+{{s.ruhe.liste}}
+  </ul>
+</div></section>
+
+<section class="hell" id="faq"><div class="seite nebeneinander">
+  <h2>{{s.fragen.h2}}</h2>
+  <div>
+    {{s.fragen.faq}}
+    {{s.fragen.mehr}}
+  </div>
+</div></section>
+
+<section class="schluss"><div class="seite">
+  <img class="icon" loading="lazy" decoding="async" src="/assets/icon.webp" width="512" height="512" alt="">
+  <h2>{{s.schluss.h2}}</h2>
+  <p class="lead">{{s.schluss.text}}</p>
+  {{cta:bottom_cta}}
+  <p class="kontakt" id="support">{{s.kontakt}} <a href="mailto:{{site.supportEmail}}">{{site.supportEmail}}</a></p>
+</div></section>

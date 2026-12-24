@@ -1,225 +1,139 @@
 /* ============================================================
-   FootyAgent — Landingpage
-   Design = »Flutlicht-Nacht«, die Bühne aus dem Spiel selbst:
-   Nachthimmel oben, Rasen mit Mähstreifen unten, Flutlichtkegel
-   aus den oberen Ecken, Mittelkreis am Anstoßpunkt.
-   Farbwerte 1:1 aus Theme.swift. Keine externen Ressourcen
-   (auch keine Google Fonts – DSGVO!), alles inline.
+   FootyAgent – Gestaltung (Dezember 2026)
+   Leitlinie: das Spiel zeigen, ein Gedanke je Abschnitt, wenig Text.
+   Farben aus der App (Theme.swift). Keine externen Ressourcen –
+   auch keine Google Fonts (DSGVO). Wird in jede Seite eingebettet.
    ============================================================ */
-
 :root{
-  /* Bühne */
-  --buehne-oben:#060D14; --buehne-mitte:#08151F;
-  --rasen-dunkel:#0B2B1D; --rasen-hell:#124928;
-  --nacht:#0B101F;
-  /* Akzente */
-  --aktion:#2FD077; --neon:#2EE6A8; --gold:#FFD76A;
-  --text:#E8ECFF; --text-sek:#8F9AC7;
-  /* Glas */
-  --glas:rgba(13,26,40,.74); --glas-linie:rgba(130,160,220,.20);
-  --glas-innen:rgba(32,48,74,.60);
-  --radius:18px;
-  --seite:min(1120px,92vw);
+  --grund:#060D14; --grund-2:#0A1622; --flaeche:#0F1D2C; --linie:#24364C;
+  --rasen:#0E3A24;
+  --aktion:#2FD077; --auf-aktion:#04220F; --neon:#4BE8AE; --gold:#FFD76A;
+  --text:#EEF2FF; --text-2:#AEB9DA;
+  --radius:20px;
+  --seite:min(1080px,100vw - 40px);
+  --luft:clamp(64px,10vw,128px);
 }
-
 *{margin:0;padding:0;box-sizing:border-box}
-/* overflow-x:clip statt hidden – verhindert seitliches Wegschieben, ohne (anders als
-   hidden) einen Scroll-Container zu erzeugen, der position:sticky im Kopf brechen würde. */
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
-}
-body{
-  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  color:var(--text);line-height:1.6;background:var(--buehne-oben);
-  overflow-x:hidden;-webkit-font-smoothing:antialiased;
-}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:76px;overflow-x:clip}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:1.0625rem;line-height:1.55;color:var(--text);background:var(--grund);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+img,svg{display:block;max-width:100%}
+a{color:var(--neon);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+h1,h2,h3{line-height:1.08;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2.35rem,10.6vw,4.4rem);line-height:1.02;letter-spacing:-.035em}
+h2{font-size:clamp(1.8rem,6.6vw,2.9rem)}
+h3{font-size:1.15rem;line-height:1.25;letter-spacing:-.01em}
+.seite{width:var(--seite);margin-inline:auto}
+section{padding-block:calc(var(--luft)/2)}
+.lead{font-size:clamp(1.06rem,2.2vw,1.22rem);color:var(--text-2);max-width:46ch;text-wrap:pretty}
+.zeile{display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
-/* ---------- Die Stadion-Bühne (fest hinter allem) ----------
-   BEWUSST ohne filter:blur() – zwei großflächig geblurrte Kegel kosteten pro
-   Frame so viel GPU, dass das Scrollen hakte. Die Flutlichter sind jetzt weiche
-   Radial-Verläufe direkt in der Hintergrund-Ebene: gleiche Optik, ~0 Kosten. */
-.buehne{position:fixed;inset:0;z-index:-1;overflow:hidden;
-  background:
-    radial-gradient(58vw 74vh at 13% -10%, rgba(214,232,255,.115), transparent 60%),
-    radial-gradient(58vw 74vh at 87% -10%, rgba(214,232,255,.115), transparent 60%),
-    linear-gradient(180deg,
-      var(--buehne-oben) 0%, var(--buehne-mitte) 42%,
-      var(--rasen-dunkel) 74%, var(--rasen-hell) 100%);}
-/* Mähstreifen im Rasen: Verlauf statt Maske (eine Ebene weniger zu komponieren) */
-.rasen{position:absolute;left:-10%;right:-10%;bottom:0;height:40vh;opacity:.5;
-  background:repeating-linear-gradient(90deg,
-    rgba(255,255,255,.055) 0 9%, rgba(255,255,255,0) 9% 18%);}
-.rasen::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(180deg,var(--rasen-dunkel),transparent 45%)}
-/* Mittellinie + Mittelkreis: wir stehen am Anstoßpunkt */
-.mittellinie{position:absolute;left:0;right:0;bottom:70px;height:1px;background:rgba(255,255,255,.13)}
-.mittelkreis{position:absolute;left:50%;bottom:-14vh;width:min(94vw,900px);height:34vh;
-  transform:translateX(-50%);border:2px solid rgba(255,255,255,.15);border-radius:50%}
-
-/* Sprachumschaltung steht am ENDE des Stylesheets (Spezifität!) – siehe unten. */
+/* Sprungmarke für Tastatur und Screenreader */
+.skip{position:absolute;left:-999px;top:8px;z-index:99;background:var(--aktion);color:var(--auf-aktion);
+  padding:12px 16px;border-radius:12px;font-weight:800;text-decoration:none}
+.skip:focus{left:12px}
+.nur-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 
 /* ---------- Kopfleiste ---------- */
-/* Deckende Leiste statt backdrop-filter: der Weichzeichner musste bei jedem
-   Scroll-Frame den Untergrund neu filtern – hier nicht die Kosten wert. */
-header.top{position:sticky;top:0;z-index:50;
-  background:rgba(5,11,17,.94);border-bottom:1px solid rgba(130,160,220,.12)}
-.top-in{width:var(--seite);margin:0 auto;display:flex;align-items:center;gap:14px;padding:11px 0}
-.marke{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.2px;font-size:1.05rem}
-.marke img{width:30px;height:30px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.5)}
-.marke .gruen{color:var(--aktion)}
-.top-rechts{margin-left:auto;display:flex;align-items:center;gap:10px}
-/* Sprach-Pillen */
-.sprache{display:flex;background:var(--glas-innen);border:1px solid var(--glas-linie);
-  border-radius:999px;padding:3px;gap:2px}
-.sprache button{border:0;background:transparent;color:var(--text-sek);font:inherit;font-size:.8rem;
-  font-weight:800;padding:5px 12px;border-radius:999px;cursor:pointer;letter-spacing:.4px}
-.sprache button[aria-pressed="true"]{background:var(--aktion);color:#04220F}
-.sprache button:focus-visible,.knopf:focus-visible,a:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,20,.96);border-bottom:1px solid var(--linie)}
+.top-in{width:var(--seite);margin-inline:auto;display:flex;align-items:center;gap:8px;min-height:60px}
+.marke{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:800;letter-spacing:-.02em;font-size:1.08rem;color:var(--text);text-decoration:none}
+.marke img{width:32px;height:32px;border-radius:8px}
+.gruen{color:var(--aktion)}
+.nav{display:none;gap:4px;margin-left:20px}
+.nav a{color:var(--text-2);text-decoration:none;font-weight:600;font-size:.96rem;padding:10px 12px;border-radius:10px}
+.nav a:hover,.nav a[aria-current="page"]{color:var(--text)}
+.top-rechts{margin-left:auto;display:flex;align-items:center;gap:8px}
+/* Ein Menü für alles: am Handy Seiten + Sprachen, am Rechner nur Sprachen */
+.menue{position:relative}
+.menue summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;min-height:44px;min-width:44px;justify-content:center;
+  padding:0 10px;border-radius:12px;color:var(--text);font-weight:700;font-size:.92rem}
+.menue summary::-webkit-details-marker{display:none}
+.menue summary:hover,.menue[open] summary{background:var(--flaeche)}
+.menue summary svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.menue-feld{position:absolute;right:0;top:calc(100% + 9px);width:min(300px,100vw - 40px);max-height:calc(100vh - 90px);overflow:auto;
+  background:var(--flaeche);border:1px solid var(--linie);border-radius:16px;padding:10px;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.menue-feld a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;color:var(--text);text-decoration:none;font-weight:600}
+.menue-feld a:hover{background:rgba(255,255,255,.06)}
+.menue-feld a[aria-current]{color:var(--aktion)}
+.menue-feld p{padding:12px 12px 4px;font-size:.86rem;color:var(--text-2)}
+.menue-feld .sprachen{display:grid;grid-template-columns:1fr 1fr}
+.menue-seiten{border-bottom:1px solid var(--linie);padding-bottom:8px}
+.sprachkuerzel{display:none}
 
-/* ---------- Basisbausteine ---------- */
-.seite{width:var(--seite);margin:0 auto}
-section{padding:clamp(56px,9vw,110px) 0}
-.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;
-  color:var(--neon);margin-bottom:14px}
-h1{font-size:clamp(2.3rem,6.4vw,4.1rem);line-height:1.03;font-weight:900;letter-spacing:-1.8px}
-h2{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.12;font-weight:900;letter-spacing:-1px}
-h3{font-size:1.06rem;font-weight:800;letter-spacing:-.2px}
-.lead{font-size:clamp(1.02rem,1.6vw,1.18rem);color:var(--text-sek);max-width:52ch}
-.glas{background:var(--glas);border:1px solid var(--glas-linie);border-radius:var(--radius)}
+/* ---------- App-Store-Knopf (Link setzt _src/build.py → cta(), Kampagne je Kanal assets/site.js) ---------- */
+.knopf{text-align:left;display:inline-flex;align-items:center;gap:12px;min-height:60px;padding:9px 24px 10px;border-radius:16px;
+  background:var(--aktion);color:var(--auf-aktion);text-decoration:none;font-weight:800;transition:background .15s}
+.knopf:hover{background:#4BE08D}
+.knopf:active{background:#27B867}
+.knopf svg{width:24px;height:24px;fill:currentColor;flex:none}
+.knopf .klein{display:block;font-size:.8rem;font-weight:700;line-height:1.15}
+.knopf .gross{display:block;font-size:1.22rem;letter-spacing:-.02em;line-height:1.15}
+.knopf.mini{white-space:nowrap;min-height:44px;padding:0 14px;border-radius:12px;gap:7px;font-size:.95rem}
+.knopf.mini svg{width:16px;height:16px;margin-top:-2px}
+.hinweis{margin-top:4px;font-size:.95rem;color:var(--text-2)}
+.cta-notiz{display:block;margin-top:12px;font-size:.95rem;color:var(--text-2)}
 
-/* ---------- Hero ---------- */
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center;
-  padding-top:clamp(38px,6vw,74px);padding-bottom:clamp(30px,5vw,60px)}
-h1 .zeile2{display:block;background:linear-gradient(96deg,var(--aktion),var(--neon) 55%,var(--gold));
-  -webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .lead{margin-top:20px}
-.cta-reihe{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:30px}
-/* App-Store-Knopf (Link setzt _src/build.py → cta(), Kampagne je Kanal setzt assets/site.js). */
-.knopf{display:inline-flex;align-items:center;gap:11px;padding:13px 22px;border-radius:14px;
-  font-weight:800;font-size:1rem;text-decoration:none;border:1px solid transparent;
-  background:linear-gradient(180deg,var(--aktion),#1BA75C);color:#04220F;
-  box-shadow:0 4px 0 #06482A,0 10px 26px rgba(47,208,119,.26);transition:transform .12s,box-shadow .12s}
-.knopf:hover{transform:translateY(-1px);box-shadow:0 5px 0 #06482A,0 14px 30px rgba(47,208,119,.32)}
-.knopf:active{transform:translateY(3px);box-shadow:0 1px 0 #06482A}
-.knopf svg{width:19px;height:19px;fill:currentColor;flex:none}
-.knopf .klein{display:block;font-size:.68rem;font-weight:700;opacity:.72;letter-spacing:.3px;line-height:1}
-.knopf .gross{display:block;font-size:1.02rem;font-weight:900;letter-spacing:-.3px;line-height:1.25}
-.cta-notiz{font-size:.86rem;color:var(--text-sek)}
-.merkmale{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;list-style:none}
-.merkmale li{font-size:.82rem;font-weight:700;color:var(--text-sek);
-  background:var(--glas-innen);border:1px solid var(--glas-linie);border-radius:999px;padding:6px 13px}
-.merkmale li b{color:var(--text)}
+/* ---------- Erster Bildschirm ---------- */
+.hero{position:relative;overflow:clip;padding-block:0;background:
+  radial-gradient(70vw 340px at 8% -60px,rgba(214,232,255,.13),transparent 70%),
+  radial-gradient(70vw 340px at 92% -60px,rgba(214,232,255,.13),transparent 70%),
+  linear-gradient(180deg,var(--grund) 0%,var(--grund-2) 46%,var(--rasen) 100%)}
+.hero .seite{display:grid;gap:22px;padding-top:24px;justify-items:center;text-align:center}
+.dachzeile{font-size:.98rem;line-height:1.3;letter-spacing:0;font-weight:700;color:var(--neon);margin-bottom:10px}
+.hero .lead{margin:14px auto 20px;max-width:34ch}
+/* Das Gerät ragt unten aus dem Abschnitt: sichtbar ist der Teil, um den es geht */
+.hero .phone{width:min(292px,80vw);margin-bottom:-190px}
 
-/* ---------- iPhone-Rahmen ---------- */
-.phone{position:relative;width:min(300px,74vw);margin-inline:auto;aspect-ratio:1320/2868;
-  background:#05070C;border-radius:15% / 6.9%;padding:2.4%;
-  box-shadow:0 0 0 1.5px rgba(150,175,225,.30),0 2px 2px rgba(255,255,255,.12) inset,
-             0 34px 70px rgba(0,0,0,.62),0 0 90px rgba(47,208,119,.10)}
-.phone img{width:100%;height:100%;display:block;object-fit:cover;border-radius:12.6% / 5.8%;background:#0B101F}
-.phone::after{content:"";position:absolute;top:2.9%;left:50%;transform:translateX(-50%);
-  width:31%;height:2.4%;background:#05070C;border-radius:999px}
-.hero-phone{position:relative}
-.hero-phone .phone{transform:rotate(1.6deg)}
-/* Schwebendes Wappen als Akzent am Hero-Gerät */
-.akzent{position:absolute;right:-4%;top:9%;width:92px;height:auto;z-index:2;
-  filter:drop-shadow(0 14px 28px rgba(0,0,0,.6));
-  animation:schweben 7s ease-in-out infinite}
-.akzent.zwei{right:auto;left:-5%;top:auto;bottom:14%;width:74px;animation-delay:-3.5s}
-@keyframes schweben{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-13px) rotate(4deg)}}
+/* ---------- Gerät und Bildausschnitt: immer echte App-Oberfläche ---------- */
+.phone{position:relative;width:min(270px,74vw);margin-inline:auto;aspect-ratio:1320/2868;background:#05070C;border-radius:15%/6.9%;
+  padding:2.4%;box-shadow:0 0 0 1.5px rgba(150,175,225,.38),0 26px 60px rgba(0,0,0,.5)}
+.phone img{width:100%;height:100%;object-fit:cover;border-radius:12.6%/5.8%;background:var(--grund)}
+.phone::after{content:"";position:absolute;top:2.9%;left:50%;transform:translateX(-50%);width:31%;height:2.4%;background:#05070C;border-radius:99px}
+.schnitt{position:relative;overflow:hidden;width:min(440px,100%);margin-inline:auto;border-radius:20px;border:1px solid var(--linie);background:var(--grund)}
+.schnitt.hoch{width:min(370px,88%)}
+.schnitt img{position:absolute;width:var(--b);max-width:none;height:auto;left:var(--x);top:var(--y)}
+figure figcaption{font-size:.9rem;color:var(--text-2);text-align:center;margin:14px auto 0;max-width:34ch}
 
-/* ---------- Zahlenleiste ---------- */
-.fakten{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;overflow:hidden;
-  background:var(--glas-linie);border:1px solid var(--glas-linie);border-radius:var(--radius)}
-.fakt{background:rgba(8,17,28,.92);padding:20px 12px;text-align:center}
-.fakt b{display:block;font-size:clamp(1.35rem,2.7vw,1.9rem);font-weight:900;letter-spacing:-1px;
-  color:var(--gold);line-height:1.15}
-.fakt span{font-size:.78rem;color:var(--text-sek);font-weight:700;letter-spacing:.2px}
+/* ---------- Szenen: eine Aussage, ein Bild ---------- */
+.szene .seite{display:grid;gap:28px;align-items:center}
+.szene p{margin-top:14px}
+.szene .mehr{margin-top:18px}
+.mehr a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.hell{background:var(--grund-2)}
 
-/* ---------- Feature-Zeilen ---------- */
-.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,70px);align-items:center;
-  padding:clamp(36px,6vw,72px) 0;position:relative}
-/* Lichtkegel hinter dem Gerät: hebt es vom dunklen Grund ab, so wie das Flutlicht
-   im Spiel auf den Rasen fällt. Reiner Verlauf – kein Filter, kein Scroll-Kosten. */
-.feature .phone{position:relative;z-index:1}
-.feature .phone::before{content:"";position:absolute;left:50%;top:50%;z-index:-1;
-  width:190%;height:118%;transform:translate(-50%,-50%);pointer-events:none;
-  background:radial-gradient(closest-side,rgba(70,120,110,.30),rgba(47,208,119,.07) 45%,transparent 72%)}
-.feature:nth-of-type(even) .feature-text{order:2}
-.feature-text .eyebrow{margin-bottom:10px}
-.feature-text p{color:var(--text-sek);margin-top:14px;max-width:46ch}
-.punkte{list-style:none;margin-top:20px;display:grid;gap:11px}
-.punkte li{display:flex;gap:11px;align-items:flex-start;font-size:.95rem;color:var(--text-sek)}
-.punkte svg{width:17px;height:17px;flex:none;margin-top:4px;fill:var(--aktion)}
-.punkte b{color:var(--text)}
+/* ---------- Zahlen ---------- */
+.zahlen{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px;list-style:none}
+.zahlen b{display:block;font-size:clamp(2.1rem,10vw,4.4rem);line-height:1;font-weight:800;letter-spacing:-.04em;color:var(--gold);font-variant-numeric:tabular-nums}
+.zahlen+.lead{margin-top:26px}
+.zahlen span{display:block;margin-top:6px;color:var(--text-2);font-size:1rem}
 
-/* ---------- Wappen-Sektion ---------- */
-.wappen-box{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,4vw,52px);
-  align-items:center;padding:clamp(24px,3.4vw,40px)}
-.wappen-box img{width:100%;height:auto;aspect-ratio:1250/930;border-radius:14px;display:block}
-.rang-reihe{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px;list-style:none}
-.rang{font-size:.76rem;font-weight:800;padding:5px 12px;border-radius:999px;letter-spacing:.3px;
-  border:1px solid;background:rgba(255,255,255,.04)}
-.rang.stahl{color:#C8D0E0;border-color:#8792A8}
-.rang.bronze{color:#E8A96A;border-color:#A9662F}
-.rang.silber{color:#DCE4F2;border-color:#9AA6BC}
-.rang.gold{color:#FFD76A;border-color:#B9871F}
-.rang.platin{color:#B9E4FF;border-color:#7C90D8}
-.rang.pro{color:#FFE79A;border-color:#E0A62C;background:rgba(224,166,44,.13)}
+/* ---------- »Ohne …« ---------- */
+.ohne{list-style:none;margin-top:28px;border-top:1px solid var(--linie)}
+.ohne li{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid var(--linie)}
+.ohne b{font-size:1.15rem;letter-spacing:-.01em}
+.ohne span{color:var(--text-2)}
 
-/* ---------- »Ohne«-Sektion (Anti-Features) ---------- */
-/* Fest 3 Spalten: bei auto-fit brach die sechste Karte als einsame Zeile um. */
-.ohne{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
-@media (max-width:900px){.ohne{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.ohne{grid-template-columns:1fr}}
-.ohne div{padding:18px;border-radius:14px;background:var(--glas);border:1px solid var(--glas-linie)}
-.ohne b{display:flex;align-items:center;gap:8px;font-size:.98rem}
-.ohne b::before{content:"";width:17px;height:17px;flex:none;border-radius:50%;
-  background:rgba(255,90,90,.16);border:1.5px solid rgba(255,120,120,.65);
-  box-shadow:inset 0 0 0 2.5px rgba(0,0,0,0)}
-.ohne span{display:block;margin-top:6px;font-size:.88rem;color:var(--text-sek)}
+/* ---------- Abschluss ---------- */
+.schluss{text-align:center;background:linear-gradient(180deg,var(--grund) 0%,var(--rasen) 100%)}
+.schluss img.icon{width:104px;height:104px;border-radius:24px;margin:0 auto 22px;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.schluss .lead{margin:14px auto 24px}
 
-/* ---------- Support ---------- */
-.support-box{padding:clamp(24px,3.4vw,38px);display:flex;flex-wrap:wrap;gap:22px;
-  align-items:center;justify-content:space-between}
-.mail{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:1.06rem;
-  color:var(--neon);text-decoration:none;word-break:break-all}
-.mail:hover{text-decoration:underline}
-
-/* ---------- Fußzeile ---------- */
-footer{border-top:1px solid rgba(130,160,220,.14);margin-top:20px;padding:30px 0 44px;
-  background:rgba(5,10,16,.55)}
-.foot-in{width:var(--seite);margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
-  justify-content:space-between;align-items:center;color:var(--text-sek);font-size:.88rem}
-.foot-in a{color:var(--text-sek);text-decoration:none;margin-left:18px}
-.foot-in a:first-child{margin-left:0}
-.foot-in a:hover{color:var(--text);text-decoration:underline}
-.foot-links{display:flex;flex-wrap:wrap}
-
-/* ---------- Mobil ---------- */
-@media (max-width:860px){
-  .hero,.feature,.wappen-box{grid-template-columns:1fr}
-  .feature:nth-of-type(even) .feature-text{order:0}
-  .hero{text-align:center;padding-top:26px}
-  .hero .lead,.merkmale{margin-inline:auto}
-  .hero .lead{max-width:38ch}
-  .cta-reihe,.merkmale{justify-content:center}
-  /* Container so breit wie das Handy: die schwebenden Wappen sitzen dann am Gerät, nicht am Seitenrand */
-  .hero-phone{margin-top:18px;width:min(300px,74vw);margin-inline:auto}
-  .akzent{width:64px}.akzent.zwei{width:52px}
-  .fakten{grid-template-columns:repeat(2,1fr)}
-  .fakt:last-child{grid-column:1/-1}
-  .feature-text p,.punkte{margin-inline:auto}
-  .feature-text{text-align:center}
-  .punkte li{text-align:left}
-  .wappen-box{text-align:center}
-  .rang-reihe{justify-content:center}
-  .support-box{flex-direction:column;text-align:center}
+/* ---------- Ab Tablet ---------- */
+@media (min-width:861px){
+  .nav{display:flex}
+  .menue-seiten{display:none}
+  .menue summary .strich{display:none}
+  .sprachkuerzel{display:inline-flex;align-items:center;gap:7px}
+  .hero .seite{grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;justify-items:start;text-align:left;padding-top:56px;min-height:min(680px,86vh)}
+  .hero .lead{margin:20px 0 28px;max-width:38ch}
+  .hero .phone{width:330px;margin:0 auto -170px;align-self:start}
+  .szene .seite{grid-template-columns:1fr 1fr;gap:clamp(48px,7vw,96px)}
+  .szene.gedreht .text{order:2}
+  .ohne li{grid-template-columns:18ch 1fr;gap:24px;align-items:baseline;padding:20px 0}
+  /* Überschrift links, Inhalt rechts */
+  .nebeneinander{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,80px);align-items:start}
+  .nebeneinander .zahlen,.nebeneinander .faq{margin-top:0}
 }
-@media (max-width:420px){ .top-in{gap:8px} .marke span{font-size:.98rem} }
-
-/* ---------- Sprachumschaltung ----------
-   Bewusst als LETZTE Regel und mit html[…] statt nur [data-lang]: sonst gewinnen
-   spätere Regeln mit gleicher Spezifität (z. B. .knopf .klein{display:block}) und
-   es stünden beide Sprachen gleichzeitig da. */

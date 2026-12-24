@@ -1,6 +1,124 @@
 {
- "source": "Öffentliche App-Store-Versionshistorie (apps.apple.com, us/de), Stand 05.10.2026; 1.2.10 aus AppStore/was-ist-neu-1.2.10.md",
+ "source": "Öffentliche App-Store-Versionshistorie (apps.apple.com, us/de), Stand 05.10.2026; 1.2.10 aus AppStore/was-ist-neu-1.2.10.md; 2.0.1 bis 2.1.5 aus den App-Store-Daten des Wochenabgleichs (Dezember 2026). Es fehlen 2.0, 2.1 und 2.1.3.",
  "releases": [
+  {
+   "version": "2.1.5",
+   "date": "2026-12-14",
+   "en": {
+    "title": null,
+    "notes": [
+     "Reputation fix.",
+     "If several bets with your star clients are settled at the end of a season, each one now counts against your reputation at season end. Before, one lost bet could drag the next one down with it."
+    ]
+   },
+   "de": {
+    "title": null,
+    "notes": [
+     "Fehlerbehebung beim Ansehen.",
+     "Laufen am Saisonende mehrere Wetten mit deinen Star-Klienten, zählt jetzt jede gegen dein Ansehen zum Saisonende. Bisher konnte eine verlorene Wette die nächste mit herunterziehen."
+    ]
+   }
+  },
+  {
+   "version": "2.1.4",
+   "date": "2026-11-15",
+   "en": {
+    "title": null,
+    "notes": [
+     "Better protection for your progress.",
+     "If your iCloud storage is full, the app now tells you clearly – otherwise your progress can't be backed up.",
+     "English appears only once in the language list – with a US or UK flag to match your device.",
+     "The default agency name now follows the language you choose."
+    ]
+   },
+   "de": {
+    "title": null,
+    "notes": [
+     "Dein Spielstand besser geschützt.",
+     "Ist dein iCloud-Speicher voll, sagt dir die App jetzt deutlich Bescheid – sonst kann dein Spielstand nicht gesichert werden.",
+     "Englisch gibt es in der Sprachauswahl nur noch einmal – mit US- oder UK-Flagge, passend zu deinem Gerät.",
+     "Der vorgegebene Agenturname folgt der gewählten Sprache."
+    ]
+   }
+  },
+  {
+   "version": "2.1.2",
+   "date": "2026-11-02",
+   "en": {
+    "title": null,
+    "notes": [
+     "More stable, with more overview as president and lots of small improvements.",
+     "More stable: fixed crashes while saving, especially when leaving the app – and a crash in \"My club\" when your club had almost no transfer budget left.",
+     "On the first launch after the update, \"The latest progress couldn't be loaded\" no longer appears by mistake.",
+     "As president: direct links to the club overview and the league table, short explanations of the option you've picked, and a note on why the club's balance is in the red. Your sporting director now tops up a squad that's too small.",
+     "Poaching: the new \"Other agencies' clients\" list shows who you can approach. The game now tells you as soon as you can afford a new license.",
+     "Player profile: the full market value and stats history – and \"Your shared history\" now shows when a player left your agency.",
+     "Messages now fade out on their own, and season tasks have moved to the Agency tab.",
+     "Lots of small fixes, including the feedback form and the World Ranking."
+    ]
+   },
+   "de": {
+    "title": null,
+    "notes": [
+     "Stabiler, mit mehr Überblick als Präsident und vielen kleinen Verbesserungen.",
+     "Stabiler: Abstürze beim Speichern behoben, vor allem beim Verlassen der App – ebenso ein Absturz in »Mein Verein«, wenn dein Verein kaum noch Transferbudget hatte.",
+     "Beim ersten Start nach dem Update erscheint nicht mehr fälschlich »Der neueste Stand ließ sich nicht laden«.",
+     "Als Präsident: direkte Wege zu Vereinsübersicht und Tabelle, kurze Erklärungen zur gewählten Einstellung und ein Hinweis, warum die Vereinskasse im Minus ist. Ein zu kleiner Kader wird vom Sportdirektor jetzt aufgefüllt.",
+     "Abwerben: Die neue Liste »Klienten anderer Agenturen« zeigt dir, wen du ansprechen kannst. Neue Lizenzen meldet das Spiel, sobald du sie dir leisten kannst.",
+     "Spielerprofil: der ganze Verlauf von Marktwert und Statistik – und in »Eure gemeinsame Geschichte« steht, wann ein Spieler deine Agentur verlassen hat.",
+     "Meldungen blenden sich von selbst aus, die Saison-Aufgaben findest du jetzt im Agentur-Tab.",
+     "Viele kleine Korrekturen, unter anderem beim Feedback-Formular und in der Weltrangliste."
+    ]
+   }
+  },
+  {
+   "version": "2.1.1",
+   "date": "2026-10-27",
+   "en": {
+    "title": null,
+    "notes": [
+     "Clearer news about your stars.",
+     "If a top client won't renew because your agency is too small for him, you'll now see it on a big card of its own – including the reputation he expects.",
+     "Country flags are back to how they used to look."
+    ]
+   },
+   "de": {
+    "title": null,
+    "notes": [
+     "Klarere Hinweise zu deinen Stars.",
+     "Will ein Topklient nicht verlängern, weil ihm deine Agentur zu klein ist, siehst du das jetzt groß auf einer eigenen Karte – mit dem Ansehen, das er erwartet.",
+     "Länderflaggen wieder wie früher."
+    ]
+   }
+  },
+  {
+   "version": "2.0.1",
+   "date": "2026-10-21",
+   "en": {
+    "title": null,
+    "notes": [
+     "Fixed a crash when swiping away the Inbox while \"Stats & club comparison\" was open.",
+     "Agency Team rebalanced: it unlocks later, good people cost more, and training takes time and reputation. If you already have a team, the game gives you a short, honest explanation.",
+     "Team salaries no longer spiral upward without limit.",
+     "Office spots now also count when you hand clients to your Co-Agent or take them back.",
+     "World Ranking: agencies with the same value now share their rank, Pro agencies show up with a golden name, and the connection warning only appears when there really is a connection problem.",
+     "Top scorers: after a league change, only goals in the new league count.",
+     "Small improvements under the hood."
+    ]
+   },
+   "de": {
+    "title": null,
+    "notes": [
+     "Absturz behoben: Das Postfach lässt sich wieder wegwischen, auch wenn »Statistik & Vereinsvergleich« offen ist.",
+     "Agentur-Team neu ausbalanciert: Es öffnet später, gute Leute kosten mehr, und Weiterbildung braucht Zeit und Ansehen. Wer schon ein Team hat, bekommt im Spiel eine kurze, ehrliche Erklärung.",
+     "Gehälter im Team schaukeln sich nicht mehr endlos hoch.",
+     "Büroplätze gelten jetzt auch, wenn du Klienten an deinen Co-Berater abgibst oder zurückholst.",
+     "Weltrangliste: Agenturen mit gleichem Wert teilen sich den Platz, Pro-Agenturen erscheinen mit goldenem Namen, und der Verbindungshinweis kommt nur noch bei echten Verbindungsproblemen.",
+     "Torjäger: Nach einem Ligawechsel zählen nur noch die Tore in der neuen Liga.",
+     "Kleine Verbesserungen unter der Haube."
+    ]
+   }
+  },
   {
    "version": "1.2.11",
    "date": "2026-10-06",
